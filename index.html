@@ -223,6 +223,30 @@
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
 
+  .explore-head { margin-top: 30px; }
+  .explore-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 12px;
+  }
+  .explore-card {
+    display: flex; flex-direction: column; gap: 8px; text-align: left;
+    padding: 15px 16px; background: #FFFFFF; border: 1px solid var(--nv-rule);
+    border-top: 2.5px solid var(--nv-ink); cursor: pointer;
+    font-family: var(--font-sans); color: var(--nv-ink);
+    transition: border-color .15s, transform .15s;
+  }
+  .explore-card.accent { border-top-color: var(--nv-crimson); background: var(--nv-cream); border-color: var(--nv-olive); }
+  @media (hover: hover) {
+    .explore-card:hover { border-color: var(--nv-crimson); border-top-color: var(--nv-crimson); transform: translateY(-2px); }
+    .explore-card:hover .explore-cta { color: var(--nv-crimson); }
+  }
+  .explore-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .explore-meta { font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; color: var(--nv-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  .explore-swatches { display: flex; height: 8px; width: 64px; border: 1px solid rgba(0,0,0,0.1); }
+  .explore-swatches span { flex: 1; }
+  .explore-card h3 { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 20px; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.05; }
+  .explore-card p { margin: 0; font-size: 12.2px; color: var(--nv-muted); line-height: 1.46; flex: 1; }
+  .explore-cta { font-size: 12px; font-weight: 700; color: var(--nv-ink); margin-top: 4px; }
+
   .fold { border: 1px solid var(--nv-rule); background: #FFFFFF; margin-bottom: 14px; }
   .fold > summary {
     display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
@@ -412,7 +436,7 @@
     .topbar { position: static; }
     .brand-title { font-size: 16.5px; }
     .wrap { padding: 20px 16px 56px; }
-    .how-strip, .cb-charts-grid, .downloads-grid, .examples-grid, .chart-grid, .gallery-grid, .lightbox-dialog { grid-template-columns: 1fr; }
+    .how-strip, .explore-grid, .cb-charts-grid, .downloads-grid, .examples-grid, .chart-grid, .gallery-grid, .lightbox-dialog { grid-template-columns: 1fr; }
     .fold > summary { font-size: 14.5px; padding: 11px 12px; }
     .fold-body { padding: 4px 12px 16px; }
     .hero-zen h1 { font-size: clamp(28px, 8vw, 38px); }
@@ -560,6 +584,47 @@
       <button type="button" class="mini-ex" onclick="openExampleByCode('W7')">
         <div class="mini-ex-thumb"><img src="assets/examples/w7_literature_briefing.jpg" alt="1-Page Paper Briefing example" loading="lazy"/></div>
         <div class="mini-ex-foot"><span class="code-badge briefing">W7</span><span class="mini-ex-title">1-Page Paper Briefing</span></div>
+      </button>
+    </div>
+
+    <div class="block-head explore-head">
+      <div>
+        <h2>Explore tools &amp; pages</h2>
+        <p>Jump straight into the interactive palette tester, Python/R chart gallery, or full examples.</p>
+      </div>
+    </div>
+
+    <div class="explore-grid">
+      <button type="button" class="explore-card" onclick="switchTab('colorbrewer')">
+        <div class="explore-top">
+          <span class="explore-meta">02 · Live Palettes</span>
+          <div class="explore-swatches" aria-hidden="true">
+            <span style="background:#DCE2E8"></span><span style="background:#4BA1D4"></span>
+            <span style="background:#0072B2"></span><span style="background:#0F2B4C"></span><span style="background:#B81D24"></span>
+          </div>
+        </div>
+        <h3>ColorBrewer Palettes</h3>
+        <p>Test 8 Nature-style palettes across 4 live charts with colorblindness simulation and 1-click HEX, Python, or R export.</p>
+        <span class="explore-cta">Open ColorBrewer →</span>
+      </button>
+
+      <a class="explore-card accent" href="charts.html">
+        <div class="explore-top">
+          <span class="explore-meta">03 · 18 Charts · Py / R</span>
+          <span class="code-badge focal">NEW</span>
+        </div>
+        <h3>Interactive Chart Gallery</h3>
+        <p>Browse 18 publication-grade chart templates across 6 Data-to-Viz groups with live palette/surface preview and Python/R code.</p>
+        <span class="explore-cta">Open Chart Gallery →</span>
+      </a>
+
+      <button type="button" class="explore-card" onclick="switchTab('examples')">
+        <div class="explore-top">
+          <span class="explore-meta">04 · 6 Outputs · 11 Plates</span>
+        </div>
+        <h3>Examples &amp; Downloads</h3>
+        <p>Inspect full PDFs, carousel, explainer video, 11 curated Nature reference plates, and base Python/R themes.</p>
+        <span class="explore-cta">Open Examples →</span>
       </button>
     </div>
   </section>
