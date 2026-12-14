@@ -4875,6 +4875,11 @@ def setup_nature_nv(bg=&quot;white&quot;, dpi=600):
         &quot;pdf.fonttype&quot;: 42, &quot;svg.fonttype&quot;: &quot;none&quot;,
     })</pre></div>
         <div class="code-pane" id="pane-r"><pre class="code-block" id="code-r">library(ggplot2)
+library(showtext)  # install.packages(c(&quot;showtext&quot;, &quot;sysfonts&quot;))
+
+sysfonts::font_add_google(&quot;Inter&quot;, &quot;Inter&quot;)
+showtext_auto()
+showtext_opts(dpi = 600)
 
 nature_nv_pal &lt;- c(
   crimson = &quot;#B81D24&quot;, crimson_dk = &quot;#961720&quot;,
@@ -4883,25 +4888,31 @@ nature_nv_pal &lt;- c(
   grey_light = &quot;#DCE2E8&quot;, grey_mid = &quot;#B9C3CE&quot;, grey_dark = &quot;#8A99A8&quot;
 )
 
-theme_nature_nv &lt;- function(base_size = 10, base_family = &quot;sans&quot;, bg = c(&quot;white&quot;, &quot;transparent&quot;, &quot;cream&quot;)) {
+theme_nature_nv &lt;- function(base_size = 10, base_family = &quot;Inter&quot;, bg = c(&quot;white&quot;, &quot;transparent&quot;, &quot;cream&quot;)) {
   bg &lt;- match.arg(bg)
   fill_col &lt;- switch(bg, white = &quot;#FFFFFF&quot;, transparent = NA, cream = &quot;#F5F2EB&quot;)
   theme_minimal(base_size = base_size, base_family = base_family) +
     theme(
-      plot.background   = element_rect(fill = fill_col, color = NA),
-      panel.background  = element_rect(fill = fill_col, color = NA),
-      panel.grid.major  = element_line(color = &quot;#5A5750&quot;, linewidth = 0.35, linetype = &quot;dotted&quot;),
-      panel.grid.minor  = element_blank(),
-      axis.line.x       = element_line(color = &quot;#1A1A1A&quot;, linewidth = 0.7),
-      axis.line.y       = element_blank(),
-      axis.ticks.x      = element_line(color = &quot;#1A1A1A&quot;, linewidth = 0.45),
-      axis.ticks.y      = element_blank(),
-      axis.text         = element_text(color = &quot;#1A1A1A&quot;),
-      plot.title        = element_text(face = &quot;bold&quot;, size = base_size + 2, hjust = 0),
-      legend.background = element_blank(), legend.key = element_blank()
+      plot.background    = element_rect(fill = fill_col, color = NA),
+      panel.background   = element_rect(fill = fill_col, color = NA),
+      panel.grid.major.y = element_line(color = &quot;#5A5750&quot;, linewidth = 0.28, linetype = &quot;dotted&quot;),
+      panel.grid.major.x = element_blank(),
+      panel.grid.minor   = element_blank(),
+      axis.line.x        = element_line(color = &quot;#1A1A1A&quot;, linewidth = 0.7),
+      axis.line.y        = element_blank(),
+      axis.ticks.x       = element_line(color = &quot;#1A1A1A&quot;, linewidth = 0.45),
+      axis.ticks.y       = element_blank(),
+      axis.title         = element_text(size = base_size - 0.5, color = &quot;#5A5750&quot;),
+      axis.text          = element_text(size = base_size - 1, color = &quot;#1A1A1A&quot;),
+      plot.title.position = &quot;plot&quot;,
+      plot.title         = element_text(face = &quot;bold&quot;, size = base_size + 2, hjust = 0, color = &quot;#1A1A1A&quot;),
+      plot.subtitle      = element_text(size = base_size - 1, hjust = 0, color = &quot;#5A5750&quot;),
+      legend.position    = &quot;top&quot;,
+      legend.justification = &quot;left&quot;,
+      legend.background  = element_blank(), legend.key = element_blank()
     )
 }
-# Export: ggsave(&quot;figure.png&quot;, width = 8, height = 5, dpi = 600, bg = &quot;white&quot;)</pre></div>
+# Export: ggsave(&quot;figure.png&quot;, width = 6.2, height = 3.8, dpi = 600, bg = &quot;#FFFFFF&quot;)</pre></div>
       </div>
     </details>
   </section>

@@ -587,29 +587,24 @@ plt.rcParams.update({
 })`;
 }
 
-// Helper: shared Aesthetic Science (Nature style) ggplot2 header with Inter font support
+// Helper: shared Aesthetic Science (Nature style) ggplot2 header with Inter font
 function rHeader(p, s) {
   const bgHex = s === 'cream' ? '#F5F2EB' : '#FFFFFF';
   const [c0, c1, c2, c3, c4, c5] = p.colors;
   return `library(ggplot2)
+library(showtext)  # install.packages(c("showtext", "sysfonts"))
 
 # Aesthetic Science (Nature style) — ${p.name} (${s === 'cream' ? 'Warm Cream' : 'Pure White'})
-# Load Inter font to match the gallery previews (falls back cleanly to sans if offline/missing)
-nv_font <- "sans"
-if (requireNamespace("showtext", quietly = TRUE) && requireNamespace("sysfonts", quietly = TRUE)) {
-  try({
-    sysfonts::font_add_google("Inter", "Inter")
-    showtext::showtext_auto()
-    showtext::showtext_opts(dpi = 600)
-    nv_font <- "Inter"
-  }, silent = TRUE)
-}
+sysfonts::font_add_google("Inter", "Inter")
+showtext_auto()
+showtext_opts(dpi = 600)
+nv_font <- "Inter"
 
 nv_bg <- "${bgHex}"
 nv_pal <- c("${c0}", "${c1}", "${c2}", "${c3}", "${c4}", "${c5}")
 
-theme_nature_nv <- function(base_size = 10) {
-  theme_minimal(base_size = base_size, base_family = nv_font) +
+theme_nature_nv <- function(base_size = 10, base_family = nv_font) {
+  theme_minimal(base_size = base_size, base_family = base_family) +
     theme(
       plot.background    = element_rect(fill = nv_bg, color = NA),
       panel.background   = element_rect(fill = nv_bg, color = NA),
