@@ -70,9 +70,10 @@
 
   .tab-bar { display: flex; align-items: stretch; gap: 4px; }
   .tab-btn {
+    display: inline-flex; align-items: center;
     border: none; background: transparent; cursor: pointer;
     font-family: var(--font-sans); font-size: 13px; font-weight: 600; color: var(--nv-muted);
-    padding: 0 16px; border-bottom: 3px solid transparent; margin-bottom: -1.5px;
+    padding: 0 14px; border-bottom: 3px solid transparent; margin-bottom: -1.5px;
     transition: color .15s, border-color .15s; white-space: nowrap;
   }
   .tab-btn:hover { color: var(--nv-ink); }
@@ -422,7 +423,8 @@
     <nav class="tab-bar" role="tablist" aria-label="Main sections">
       <button type="button" class="tab-btn active" role="tab" data-tab="start" onclick="switchTab('start')"><span class="tab-num">1</span>Start &amp; Parameters</button>
       <button type="button" class="tab-btn" role="tab" data-tab="colorbrewer" onclick="switchTab('colorbrewer')"><span class="tab-num">2</span>ColorBrewer Palettes</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="examples" onclick="switchTab('examples')"><span class="tab-num">3</span>Examples &amp; Downloads</button>
+      <a class="tab-btn" href="charts.html"><span class="tab-num">3</span>Chart Gallery</a>
+      <button type="button" class="tab-btn" role="tab" data-tab="examples" onclick="switchTab('examples')"><span class="tab-num">4</span>Examples &amp; Downloads</button>
     </nav>
 
     <div class="top-actions">
@@ -5033,6 +5035,8 @@ async function syncGitHubAuthor() {
 
 applyCBState();
 syncGitHubAuthor();
+if (location.hash === '#colorbrewer') switchTab('colorbrewer');
+else if (location.hash === '#examples') switchTab('examples');
 </script>
 </body>
 </html>
