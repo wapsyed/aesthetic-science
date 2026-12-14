@@ -33,7 +33,7 @@ Create scientific illustrations, graphical abstracts, **4:5 scientific outreach 
 
 > **CHECK ENVIRONMENT CAPABILITIES FIRST — BUT NEVER LET REPOSITORY ACCESS BLOCK THE WORK:**
 >
-> - **Try, in this order:** (1) `https://raw.githubusercontent.com/wapsyed/nature-news-and-views-style/main/SKILL.md`; (2) mirror `https://cdn.jsdelivr.net/gh/wapsyed/nature-news-and-views-style@main/SKILL.md`; (3) browse/clone `https://github.com/wapsyed/nature-news-and-views-style`.
+> - **Try, in this order:** (1) `https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/SKILL.md`; (2) mirror `https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/SKILL.md`; (3) browse/clone `https://github.com/wapsyed/aesthetic-science`.
 > - **If none load:** do **NOT** report an error and do **NOT** stop. State one line — *"Repository not reachable in this session; the embedded specification below is active."* — and continue with the complete specification below.
 > - **Repository access is optional enrichment** (11 editorial plates + 6 skill-generated examples), **never a prerequisite**. Never claim the design cannot be created without repository access.
 > - **If the user explicitly asks for those files and they cannot be fetched,** offer, in this order: (a) attach/upload `SKILL.md` to the task; (b) paste the raw content; (c) continue with the embedded specification *(recommended)*.

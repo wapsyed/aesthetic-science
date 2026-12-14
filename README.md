@@ -1,12 +1,12 @@
 # Aesthetic Science — Editorial AI Skills & Visual Design System
 
-[![Live Interactive Guide](https://img.shields.io/badge/Live_Guide-wapsyed.github.io-B81D24?style=flat-square)](https://wapsyed.github.io/nature-news-and-views-style/)
-[![Interactive Chart Gallery](https://img.shields.io/badge/Chart_Gallery-18_Python_%26_R-0072B2?style=flat-square)](https://wapsyed.github.io/nature-news-and-views-style/charts.html)
-[![Vector PDF](https://img.shields.io/badge/Booklet-4--Page_Pure--Vector_PDF-0F2B4C?style=flat-square)](https://wapsyed.github.io/nature-news-and-views-style/assets/Nature_News_and_Views_Design_System.pdf)
+[![Live Interactive Guide](https://img.shields.io/badge/Live_Guide-wapsyed.github.io-B81D24?style=flat-square)](https://wapsyed.github.io/aesthetic-science/)
+[![Interactive Chart Gallery](https://img.shields.io/badge/Chart_Gallery-18_Python_%26_R-0072B2?style=flat-square)](https://wapsyed.github.io/aesthetic-science/charts.html)
+[![Vector PDF](https://img.shields.io/badge/Booklet-4--Page_Pure--Vector_PDF-0F2B4C?style=flat-square)](https://wapsyed.github.io/aesthetic-science/assets/Nature_News_and_Views_Design_System.pdf)
 
 An editorial scientific design system and installable AI Agent Skill suite (**Style 01: Nature Editorial** — `SKILL.md` + 11 *Nature* reference plates + 6 real skill-generated examples + 18-chart interactive Python/R gallery).
 
-**Live Guide, ColorBrewer & Chart Gallery:** [https://wapsyed.github.io/nature-news-and-views-style/](https://wapsyed.github.io/nature-news-and-views-style/) · [Chart Gallery](https://wapsyed.github.io/nature-news-and-views-style/charts.html)
+**Live Guide, ColorBrewer & Chart Gallery:** [https://wapsyed.github.io/aesthetic-science/](https://wapsyed.github.io/aesthetic-science/) · [Chart Gallery](https://wapsyed.github.io/aesthetic-science/charts.html)
 
 ---
 
@@ -49,20 +49,20 @@ An editorial scientific design system and installable AI Agent Skill suite (**St
 | Surfaces | Pure White / Warm Cream | `#FFFFFF` (manuscripts) · `#F5F2EB` (`W4` carousels, `W5` videos, `W6` decks & `W7` briefings) |
 | Structural Ink & Hairlines | Deep Charcoal / Warm Rule | `#1A1A1A` · `#525C68` · `#C8C2B4` |
 
-Evaluate all 8 palettes live across 4 real Python `matplotlib` pure-vector templates (with Deuteranopia / Protanopia / Tritanopia / Grayscale simulation) at the [**Nature ColorBrewer**](https://wapsyed.github.io/nature-news-and-views-style/).
+Evaluate all 8 palettes live across 4 real Python `matplotlib` pure-vector templates (with Deuteranopia / Protanopia / Tritanopia / Grayscale simulation) at the [**Nature ColorBrewer**](https://wapsyed.github.io/aesthetic-science/).
 
 ---
 
 ## Quick Installation
 
-- **Google Gemini (Zero Download — Recommended):** Copy [`GEMINI_GEM_INSTRUCTIONS.md`](GEMINI_GEM_INSTRUCTIONS.md) (or click **Copy Gemini Gem Prompt** on the [live site](https://wapsyed.github.io/nature-news-and-views-style/)) and paste it once into **Google Gemini Tasks** or **Antigravity** (plain Gemini Chat cannot import the repository, and the prompt makes the AI say so). It loads `SKILL.md`, the 11 *Nature* editorial plates, and the 6 skill-generated examples straight from GitHub — no `.zip` download required — and asks clickable questions, including the PNG-first editability choice (`E1`/`E2`) for `W1–W4` and `W7`.
+- **Google Gemini (Zero Download — Recommended):** Copy [`GEMINI_GEM_INSTRUCTIONS.md`](GEMINI_GEM_INSTRUCTIONS.md) (or click **Copy Gemini Gem Prompt** on the [live site](https://wapsyed.github.io/aesthetic-science/)) and paste it once into **Google Gemini Tasks** or **Antigravity** (plain Gemini Chat cannot import the repository, and the prompt makes the AI say so). It loads `SKILL.md`, the 11 *Nature* editorial plates, and the 6 skill-generated examples straight from GitHub — no `.zip` download required — and asks clickable questions, including the PNG-first editability choice (`E1`/`E2`) for `W1–W4` and `W7`.
 - **Heads-up on Gemini Tasks:** it needs an agent with repo import + code execution — free in some countries (e.g., US, Canada, Australia, India, Japan, South Korea) and requiring a paid Google AI Pro/Ultra plan elsewhere. **No paid plan?** Install [OpenCode](https://opencode.ai) and clone this repo into its skills folder, or use Antigravity — both work free. Outputs can differ between tools: **Gemini Tasks and Antigravity are the recommended environments** (they import the repo and run the full pipeline).
 - **OpenCode / Antigravity / Claude Code / Codex (`SKILL.md`):** Clone this repository directly into your agent's `skills/` directory:
   ```bash
-  git clone https://github.com/wapsyed/nature-news-and-views-style.git ~/.agents/skills/nature-news-and-views-style
+  git clone https://github.com/wapsyed/aesthetic-science.git ~/.agents/skills/nature-news-and-views-style
   ```
-- **Lightweight Offline Skill Bundle (~2 MB):** Download [`nature-news-and-views-style-skill.zip`](https://wapsyed.github.io/nature-news-and-views-style/assets/nature-news-and-views-style-skill.zip) (contains `SKILL.md`, `GEMINI_GEM_INSTRUCTIONS.md`, `README.md`, 11 *Nature* editorial plates, and lightweight preview plates of the generated examples; full multi-page PDFs and MP4 stay linked directly from GitHub).
-- **Using ChatGPT, Claude, Imagen, or Midjourney without installing a skill:** click **Copy prompt** on the [live site](https://wapsyed.github.io/nature-news-and-views-style/) — the same self-contained prompt works in any AI and names the workflows, so it can produce figures, carousels, animated videos, slide decks, or 1-page briefings.
+- **Lightweight Offline Skill Bundle (~2 MB):** Download [`nature-news-and-views-style-skill.zip`](https://wapsyed.github.io/aesthetic-science/assets/nature-news-and-views-style-skill.zip) (contains `SKILL.md`, `GEMINI_GEM_INSTRUCTIONS.md`, `README.md`, 11 *Nature* editorial plates, and lightweight preview plates of the generated examples; full multi-page PDFs and MP4 stay linked directly from GitHub).
+- **Using ChatGPT, Claude, Imagen, or Midjourney without installing a skill:** click **Copy prompt** on the [live site](https://wapsyed.github.io/aesthetic-science/) — the same self-contained prompt works in any AI and names the workflows, so it can produce figures, carousels, animated videos, slide decks, or 1-page briefings.
 
 ---
 
