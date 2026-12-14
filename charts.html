@@ -557,14 +557,15 @@ const GROUPS = [
   { id: 'omics', name: 'Omics, Bio & Clinical', desc: 'Signature bioinformatics and clinical plots: dotplots, volcanos, heatmaps, and forest plots.' }
 ];
 
-// Helper: shared Nature matplotlib header injected dynamically with active palette & surface
+// Helper: shared Aesthetic Science (Nature style) matplotlib header
 function pyHeader(p, s) {
   const bgHex = s === 'cream' ? '#F5F2EB' : '#FFFFFF';
   const [c0, c1, c2, c3, c4, c5] = p.colors;
   return `import numpy as np
 import matplotlib.pyplot as plt
 
-# Nature News & Views style — ${p.name} (${s === 'cream' ? 'Warm Cream' : 'Pure White'})
+# Aesthetic Science (Nature style) — ${p.name} (${s === 'cream' ? 'Warm Cream' : 'Pure White'})
+# Tip: install the Inter font (fonts.google.com/specimen/Inter) for 1:1 gallery match
 BG = "${bgHex}"
 INK = "#1A1A1A"
 MUTED = "#5A5750"
@@ -572,40 +573,63 @@ PAL = ["${c0}", "${c1}", "${c2}", "${c3}", "${c4}", "${c5}"]  # c0..c4 peers, c5
 
 plt.rcParams.update({
     "font.family": "sans-serif",
-    "font.sans-serif": ["Inter", "Liberation Sans", "Arial", "DejaVu Sans"],
+    "font.sans-serif": ["Inter", "Helvetica Neue", "Arial", "Liberation Sans", "DejaVu Sans"],
     "figure.facecolor": BG, "axes.facecolor": BG, "savefig.facecolor": BG,
     "axes.edgecolor": INK, "axes.linewidth": 0.9,
     "axes.spines.top": False, "axes.spines.right": False,
+    "axes.titlelocation": "left", "axes.titleweight": "bold", "axes.titlesize": 11.5, "axes.titlepad": 12,
+    "axes.labelsize": 9.5, "axes.labelcolor": MUTED,
     "xtick.direction": "out", "ytick.direction": "out",
-    "pdf.fonttype": 42, "svg.fonttype": "none", "savefig.dpi": 600,
+    "xtick.labelsize": 8.8, "ytick.labelsize": 8.8,
+    "xtick.color": INK, "ytick.color": INK,
+    "grid.color": MUTED, "grid.linestyle": ":", "grid.linewidth": 0.6, "grid.alpha": 0.45,
+    "pdf.fonttype": 42, "svg.fonttype": "none", "savefig.dpi": 600, "savefig.bbox": "tight",
 })`;
 }
 
-// Helper: shared Nature ggplot2 header injected dynamically with active palette & surface
+// Helper: shared Aesthetic Science (Nature style) ggplot2 header with Inter font support
 function rHeader(p, s) {
   const bgHex = s === 'cream' ? '#F5F2EB' : '#FFFFFF';
   const [c0, c1, c2, c3, c4, c5] = p.colors;
   return `library(ggplot2)
 
-# Nature News & Views style — ${p.name} (${s === 'cream' ? 'Warm Cream' : 'Pure White'})
+# Aesthetic Science (Nature style) — ${p.name} (${s === 'cream' ? 'Warm Cream' : 'Pure White'})
+# Load Inter font to match the gallery previews (falls back cleanly to sans if offline/missing)
+nv_font <- "sans"
+if (requireNamespace("showtext", quietly = TRUE) && requireNamespace("sysfonts", quietly = TRUE)) {
+  try({
+    sysfonts::font_add_google("Inter", "Inter")
+    showtext::showtext_auto()
+    showtext::showtext_opts(dpi = 600)
+    nv_font <- "Inter"
+  }, silent = TRUE)
+}
+
 nv_bg <- "${bgHex}"
 nv_pal <- c("${c0}", "${c1}", "${c2}", "${c3}", "${c4}", "${c5}")
 
 theme_nature_nv <- function(base_size = 10) {
-  theme_minimal(base_size = base_size, base_family = "sans") +
+  theme_minimal(base_size = base_size, base_family = nv_font) +
     theme(
-      plot.background  = element_rect(fill = nv_bg, color = NA),
-      panel.background = element_rect(fill = nv_bg, color = NA),
-      panel.grid.major.y = element_line(color = "#5A5750", linewidth = 0.3, linetype = "dotted"),
+      plot.background    = element_rect(fill = nv_bg, color = NA),
+      panel.background   = element_rect(fill = nv_bg, color = NA),
+      panel.grid.major.y = element_line(color = "#5A5750", linewidth = 0.28, linetype = "dotted"),
       panel.grid.major.x = element_blank(),
       panel.grid.minor   = element_blank(),
-      axis.line.x  = element_line(color = "#1A1A1A", linewidth = 0.7),
-      axis.line.y  = element_blank(),
-      axis.ticks.x = element_line(color = "#1A1A1A", linewidth = 0.45),
-      axis.ticks.y = element_blank(),
-      axis.text    = element_text(color = "#1A1A1A"),
-      plot.title   = element_text(face = "bold", size = base_size + 2, hjust = 0),
-      legend.background = element_blank(), legend.key = element_blank()
+      axis.line.x        = element_line(color = "#1A1A1A", linewidth = 0.7),
+      axis.line.y        = element_blank(),
+      axis.ticks.x       = element_line(color = "#1A1A1A", linewidth = 0.45),
+      axis.ticks.y       = element_blank(),
+      axis.title         = element_text(size = base_size - 0.5, color = "#5A5750"),
+      axis.text          = element_text(size = base_size - 1, color = "#1A1A1A"),
+      plot.title.position = "plot",
+      plot.title         = element_text(face = "bold", size = base_size + 2, hjust = 0, color = "#1A1A1A", margin = margin(b = 3)),
+      plot.subtitle      = element_text(size = base_size - 1, hjust = 0, color = "#5A5750", margin = margin(b = 10)),
+      plot.margin        = margin(12, 16, 10, 12),
+      legend.position    = "top",
+      legend.justification = "left",
+      legend.background  = element_blank(),
+      legend.key         = element_blank()
     )
 }`;
 }
@@ -651,14 +675,17 @@ values = [1.8, 2.3, 2.8, 3.1, 3.4, 3.94]
 
 fig, ax = plt.subplots(figsize=(6.2, 3.8))
 bars = ax.bar(labels, values, color=PAL, edgecolor=INK, linewidth=0.6, width=0.62)
-ax.yaxis.grid(True, linestyle=":", color=MUTED, alpha=0.55)
+ax.yaxis.grid(True)
 ax.set_axisbelow(True)
 ax.spines["left"].set_visible(False)
 ax.tick_params(axis="y", length=0)
-ax.set_ylabel("Day 28 GMT (log10)")
-ax.set_title("Neutralizing titer by platform", loc="left", fontweight="bold", pad=10)
+ax.set_ylim(0, 4.4)
+ax.set_title("Neutralizing titer by platform", pad=18)
+ax.text(0, 1.03, "Day 28 GMT (log10) · focal arm highlighted", transform=ax.transAxes, color=MUTED, fontsize=8.8)
 ax.text(bars[-1].get_x() + bars[-1].get_width()/2, values[-1] + 0.1, f"{values[-1]:.2f}",
         ha="center", va="bottom", fontweight="bold", color=PAL[-1], fontsize=9)
+ax.get_xticklabels()[-1].set_fontweight("bold")
+ax.get_xticklabels()[-1].set_color(PAL[-1])
 fig.tight_layout()
 fig.savefig("C1_spotlight_bars.png", dpi=600)`,
     r: (p, s) => `${rHeader(p, s)}
@@ -672,10 +699,12 @@ df <- data.frame(
 p <- ggplot(df, aes(platform, gmt, fill = platform)) +
   geom_col(width = 0.62, color = "#1A1A1A", linewidth = 0.35, show.legend = FALSE) +
   geom_text(data = subset(df, platform == "mRNA-X"), aes(label = sprintf("%.2f", gmt)),
-            vjust = -0.5, fontface = "bold", color = nv_pal[6], size = 3.3) +
+            vjust = -0.5, fontface = "bold", color = nv_pal[6], size = 3.3, family = nv_font) +
   scale_fill_manual(values = nv_pal) +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.12))) +
-  labs(title = "Neutralizing titer by platform", x = NULL, y = "Day 28 GMT (log10)") +
+  scale_y_continuous(limits = c(0, 4.4), expand = expansion(mult = c(0, 0.04))) +
+  labs(title = "Neutralizing titer by platform",
+       subtitle = "Day 28 GMT (log10) · focal arm highlighted",
+       x = NULL, y = NULL) +
   theme_nature_nv()
 
 ggsave("C1_spotlight_bars.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
