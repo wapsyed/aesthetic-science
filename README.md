@@ -1,12 +1,12 @@
-# Nature News & Views Style — AI Skill & Visual Design System
+# Aesthetic Science — Editorial AI Skills & Visual Design System
 
 [![Live Interactive Guide](https://img.shields.io/badge/Live_Guide-wapsyed.github.io-B81D24?style=flat-square)](https://wapsyed.github.io/nature-news-and-views-style/)
+[![Interactive Chart Gallery](https://img.shields.io/badge/Chart_Gallery-18_Python_%26_R-0072B2?style=flat-square)](https://wapsyed.github.io/nature-news-and-views-style/charts.html)
 [![Vector PDF](https://img.shields.io/badge/Booklet-4--Page_Pure--Vector_PDF-0F2B4C?style=flat-square)](https://wapsyed.github.io/nature-news-and-views-style/assets/Nature_News_and_Views_Design_System.pdf)
-[![Skill ZIP](https://img.shields.io/badge/Google_Gemini-Skill_.zip-0072B2?style=flat-square)](https://wapsyed.github.io/nature-news-and-views-style/assets/nature-news-and-views-style-skill.zip)
 
-A publication-grade scientific editorial design system and installable AI Agent Skill (`SKILL.md` + 11 *Nature* reference plates + 6 real skill-generated examples) reproducing the restrained, high-clarity visual grammar of *Nature News & Views* and *Nature Graphics*.
+An editorial scientific design system and installable AI Agent Skill suite (**Style 01: Nature Editorial** — `SKILL.md` + 11 *Nature* reference plates + 6 real skill-generated examples + 18-chart interactive Python/R gallery).
 
-**Live Interactive Guide, Examples & Nature ColorBrewer:** [https://wapsyed.github.io/nature-news-and-views-style/](https://wapsyed.github.io/nature-news-and-views-style/)
+**Live Guide, ColorBrewer & Chart Gallery:** [https://wapsyed.github.io/nature-news-and-views-style/](https://wapsyed.github.io/nature-news-and-views-style/) · [Chart Gallery](https://wapsyed.github.io/nature-news-and-views-style/charts.html)
 
 ---
 
