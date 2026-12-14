@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <title>Nature News &amp; Views — Interactive Chart Gallery (Python &amp; R)</title>
 <meta name="description" content="Interactive Nature News & Views scientific chart gallery grouped by analytical task (Data-to-Viz style): 18 publication-grade chart templates with live palette/surface preview and copy-ready Python (matplotlib) and R (ggplot2) code."/>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FFFFFF'/%3E%3Crect x='4' y='4' width='8' height='24' fill='%23B81D24'/%3E%3Crect x='15' y='4' width='13' height='24' fill='%230F2B4C'/%3E%3C/svg%3E"/>
@@ -40,12 +40,16 @@
   }
 
   * { box-sizing: border-box; }
+  ::selection { background: rgba(184, 29, 36, 0.16); color: var(--nv-ink); }
+  :focus-visible { outline: 2px solid var(--nv-crimson); outline-offset: 2px; }
+  html { scroll-behavior: smooth; }
   body {
     margin: 0; background: var(--nv-white); color: var(--nv-ink);
     font-family: var(--font-sans); font-size: 14px; line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
+    -webkit-font-smoothing: antialiased; caret-color: var(--nv-crimson);
+    padding-bottom: env(safe-area-inset-bottom);
   }
-  a { color: inherit; text-decoration: none; }
+  a { color: inherit; text-decoration: none; text-underline-offset: 3px; }
   code, pre { font-family: var(--font-mono); font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
 
   /* Sticky Header matching index.html */
@@ -57,8 +61,11 @@
     max-width: 1180px; margin: 0 auto; padding: 0 24px;
     display: flex; align-items: stretch; justify-content: space-between; gap: 16px; min-height: 54px;
   }
+  .brand-row { display: flex; align-items: center; gap: 14px; min-width: 0; }
+  .back-link { font-size: 11.5px; font-weight: 600; color: var(--nv-muted); white-space: nowrap; }
+  .back-link:hover { color: var(--nv-crimson); }
   .brand { display: flex; align-items: center; gap: 9px; white-space: nowrap; padding: 10px 0; }
-  .brand-mark { width: 8px; height: 20px; background: var(--nv-crimson); display: inline-block; }
+  .brand-mark { width: 8px; height: 20px; background: var(--nv-crimson); display: inline-block; flex-shrink: 0; }
   .brand-title { font-family: var(--font-display); font-weight: 800; font-size: 19px; letter-spacing: 0.03em; text-transform: uppercase; line-height: 1; }
 
   .tab-bar { display: flex; align-items: stretch; gap: 4px; }
@@ -76,7 +83,7 @@
   .top-actions { display: flex; align-items: center; gap: 8px; padding: 8px 0; white-space: nowrap; }
 
   .btn {
-    display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-sans);
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-family: var(--font-sans);
     font-size: 12.5px; font-weight: 600; padding: 8px 14px; border-radius: 3px;
     border: 1px solid var(--nv-ink); cursor: pointer; background: #FFFFFF; color: var(--nv-ink);
     transition: background .15s, border-color .15s, color .15s;
@@ -86,7 +93,7 @@
   .btn-primary:hover { background: var(--nv-crimson-dk); border-color: var(--nv-crimson-dk); }
   .btn-sm { padding: 6px 11px; font-size: 11.5px; }
   .btn-mini {
-    font-family: var(--font-sans); font-size: 11px; font-weight: 600; padding: 5px 9px;
+    font-family: var(--font-sans); font-size: 11.5px; font-weight: 600; padding: 7px 11px;
     border: 1px solid var(--nv-rule); border-radius: 2px; color: var(--nv-ink);
     background: #FFFFFF; cursor: pointer; white-space: nowrap;
     transition: border-color .15s, color .15s, background .15s;
@@ -95,42 +102,37 @@
   .btn-mini.solid { background: var(--nv-ink); border-color: var(--nv-ink); color: #FFFFFF; }
   .btn-mini.solid:hover { background: var(--nv-crimson); border-color: var(--nv-crimson); color: #FFFFFF; }
 
-  .wrap { max-width: 1180px; margin: 0 auto; padding: 30px 24px 72px; }
-  .kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--nv-crimson); margin-bottom: 6px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 24px 72px; }
 
   /* Gallery Hero */
   .gal-hero {
     display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
   }
   .gal-hero h1 {
-    font-family: var(--font-display); font-weight: 800; font-size: clamp(32px, 4vw, 44px);
+    font-family: var(--font-display); font-weight: 800; font-size: clamp(32px, 4.2vw, 44px);
     line-height: 1.0; letter-spacing: 0.015em; text-transform: uppercase; margin: 0 0 8px;
   }
-  .gal-hero p { margin: 0; color: #333333; font-size: 14.5px; max-width: 680px; line-height: 1.5; }
-  .gal-stats {
-    display: flex; gap: 18px; padding: 10px 14px; background: var(--nv-cream);
-    border: 1px solid var(--nv-olive); border-top: 2.5px solid var(--nv-crimson);
-  }
-  .gal-stat strong { display: block; font-family: var(--font-display); font-size: 24px; line-height: 1; color: var(--nv-ink); }
-  .gal-stat span { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--nv-muted); }
+  .gal-hero p { margin: 0; color: #333333; font-size: 14.5px; max-width: 66ch; line-height: 1.5; }
 
   /* Interactive Workbench Controls */
   .controls-box {
     background: #FFFFFF; border: 1px solid var(--nv-rule); border-top: 2.5px solid var(--nv-ink);
-    padding: 16px 18px; margin-bottom: 28px; display: flex; flex-direction: column; gap: 14px;
+    padding: 15px 18px; margin-bottom: 28px; display: flex; flex-direction: column; gap: 13px;
   }
-  .group-pills { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .group-pills {
+    display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+  }
   .g-pill {
-    display: inline-flex; align-items: center; gap: 6px;
+    display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0;
     font-family: var(--font-sans); font-size: 12px; font-weight: 600;
-    padding: 6px 11px; border-radius: 2px; border: 1px solid #CBD5E1;
+    padding: 7px 12px; border-radius: 2px; border: 1px solid #CBD5E1;
     background: #FFFFFF; color: var(--nv-ink); cursor: pointer;
     transition: background .15s, color .15s, border-color .15s;
   }
   .g-pill:hover { border-color: var(--nv-ink); }
   .g-pill.active { background: var(--nv-ink); color: #FFFFFF; border-color: var(--nv-ink); }
-  .g-pill .g-cnt { font-family: var(--font-mono); font-size: 10.5px; opacity: 0.72; }
+  .g-pill .g-cnt { font-family: var(--font-mono); font-size: 10.5px; font-variant-numeric: tabular-nums; opacity: 0.72; }
   .g-pill.active .g-cnt { color: #F2C6C8; opacity: 1; }
 
   .toolbar-row {
@@ -142,9 +144,9 @@
     font-size: 10px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--nv-muted);
   }
   .ctrl-select, .ctrl-input {
-    font-family: var(--font-sans); font-size: 12.5px; font-weight: 600; color: var(--nv-ink);
+    font-family: var(--font-sans); font-size: 13px; font-weight: 600; color: var(--nv-ink);
     padding: 7px 10px; border: 1px solid #CBD5E1; border-radius: 2px; background: #FFFFFF;
-    height: 34px; outline: none; transition: border-color .15s; max-width: 100%;
+    height: 36px; outline: none; transition: border-color .15s; max-width: 100%; width: 100%;
   }
   .ctrl-select:focus, .ctrl-input:focus { border-color: var(--nv-crimson); }
   .pal-select-wrap { display: flex; align-items: center; gap: 8px; min-width: 0; }
@@ -152,18 +154,18 @@
   .pal-swatches { display: flex; height: 22px; width: 84px; flex-shrink: 0; border: 1px solid rgba(0,0,0,0.12); }
   .pal-swatches span { flex: 1; }
 
-  .seg-toggle { display: inline-flex; border: 1px solid #CBD5E1; border-radius: 2px; overflow: hidden; height: 34px; }
+  .seg-toggle { display: inline-flex; border: 1px solid #CBD5E1; border-radius: 2px; overflow: hidden; height: 36px; }
   .seg-btn {
     border: none; background: #FFFFFF; color: var(--nv-muted); font-family: var(--font-sans);
-    font-size: 12px; font-weight: 600; padding: 0 11px; cursor: pointer;
-    display: inline-flex; align-items: center; gap: 5px;
+    font-size: 12px; font-weight: 600; padding: 0 12px; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex: 1;
   }
   .seg-btn + .seg-btn { border-left: 1px solid #CBD5E1; }
   .seg-btn.active { background: var(--nv-ink); color: #FFFFFF; }
-  .surf-dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.25); display: inline-block; }
+  .surf-dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.25); display: inline-block; flex-shrink: 0; }
 
   /* Group Sections (Data-to-Viz style) */
-  .group-section { margin-bottom: 36px; }
+  .group-section { margin-bottom: 38px; }
   .group-section.hidden { display: none; }
   .group-head {
     display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap;
@@ -175,15 +177,18 @@
     letter-spacing: 0.02em; text-transform: uppercase; margin: 0; line-height: 1;
   }
   .group-desc { font-size: 12.5px; color: var(--nv-muted); margin: 0; }
-  .group-count { font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--nv-crimson); }
+  .group-count { font-family: var(--font-mono); font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--nv-crimson); }
 
   .chart-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .chart-card {
     background: #FFFFFF; border: 1px solid var(--nv-rule);
-    display: flex; flex-direction: column; overflow: hidden;
+    display: flex; flex-direction: column; overflow: hidden; min-width: 0;
     transition: border-color .15s, transform .15s;
   }
-  .chart-card:hover { border-color: var(--nv-crimson); transform: translateY(-2px); }
+  @media (hover: hover) {
+    .chart-card:hover { border-color: var(--nv-crimson); transform: translateY(-2px); }
+    .chart-card:hover .canvas-hint { opacity: 1; }
+  }
   .chart-card.hidden { display: none; }
 
   .chart-card-top {
@@ -209,12 +214,12 @@
     position: absolute; bottom: 6px; right: 8px;
     font-size: 10px; font-weight: 700; color: var(--nv-ink); background: rgba(255,255,255,0.92);
     border: 1px solid var(--nv-rule); padding: 2px 6px; opacity: 0; transition: opacity .15s;
+    pointer-events: none;
   }
-  .chart-card:hover .canvas-hint { opacity: 1; }
 
   .chart-body { padding: 11px 12px 12px; display: flex; flex-direction: column; flex: 1; }
-  .chart-body h3 { margin: 0 0 4px; font-size: 14px; font-weight: 700; line-height: 1.25; }
-  .chart-body p { margin: 0 0 11px; font-size: 12px; color: var(--nv-muted); line-height: 1.44; flex: 1; }
+  .chart-body h3 { margin: 0 0 4px; font-size: 14.5px; font-weight: 700; line-height: 1.25; }
+  .chart-body p { margin: 0 0 12px; font-size: 12.2px; color: var(--nv-muted); line-height: 1.46; flex: 1; }
   .chart-actions { display: flex; gap: 6px; align-items: center; }
   .chart-actions .btn-mini.solid { flex: 1; text-align: center; }
 
@@ -233,12 +238,29 @@
   .modal-backdrop.open { display: flex; }
   .modal-dialog {
     background: #FFFFFF; width: 100%; max-width: 1120px; max-height: 92vh;
-    border: 1.5px solid var(--nv-ink); display: grid; grid-template-columns: 1fr 1.18fr;
-    overflow: hidden;
+    border: 1.5px solid var(--nv-ink); display: flex; flex-direction: column;
+    overflow: hidden; min-width: 0;
+  }
+  .modal-mobile-bar {
+    display: none; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 10px 14px; border-bottom: 1.5px solid var(--nv-ink); background: #FFFFFF;
+    flex-shrink: 0;
+  }
+  .modal-mobile-tabs { display: inline-flex; border: 1px solid var(--nv-ink); border-radius: 2px; overflow: hidden; }
+  .modal-mtab {
+    border: none; background: #FFFFFF; color: var(--nv-ink); font-family: var(--font-sans);
+    font-size: 12px; font-weight: 700; padding: 7px 14px; cursor: pointer;
+  }
+  .modal-mtab + .modal-mtab { border-left: 1px solid var(--nv-ink); }
+  .modal-mtab.active { background: var(--nv-ink); color: #FFFFFF; }
+
+  .modal-body-grid {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr);
+    flex: 1; min-height: 0; overflow: hidden;
   }
   .modal-left {
     padding: 18px 20px; border-right: 1px solid var(--nv-rule);
-    overflow-y: auto; display: flex; flex-direction: column; gap: 14px;
+    overflow-y: auto; display: flex; flex-direction: column; gap: 14px; min-width: 0;
   }
   .modal-left-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
   .modal-title {
@@ -246,53 +268,56 @@
     line-height: 1.05; text-transform: uppercase; margin: 4px 0 0;
   }
   .modal-preview {
-    background: var(--cb-bg); border: 1px solid var(--nv-rule); padding: 12px;
+    background: var(--cb-bg); border: 1px solid var(--nv-rule); padding: 12px; min-width: 0;
   }
   .modal-preview svg { width: 100%; height: auto; display: block; }
 
   .modal-quick-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-  .modal-quick-bar select { height: 30px; font-size: 11.5px; padding: 3px 8px; }
+  .modal-quick-bar select { height: 34px; font-size: 12px; padding: 4px 8px; flex: 1; min-width: 170px; width: auto; }
+  .modal-quick-bar .seg-toggle { height: 34px; }
 
   .spec-block {
     background: var(--nv-cream); border: 1px solid var(--nv-olive);
-    border-left: 2.5px solid var(--nv-crimson); padding: 10px 12px; font-size: 12px; line-height: 1.5;
+    padding: 11px 13px; font-size: 12.2px; line-height: 1.5;
   }
-  .spec-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--nv-crimson); margin-bottom: 3px; }
-  .spec-block ul { margin: 4px 0 0; padding-left: 16px; }
+  .spec-block strong { display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--nv-crimson); margin-bottom: 4px; }
+  .spec-block ul { margin: 5px 0 0; padding-left: 16px; }
   .spec-block li { margin-bottom: 3px; }
   .skill-code-row {
-    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
     padding: 8px 10px; background: var(--nv-band); border: 1px solid var(--nv-rule);
     font-size: 11.5px;
   }
   .skill-code-row code { font-weight: 600; color: var(--nv-crimson); white-space: nowrap; }
 
   .modal-right {
-    display: flex; flex-direction: column; min-height: 0; background: #FAFBFD;
+    display: flex; flex-direction: column; min-height: 0; min-width: 0; background: #FAFBFD;
   }
   .modal-code-head {
     display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
-    padding: 12px 16px; border-bottom: 1px solid var(--nv-rule); background: #FFFFFF;
+    padding: 12px 16px; border-bottom: 1px solid var(--nv-rule); background: #FFFFFF; flex-shrink: 0;
   }
-  .modal-code-controls { display: flex; align-items: center; gap: 8px; }
+  .modal-code-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .lang-select {
-    font-family: var(--font-sans); font-size: 12px; font-weight: 700; color: var(--nv-ink);
+    font-family: var(--font-sans); font-size: 12.5px; font-weight: 700; color: var(--nv-ink);
     padding: 5px 10px; border: 1.5px solid var(--nv-ink); border-radius: 2px;
-    background: #FFFFFF; cursor: pointer; height: 32px;
+    background: #FFFFFF; cursor: pointer; height: 34px;
   }
   .modal-close {
     border: 1px solid var(--nv-ink); background: #FFFFFF; color: var(--nv-ink);
-    padding: 5px 10px; font-size: 12px; font-weight: 700; cursor: pointer; border-radius: 2px;
+    padding: 6px 11px; font-size: 12px; font-weight: 700; cursor: pointer; border-radius: 2px;
+    min-height: 34px;
   }
   .modal-close:hover { background: var(--nv-ink); color: #FFFFFF; }
   .modal-code-body {
-    flex: 1; overflow: auto; padding: 14px 16px; margin: 0;
+    flex: 1; overflow: auto; -webkit-overflow-scrolling: touch;
+    padding: 14px 16px; margin: 0; width: 100%; max-width: 100%;
     font-size: 11.8px; line-height: 1.5; color: #1A1A1A; background: #FAFBFD;
     white-space: pre; tab-size: 2;
   }
 
   .toast {
-    position: fixed; bottom: 18px; right: 18px; z-index: 140;
+    position: fixed; bottom: max(18px, env(safe-area-inset-bottom)); right: 18px; z-index: 140;
     background: var(--nv-ink); color: #FFFFFF; font-size: 12px; font-weight: 600;
     padding: 9px 14px; border-left: 3px solid var(--nv-crimson);
     opacity: 0; pointer-events: none; transition: opacity .15s;
@@ -305,22 +330,65 @@
     font-size: 11.5px; color: var(--nv-muted);
   }
 
+  /* Tablet */
   @media (max-width: 980px) {
-    .topbar-inner { flex-wrap: wrap; padding: 8px 16px; }
+    .topbar-inner { flex-wrap: wrap; padding: 6px 16px 0; gap: 6px; min-height: 0; }
+    .brand-row { flex: 1; }
+    .top-actions { padding: 6px 0; }
+    .tab-bar {
+      order: 3; width: calc(100% + 32px); margin: 0 -16px; padding: 0 12px;
+      border-top: 1px solid var(--nv-rule); overflow-x: auto; flex-wrap: nowrap;
+      scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    }
+    .tab-bar::-webkit-scrollbar { display: none; }
+    .tab-btn { padding: 10px 10px; font-size: 12.5px; }
     .toolbar-row { grid-template-columns: 1fr 1fr; }
     .chart-grid { grid-template-columns: repeat(2, 1fr); }
-    .modal-dialog { grid-template-columns: 1fr; max-height: 94vh; overflow-y: auto; }
-    .modal-left { border-right: none; border-bottom: 1px solid var(--nv-rule); overflow: visible; }
-    .modal-right { min-height: 360px; }
+
+    /* Mobile / Tablet Full-Height Sheet Modal */
+    .modal-backdrop { padding: 0; }
+    .modal-dialog { max-width: 100%; height: 100dvh; max-height: 100dvh; border: none; }
+    .modal-mobile-bar { display: flex; }
+    .modal-close.desktop-only { display: none; }
+    .modal-body-grid { display: block; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+    .modal-left { border-right: none; overflow: visible; padding: 16px; }
+    .modal-right { min-height: calc(100dvh - 58px); }
+    .modal-dialog[data-mpane="preview"] .modal-right { display: none; }
+    .modal-dialog[data-mpane="code"] .modal-left { display: none; }
   }
+
+  /* Mobile */
   @media (max-width: 680px) {
-    .wrap { padding: 22px 16px 56px; }
-    .toolbar-row, .chart-grid { grid-template-columns: 1fr; }
-    .pal-select-wrap { flex-wrap: wrap; }
-    .pal-swatches { width: 100%; height: 14px; }
-    .tab-bar { flex-wrap: wrap; }
-    .tab-btn { padding: 7px 10px; font-size: 12px; border-bottom-width: 2px; }
-    .gal-stats { width: 100%; justify-content: space-between; }
+    .topbar { position: static; }
+    .brand-title { font-size: 16.5px; }
+    .wrap { padding: 18px 16px 56px; }
+    .gal-hero { margin-bottom: 14px; }
+    .gal-hero h1 { font-size: 30px; }
+    .gal-hero p { font-size: 13.5px; }
+
+    .controls-box { padding: 12px; gap: 10px; margin-bottom: 22px; }
+    .group-pills {
+      flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      margin: 0 -12px; padding: 0 12px 4px; scrollbar-width: none;
+    }
+    .group-pills::-webkit-scrollbar { display: none; }
+    .g-pill { padding: 9px 12px; font-size: 12.5px; min-height: 38px; }
+
+    .toolbar-row { grid-template-columns: 1fr 1fr; gap: 10px; padding-top: 10px; }
+    .ctrl-group.span-2 { grid-column: 1 / -1; }
+    .ctrl-select, .ctrl-input { height: 42px; font-size: 16px; }
+    .seg-toggle { height: 42px; width: 100%; }
+    .seg-btn { font-size: 13px; }
+    .pal-select-wrap { flex-direction: column; align-items: stretch; gap: 6px; }
+    .pal-swatches { width: 100%; height: 10px; }
+
+    .chart-grid { grid-template-columns: 1fr; gap: 14px; }
+    .btn-mini { min-height: 42px; font-size: 12.5px; padding: 8px 12px; }
+    .lang-select, .modal-close, .modal-mtab { min-height: 40px; font-size: 13px; }
+    .modal-code-head { padding: 10px 14px; }
+    .modal-code-controls { width: 100%; }
+    .modal-code-controls .lang-select { flex: 1; font-size: 15px; }
+    .modal-code-body { font-size: 12px; padding: 12px 14px; }
   }
 </style>
 </head>
@@ -328,8 +396,8 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <div style="display:flex;align-items:center;gap:14px;">
-      <a href="https://wapsyed.github.io/" style="font-size:11.5px;font-weight:600;color:var(--nv-muted);white-space:nowrap;" title="Back to wapsyed projects">← wapsyed</a>
+    <div class="brand-row">
+      <a class="back-link" href="https://wapsyed.github.io/" title="Back to wapsyed projects">← wapsyed</a>
       <a class="brand" href="index.html">
         <span class="brand-mark"></span>
         <span class="brand-title">Nature News &amp; Views</span>
@@ -337,14 +405,14 @@
     </div>
 
     <nav class="tab-bar" aria-label="Main sections">
-      <a class="tab-btn" href="index.html"><span class="tab-num">1</span>Start &amp; Parameters</a>
-      <a class="tab-btn" href="index.html#colorbrewer"><span class="tab-num">2</span>ColorBrewer Palettes</a>
+      <a class="tab-btn" href="index.html"><span class="tab-num">1</span>Start</a>
+      <a class="tab-btn" href="index.html#colorbrewer"><span class="tab-num">2</span>ColorBrewer</a>
       <a class="tab-btn active" href="charts.html" aria-current="page"><span class="tab-num">3</span>Chart Gallery</a>
-      <a class="tab-btn" href="index.html#examples"><span class="tab-num">4</span>Examples &amp; Downloads</a>
+      <a class="tab-btn" href="index.html#examples"><span class="tab-num">4</span>Examples</a>
     </nav>
 
     <div class="top-actions">
-      <a class="btn btn-primary btn-sm" href="index.html">Use with AI Skill →</a>
+      <a class="btn btn-primary btn-sm" href="index.html">AI Skill →</a>
     </div>
   </div>
 </header>
@@ -352,14 +420,8 @@
 <main class="wrap">
   <div class="gal-hero">
     <div>
-      <div class="kicker">Nature Data-to-Viz · Python (matplotlib) &amp; R (ggplot2)</div>
       <h1>Interactive Chart Gallery</h1>
-      <p>18 publication-grade chart idioms grouped by analytical task. Switch palettes and surfaces live, then copy ready-to-run 600 DPI code in Python or R.</p>
-    </div>
-    <div class="gal-stats" aria-label="Gallery summary">
-      <div class="gal-stat"><strong>18</strong><span>Charts</span></div>
-      <div class="gal-stat"><strong>6</strong><span>Groups</span></div>
-      <div class="gal-stat"><strong>Py / R</strong><span>600 DPI</span></div>
+      <p>18 <em>Nature</em>-style chart templates across 6 analytical groups. Switch palettes and surfaces live, then copy 600 DPI Python (<code>matplotlib</code>) or R (<code>ggplot2</code>) code.</p>
     </div>
   </div>
 
@@ -368,7 +430,7 @@
     <div class="group-pills" id="groupPills" role="group" aria-label="Filter by chart group"></div>
 
     <div class="toolbar-row">
-      <div class="ctrl-group">
+      <div class="ctrl-group span-2">
         <label class="ctrl-label" for="paletteSelect">Live Nature Palette</label>
         <div class="pal-select-wrap">
           <select id="paletteSelect" class="ctrl-select" aria-label="Select Nature palette"></select>
@@ -385,16 +447,16 @@
       </div>
 
       <div class="ctrl-group">
-        <label class="ctrl-label" for="globalLangSelect">Code Language</label>
+        <label class="ctrl-label" for="globalLangSelect">Language</label>
         <select id="globalLangSelect" class="ctrl-select" aria-label="Default code language">
           <option value="python">Python (matplotlib)</option>
           <option value="r">R (ggplot2)</option>
         </select>
       </div>
 
-      <div class="ctrl-group">
+      <div class="ctrl-group span-2">
         <label class="ctrl-label" for="searchInput">Search Charts</label>
-        <input type="search" id="searchInput" class="ctrl-input" placeholder="e.g. volcano, survival, C6, bar…"/>
+        <input type="search" id="searchInput" class="ctrl-input" placeholder="volcano, survival, C6, bar…"/>
       </div>
     </div>
   </section>
@@ -415,51 +477,61 @@
 
 <!-- Inspector Modal -->
 <div class="modal-backdrop" id="chartModal" onclick="if(event.target===this) closeModal()">
-  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-left">
-      <div class="modal-left-top">
-        <div>
-          <span class="code-badge focal" id="modalCode">C1</span>
-          <span class="chart-tag" id="modalGroup" style="margin-left:6px;">Ranking</span>
-          <h2 class="modal-title" id="modalTitle">Chart Title</h2>
-        </div>
+  <div class="modal-dialog" id="modalDialog" data-mpane="preview" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-mobile-bar">
+      <div class="modal-mobile-tabs" role="tablist" aria-label="Inspector view">
+        <button type="button" class="modal-mtab active" data-mpane-btn="preview" onclick="setModalPane('preview')">Preview</button>
+        <button type="button" class="modal-mtab" data-mpane-btn="code" onclick="setModalPane('code')">Code (<span class="card-lang-lbl">Python</span>)</button>
       </div>
-
-      <div class="modal-preview" id="modalPreview"></div>
-
-      <div class="modal-quick-bar">
-        <select id="modalPaletteSelect" class="ctrl-select" aria-label="Switch palette in preview"></select>
-        <div class="seg-toggle" role="group" aria-label="Switch surface in preview">
-          <button type="button" class="seg-btn active" data-msurf="white" onclick="setSurface('white')">White</button>
-          <button type="button" class="seg-btn" data-msurf="cream" onclick="setSurface('cream')">Cream</button>
-        </div>
-      </div>
-
-      <div class="spec-block">
-        <strong>When to use &amp; Nature rules</strong>
-        <div id="modalWhen"></div>
-        <ul id="modalRules"></ul>
-      </div>
-
-      <div class="skill-code-row">
-        <span>Skill prompt code: <code id="modalSkillCode">W3 + C1 + P2 + S1</code></span>
-        <button type="button" class="btn-mini" onclick="copySkillCode()">Copy code</button>
-      </div>
+      <button type="button" class="modal-close" onclick="closeModal()">Close ✕</button>
     </div>
 
-    <div class="modal-right">
-      <div class="modal-code-head">
-        <div class="modal-code-controls">
-          <label for="modalLangSelect" class="ctrl-label" style="margin:0;">Language</label>
-          <select id="modalLangSelect" class="lang-select" aria-label="Select code language">
-            <option value="python">Python (matplotlib)</option>
-            <option value="r">R (ggplot2)</option>
-          </select>
-          <button type="button" class="btn btn-primary btn-sm" onclick="copyModalCode()">Copy Code</button>
+    <div class="modal-body-grid">
+      <div class="modal-left">
+        <div class="modal-left-top">
+          <div>
+            <span class="code-badge focal" id="modalCode">C1</span>
+            <span class="chart-tag" id="modalGroup" style="margin-left:6px;">Ranking</span>
+            <h2 class="modal-title" id="modalTitle">Chart Title</h2>
+          </div>
         </div>
-        <button type="button" class="modal-close" onclick="closeModal()">Close ✕</button>
+
+        <div class="modal-preview" id="modalPreview"></div>
+
+        <div class="modal-quick-bar">
+          <select id="modalPaletteSelect" class="ctrl-select" aria-label="Switch palette in preview"></select>
+          <div class="seg-toggle" role="group" aria-label="Switch surface in preview">
+            <button type="button" class="seg-btn active" data-msurf="white" onclick="setSurface('white')">White</button>
+            <button type="button" class="seg-btn" data-msurf="cream" onclick="setSurface('cream')">Cream</button>
+          </div>
+        </div>
+
+        <div class="spec-block">
+          <strong>When to use &amp; Nature rules</strong>
+          <div id="modalWhen"></div>
+          <ul id="modalRules"></ul>
+        </div>
+
+        <div class="skill-code-row">
+          <span>Skill code: <code id="modalSkillCode">W3 + C1 + P2 + S1</code></span>
+          <button type="button" class="btn-mini" onclick="copySkillCode()">Copy code</button>
+        </div>
       </div>
-      <pre class="modal-code-body" id="modalCodeBody"></pre>
+
+      <div class="modal-right">
+        <div class="modal-code-head">
+          <div class="modal-code-controls">
+            <label for="modalLangSelect" class="ctrl-label" style="margin:0;">Language</label>
+            <select id="modalLangSelect" class="lang-select" aria-label="Select code language">
+              <option value="python">Python (matplotlib)</option>
+              <option value="r">R (ggplot2)</option>
+            </select>
+            <button type="button" class="btn btn-primary btn-sm" onclick="copyModalCode()">Copy Code</button>
+          </div>
+          <button type="button" class="modal-close desktop-only" onclick="closeModal()">Close ✕</button>
+        </div>
+        <pre class="modal-code-body" id="modalCodeBody"></pre>
+      </div>
     </div>
   </div>
 </div>
@@ -1900,7 +1972,7 @@ function renderGallery() {
                 <span class="code-badge ${c.badge}">${c.code}</span>
                 <span class="chart-tag">${c.tag}</span>
               </div>
-              <div class="chart-canvas" onclick="openModal('${c.code}')">
+              <div class="chart-canvas" onclick="openModal('${c.code}', 'preview')">
                 ${c.svg}
                 <span class="canvas-hint">Inspect &amp; Code ↗</span>
               </div>
@@ -1908,7 +1980,7 @@ function renderGallery() {
                 <h3>${c.title}</h3>
                 <p>${c.desc}</p>
                 <div class="chart-actions">
-                  <button type="button" class="btn-mini solid" onclick="openModal('${c.code}')">View <span class="card-lang-lbl">${state.lang === 'python' ? 'Python' : 'R'}</span> Code</button>
+                  <button type="button" class="btn-mini solid" onclick="openModal('${c.code}', 'code')">View <span class="card-lang-lbl">${state.lang === 'python' ? 'Python' : 'R'}</span> Code</button>
                   <button type="button" class="btn-mini" onclick="quickCopy('${c.code}')">Copy</button>
                 </div>
               </div>
@@ -1953,7 +2025,16 @@ function getCodeFor(chart, lang) {
   return lang === 'r' ? chart.r(p, state.surface) : chart.py(p, state.surface);
 }
 
-function openModal(code) {
+function setModalPane(pane) {
+  const dlg = document.getElementById('modalDialog');
+  if (!dlg) return;
+  dlg.dataset.mpane = pane;
+  document.querySelectorAll('[data-mpane-btn]').forEach(b => {
+    b.classList.toggle('active', b.dataset.mpaneBtn === pane);
+  });
+}
+
+function openModal(code, initialPane = 'preview') {
   const chart = CHARTS.find(c => c.code === code);
   if (!chart) return;
   state.activeChartCode = code;
@@ -1968,8 +2049,10 @@ function openModal(code) {
   document.getElementById('modalWhen').textContent = chart.when;
   document.getElementById('modalRules').innerHTML = chart.rules.map(r => `<li>${r}</li>`).join('');
   renderModalCode();
+  setModalPane(initialPane);
 
   document.getElementById('chartModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
 }
 
 function renderModalCode() {
@@ -1982,6 +2065,7 @@ function renderModalCode() {
 
 function closeModal() {
   document.getElementById('chartModal').classList.remove('open');
+  document.body.style.overflow = '';
   state.activeChartCode = null;
 }
 
