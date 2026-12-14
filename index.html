@@ -4874,8 +4874,13 @@ def setup_nature_nv(bg=&quot;white&quot;, dpi=600):
         &quot;figure.dpi&quot;: 300, &quot;savefig.dpi&quot;: dpi,
         &quot;pdf.fonttype&quot;: 42, &quot;svg.fonttype&quot;: &quot;none&quot;,
     })</pre></div>
-        <div class="code-pane" id="pane-r"><pre class="code-block" id="code-r">library(ggplot2)
-library(showtext)  # install.packages(c(&quot;showtext&quot;, &quot;sysfonts&quot;))
+        <div class="code-pane" id="pane-r"><pre class="code-block" id="code-r">pkgs &lt;- c(&quot;ggplot2&quot;, &quot;showtext&quot;, &quot;sysfonts&quot;)
+invisible(lapply(pkgs, function(pkg) {
+  if (!require(pkg, character.only = TRUE, quietly = TRUE)) {
+    install.packages(pkg)
+    library(pkg, character.only = TRUE)
+  }
+}))
 
 sysfonts::font_add_google(&quot;Inter&quot;, &quot;Inter&quot;)
 showtext_auto()

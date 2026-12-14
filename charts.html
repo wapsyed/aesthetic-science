@@ -588,13 +588,19 @@ plt.rcParams.update({
 }
 
 // Helper: shared Aesthetic Science (Nature style) ggplot2 header with Inter font
-function rHeader(p, s) {
+function rHeader(p, s, extraPkgs = []) {
   const bgHex = s === 'cream' ? '#F5F2EB' : '#FFFFFF';
   const [c0, c1, c2, c3, c4, c5] = p.colors;
-  return `library(ggplot2)
-library(showtext)  # install.packages(c("showtext", "sysfonts"))
+  const pkgs = ['ggplot2', 'showtext', 'sysfonts', ...extraPkgs].map(x => `"${x}"`).join(', ');
+  return `# Aesthetic Science (Nature style) — ${p.name} (${s === 'cream' ? 'Warm Cream' : 'Pure White'})
+pkgs <- c(${pkgs})
+invisible(lapply(pkgs, function(pkg) {
+  if (!require(pkg, character.only = TRUE, quietly = TRUE)) {
+    install.packages(pkg)
+    library(pkg, character.only = TRUE)
+  }
+}))
 
-# Aesthetic Science (Nature style) — ${p.name} (${s === 'cream' ? 'Warm Cream' : 'Pure White'})
 sysfonts::font_add_google("Inter", "Inter")
 showtext_auto()
 showtext_opts(dpi = 600)
@@ -1054,8 +1060,7 @@ ax.set_xlim(-3, 5); ax.set_xlabel("IFN module Z-score")
 ax.set_title("Interferon score density across days", loc="left", fontweight="bold")
 fig.tight_layout()
 fig.savefig("C12_ridgeline.png", dpi=600)`,
-    r: (p, s) => `${rHeader(p, s)}
-library(ggridges)
+    r: (p, s) => `${rHeader(p, s, ['ggridges'])}
 
 set.seed(7)
 df <- data.frame(
