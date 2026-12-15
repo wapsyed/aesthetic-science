@@ -421,7 +421,7 @@
   <div class="gal-hero">
     <div>
       <h1>Interactive Chart Gallery</h1>
-      <p>18 <em>Nature</em>-style chart templates across 6 analytical groups. Switch palettes and surfaces live, then copy 600 DPI Python (<code>matplotlib</code>) or R (<code>ggplot2</code>) code.</p>
+      <p>18 <em>Nature</em>-style chart templates across 6 analytical groups — every preview is rendered directly from the <strong>R (<code>ggplot2</code>)</strong> code below. Switch palettes and surfaces live, then copy 600 DPI Python or R code.</p>
     </div>
   </div>
 
@@ -471,7 +471,7 @@
 
   <footer class="site-footer">
     <span><strong>Aesthetic Science</strong> · <a href="https://github.com/wapsyed/aesthetic-science" target="_blank" rel="noopener" style="text-decoration:underline;">wapsyed/aesthetic-science</a></span>
-    <span><a href="index.html" style="text-decoration:underline;">← Back to Aesthetic Science</a> · 18 Charts · Python &amp; R (600 DPI)</span>
+    <span><a href="index.html" style="text-decoration:underline;">← Back to Aesthetic Science</a> · 18 R-Rendered Charts · Python &amp; R (600 DPI)</span>
   </footer>
 </main>
 
@@ -492,6 +492,7 @@
           <div>
             <span class="code-badge focal" id="modalCode">C1</span>
             <span class="chart-tag" id="modalGroup" style="margin-left:6px;">Ranking</span>
+            <span class="chart-tag" style="margin-left:6px;color:var(--nv-blue);">· Rendered in R (ggplot2)</span>
             <h2 class="modal-title" id="modalTitle">Chart Title</h2>
           </div>
         </div>
@@ -538,6 +539,7 @@
 
 <div class="toast" id="toast">Copied to clipboard</div>
 
+<script src="assets/charts/r-previews.js"></script>
 <script>
 const PALETTES = [
   { id: 'P1', name: 'P1 · Crimson Spotlight', colors: ['#DCE2E8', '#C8D1DB', '#B0BCC9', '#94A3B2', '#768798', '#B81D24'] },
@@ -1931,6 +1933,18 @@ function currentPalette() {
   return PALETTES.find(p => p.id === state.paletteId) || PALETTES[1];
 }
 
+const CONTINUOUS_CODES = new Set(['C6', 'C7', 'C17']);
+
+function getPreviewSvg(code) {
+  const map = window.R_PREVIEWS || {};
+  if (CONTINUOUS_CODES.has(code) && map[code + '_' + state.paletteId]) {
+    return map[code + '_' + state.paletteId];
+  }
+  if (map[code]) return map[code];
+  const chart = CHARTS.find(c => c.code === code);
+  return chart ? chart.svg : '';
+}
+
 function applyThemeVars() {
   const p = currentPalette();
   const root = document.documentElement;
@@ -1946,8 +1960,19 @@ function applyThemeVars() {
   document.querySelectorAll('[data-surf]').forEach(b => b.classList.toggle('active', b.dataset.surf === state.surface));
   document.querySelectorAll('[data-msurf]').forEach(b => b.classList.toggle('active', b.dataset.msurf === state.surface));
 
-  // Refresh modal code if open
-  if (state.activeChartCode) renderModalCode();
+  // Swap palette-specific R SVGs for continuous gradient charts (C6, C7, C17)
+  CONTINUOUS_CODES.forEach(code => {
+    const slot = document.querySelector(`.chart-card[data-code="${code}"] .r-svg-slot`);
+    if (slot) slot.innerHTML = getPreviewSvg(code);
+  });
+
+  // Refresh modal preview & code if open
+  if (state.activeChartCode) {
+    if (CONTINUOUS_CODES.has(state.activeChartCode)) {
+      document.getElementById('modalPreview').innerHTML = getPreviewSvg(state.activeChartCode);
+    }
+    renderModalCode();
+  }
 }
 
 function setSurface(s) {
@@ -2008,7 +2033,7 @@ function renderGallery() {
                 <span class="chart-tag">${c.tag}</span>
               </div>
               <div class="chart-canvas" onclick="openModal('${c.code}', 'preview')">
-                ${c.svg}
+                <div class="r-svg-slot">${getPreviewSvg(c.code)}</div>
                 <span class="canvas-hint">Inspect &amp; Code ↗</span>
               </div>
               <div class="chart-body">
@@ -2080,7 +2105,7 @@ function openModal(code, initialPane = 'preview') {
   badge.className = 'code-badge ' + (chart.badge || '');
   document.getElementById('modalGroup').textContent = grp ? grp.name : chart.group;
   document.getElementById('modalTitle').textContent = chart.title;
-  document.getElementById('modalPreview').innerHTML = chart.svg;
+  document.getElementById('modalPreview').innerHTML = getPreviewSvg(code);
   document.getElementById('modalWhen').textContent = chart.when;
   document.getElementById('modalRules').innerHTML = chart.rules.map(r => `<li>${r}</li>`).join('');
   renderModalCode();
