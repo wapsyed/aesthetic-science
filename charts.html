@@ -603,7 +603,7 @@ invisible(lapply(pkgs, function(pkg) {
 
 sysfonts::font_add_google("Inter", "Inter")
 showtext_auto()
-showtext_opts(dpi = 600)
+showtext_opts(dpi = 96)  # Keeps font size crisp in RStudio Plots pane & Quarto (.qmd)
 nv_font <- "Inter"
 
 nv_bg <- "${bgHex}"
@@ -632,6 +632,12 @@ theme_nature_nv <- function(base_size = 10, base_family = nv_font) {
       legend.background  = element_blank(),
       legend.key         = element_blank()
     )
+}
+
+ggsave_nature <- function(filename, plot = last_plot(), width = 6.2, height = 3.8, dpi = 600, bg = nv_bg) {
+  showtext_opts(dpi = dpi)
+  on.exit(showtext_opts(dpi = 96), add = TRUE)
+  ggsave(filename, plot = plot, width = width, height = height, dpi = dpi, bg = bg)
 }`;
 }
 
@@ -708,7 +714,7 @@ p <- ggplot(df, aes(platform, gmt, fill = platform)) +
        x = NULL, y = NULL) +
   theme_nature_nv()
 
-ggsave("C1_spotlight_bars.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C1_spotlight_bars.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -789,7 +795,7 @@ p <- ggplot(df, aes(y = module)) +
         panel.grid.major.x = element_line(color = "#5A5750", linewidth = 0.3, linetype = "dotted"),
         legend.position = "top")
 
-ggsave("C8_dumbbell_plot.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C8_dumbbell_plot.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -864,7 +870,7 @@ p <- ggplot(df, aes(x = imp, y = gene, color = focal)) +
         panel.grid.major.y = element_blank(),
         panel.grid.major.x = element_line(color = "#5A5750", linewidth = 0.3, linetype = "dotted"))
 
-ggsave("C10_lollipop.png", p, width = 6.0, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C10_lollipop.png", p, width = 6.0, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -936,7 +942,7 @@ p <- ggplot(df, aes(x = beta, y = term, color = grp)) +
   theme_nature_nv() +
   theme(panel.grid.major.y = element_blank())
 
-ggsave("C9_dot_whisker.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C9_dot_whisker.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   // ===================== 2. DISTRIBUTION =====================
@@ -1012,7 +1018,7 @@ p <- ggplot(df, aes(group, il6, fill = group, color = group)) +
   labs(title = "Plasma IL-6 distribution by severity", x = NULL, y = "log10 IL-6 (pg/mL)") +
   theme_nature_nv()
 
-ggsave("C11_violin_box.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C11_violin_box.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -1077,7 +1083,7 @@ p <- ggplot(df, aes(x = score, y = day, fill = day)) +
   theme_nature_nv() +
   theme(panel.grid.major.y = element_blank())
 
-ggsave("C12_ridgeline.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C12_ridgeline.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   // ===================== 3. CORRELATION & RELATIONSHIPS =====================
@@ -1144,7 +1150,7 @@ p <- ggplot(df, aes(x, y, size = sz, fill = grp)) +
   theme_nature_nv() +
   theme(axis.line.y = element_line(color = "#1A1A1A", linewidth = 0.7))
 
-ggsave("C2_quadrant_bubble.png", p, width = 5.8, height = 4.2, dpi = 600, bg = nv_bg)`
+ggsave_nature("C2_quadrant_bubble.png", p, width = 5.8, height = 4.2, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -1207,7 +1213,7 @@ p <- ggplot(df, aes(x, y)) +
   theme_nature_nv() +
   theme(axis.line.y = element_line(color = "#1A1A1A", linewidth = 0.7))
 
-ggsave("C13_scatter_regression.png", p, width = 5.8, height = 4.0, dpi = 600, bg = nv_bg)`
+ggsave_nature("C13_scatter_regression.png", p, width = 5.8, height = 4.0, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -1288,7 +1294,7 @@ p <- ggplot(df, aes(col, row, fill = r)) +
   labs(title = "Triangular module correlation matrix", x = NULL, y = NULL) +
   theme_nature_nv() + theme(panel.grid = element_blank(), axis.line.x = element_blank())
 
-ggsave("C7_corr_matrix.png", p, width = 5.4, height = 4.6, dpi = 600, bg = nv_bg)`
+ggsave_nature("C7_corr_matrix.png", p, width = 5.4, height = 4.6, dpi = 600, bg = nv_bg)`
   },
 
   // ===================== 4. EVOLUTION & TIME =====================
@@ -1355,7 +1361,7 @@ p <- ggplot(df, aes(day, val, color = arm, fill = arm)) +
   labs(title = "Antibody kinetics over 180 days", x = "Days post-vaccination", y = "log10 Neutralizing GMT") +
   theme_nature_nv()
 
-ggsave("C3_trajectories.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C3_trajectories.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -1417,7 +1423,7 @@ p <- ggplot(df, aes(year, n, size = n, fill = focal)) +
   labs(title = "Transcriptomic cohorts over time", x = "Publication year", y = "Samples (log scale)") +
   theme_nature_nv()
 
-ggsave("C4_bubble_timeline.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C4_bubble_timeline.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -1488,7 +1494,7 @@ p <- ggplot(df, aes(time, pct, group = cell, color = cell)) +
   labs(title = "Immune cell frequency: Prime -> Boost", x = NULL, y = NULL) +
   theme_nature_nv() + theme(axis.text.y = element_blank(), panel.grid = element_blank())
 
-ggsave("C14_slopegraph.png", p, width = 5.4, height = 4.0, dpi = 600, bg = nv_bg)`
+ggsave_nature("C14_slopegraph.png", p, width = 5.4, height = 4.0, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -1550,7 +1556,7 @@ p <- ggplot(df, aes(time, surv, color = arm)) +
   theme_nature_nv() +
   theme(axis.line.y = element_line(color = "#1A1A1A", linewidth = 0.7), legend.position = "top")
 
-ggsave("C15_kaplan_meier.png", p, width = 6.0, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C15_kaplan_meier.png", p, width = 6.0, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   // ===================== 5. PART OF A WHOLE =====================
@@ -1612,7 +1618,7 @@ p <- ggplot(df, aes(day, pct, fill = cell)) +
   labs(title = "Cell-state composition after vaccination", x = "Days post-vaccination", y = "Share of PBMCs (%)") +
   theme_nature_nv() + theme(legend.position = "top")
 
-ggsave("C5_stacked_area.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C5_stacked_area.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
   },
 
   // ===================== 6. OMICS, BIO & CLINICAL =====================
@@ -1679,7 +1685,7 @@ p <- ggplot(df, aes(gene, cell, size = pct, fill = z)) +
   labs(title = "Marker gene expression dotplot", x = NULL, y = NULL) +
   theme_nature_nv() + theme(axis.text.x = element_text(face = "italic"))
 
-ggsave("C6_gene_dotplot.png", p, width = 5.6, height = 4.0, dpi = 600, bg = nv_bg)`
+ggsave_nature("C6_gene_dotplot.png", p, width = 5.6, height = 4.0, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -1753,7 +1759,7 @@ p <- ggplot(df, aes(lfc, nl10p, color = dir)) +
   theme_nature_nv() +
   theme(axis.line.y = element_line(color = "#1A1A1A", linewidth = 0.7), legend.position = "top")
 
-ggsave("C16_volcano.png", p, width = 6.0, height = 4.2, dpi = 600, bg = nv_bg)`
+ggsave_nature("C16_volcano.png", p, width = 6.0, height = 4.2, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -1822,7 +1828,7 @@ p <- ggplot(df, aes(sample, gene, fill = z)) +
   theme_nature_nv() +
   theme(axis.text.y = element_text(face = "italic"), panel.grid = element_blank(), axis.line.x = element_blank())
 
-ggsave("C17_heatmap.png", p, width = 6.0, height = 3.6, dpi = 600, bg = nv_bg)`
+ggsave_nature("C17_heatmap.png", p, width = 6.0, height = 3.6, dpi = 600, bg = nv_bg)`
   },
 
   {
@@ -1907,7 +1913,7 @@ p <- ggplot(df, aes(x = hr, y = grp, color = pooled, shape = pooled)) +
   labs(title = "Subgroup Hazard Ratios (95% CI)", x = "Hazard Ratio (log scale)", y = NULL) +
   theme_nature_nv() + theme(panel.grid.major.y = element_blank())
 
-ggsave("C18_forest_plot.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
+ggsave_nature("C18_forest_plot.png", p, width = 6.2, height = 3.8, dpi = 600, bg = nv_bg)`
   }
 ];
 

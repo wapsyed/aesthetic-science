@@ -4884,7 +4884,7 @@ invisible(lapply(pkgs, function(pkg) {
 
 sysfonts::font_add_google(&quot;Inter&quot;, &quot;Inter&quot;)
 showtext_auto()
-showtext_opts(dpi = 600)
+showtext_opts(dpi = 96)  # 96 DPI for RStudio Plots pane &amp; Quarto (.qmd)
 
 nature_nv_pal &lt;- c(
   crimson = &quot;#B81D24&quot;, crimson_dk = &quot;#961720&quot;,
@@ -4917,7 +4917,13 @@ theme_nature_nv &lt;- function(base_size = 10, base_family = &quot;Inter&quot;, 
       legend.background  = element_blank(), legend.key = element_blank()
     )
 }
-# Export: ggsave(&quot;figure.png&quot;, width = 6.2, height = 3.8, dpi = 600, bg = &quot;#FFFFFF&quot;)</pre></div>
+
+ggsave_nature &lt;- function(filename, plot = last_plot(), width = 6.2, height = 3.8, dpi = 600, bg = &quot;#FFFFFF&quot;) {
+  showtext_opts(dpi = dpi)
+  on.exit(showtext_opts(dpi = 96), add = TRUE)
+  ggsave(filename, plot = plot, width = width, height = height, dpi = dpi, bg = bg)
+}
+# Export: ggsave_nature(&quot;figure.png&quot;, p, width = 6.2, height = 3.8, dpi = 600)</pre></div>
       </div>
     </details>
   </section>
