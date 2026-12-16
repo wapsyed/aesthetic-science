@@ -453,6 +453,7 @@ When the user asks for a **poster** or **1-page full-article visual briefing / l
       - `vlp_covid19_sec1_immunology_classification.png` — W1 Mode 1B Section 1 Conceptual Illustration (VLP adaptive immunity & structural taxonomy).
       - `vlp_covid19_sec2_4_vocs_vlp_platforms.png` — W1 Mode 1B Sections 2–4 Conceptual Illustration (Spike conformational states, VOC mutations, S2P lock & eVLP/neVLP candidates).
       - `vlp_covid19_review_suite.pdf` — W1 Mode 1B 3-page compiled Review Illustration Suite PDF pairing all 3 figures with publication-ready captions (`Figure 1`–`Figure 3`).
+      - `vlp_covid19_explainer_9x16.mp4` — W5 Mode 5B 9:16 Dynamic UI-Kinetic Mechanistic Explainer Video (`1080×1920 @ 30 fps`, 6 scenes, `1.0×` EN narration, micro-SFX, transparent RGBA sprites, ALL-CAPS bordered captions).
       - `vlp_covid19_briefing_poster.pdf` — W7 1-page hybrid 4-band Visual Literature Briefing / Poster PDF on warm archival cream (`#F5F2EB`).
 
 ## Visual Verification Checklist
