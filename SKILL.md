@@ -372,10 +372,10 @@ When the user asks to create, produce, or download an animated scientific explai
       - **Language, grounded truth & zero-branding hygiene:** Header, filenames, badges, and every chart label must be **100% in the script's language** and cite **strictly verified facts/metrics from the source** (never invent stats, handles, or presenter cutouts, and keep `"Nature"` / skill branding completely out of video HTML/SVG/frames).
 
 3.  **Step 3 — Narration & Audio Engineering Pipeline:**
-      - Generate per-scene voice segments via TTS (e.g., `edge-tts` / `en-US-AndrewMultilingualNeural` for authoritative English, or `Charon` / `edge-tts` PT-BR for Portuguese).
+      - Generate per-scene voice segments via TTS (**default narrator: Gemini TTS voice `Aoede`, English, natural female, `1.0×` pace, no speed-up**; fallback when Gemini TTS is unavailable: `edge-tts` / `en-US-AvaMultilingualNeural`; for Portuguese use `Aoede` or `edge-tts` PT-BR).
       - **Pace:** exact **`1.0×`** natural pace **[DEFAULT]** for Mode 5B dynamic Reels/explainers; `atempo=0.95` for technical/academic Mode 5A (or whatever speed the user requested).
       - **Silence & scene breath:** preserve natural intra-scene micro-pauses (~`0.22–0.40 s`) and insert a clean fixed breath between scenes (`0.34–0.50 s`) anchoring `0.30–0.35 s` scene transitions.
-      - Normalize to broadcast loudness (`loudnorm=I=-14.5` to `-16`), mix a subtle warm harmonic ambient bed (`-28.5 dB`), and by default (Mode 5B) synthesize/place crisp, subtle (`~-20 dB`) UI & mechanistic micro-SFX (`pop`, `click`, `sweep`, `slam`, `chime`) locked directly to visual motion beats.
+      - Normalize to broadcast loudness (`loudnorm=I=-16:TP=-1.5:LRA=11`, i.e. **-16 LUFS**), mix a subtle warm harmonic ambient bed (`-28.5 dB`), and by default (Mode 5B) synthesize/place crisp, subtle (`~-20 dB`) UI & mechanistic micro-SFX (`pop`, `click`, `sweep`, `slam`, `chime`) locked directly to visual motion beats.
       - Record exact per-scene audio durations (`durations.json`) and word timestamps (`words.json` / `captions.json`), locking every HyperFrames scene duration, animation beat, and caption beat to them.
 
 4.  **Step 4 — HyperFrames (`https://github.com/heygen-com/hyperframes`) Setup & Battle-Tested Contract Rules (`0` Errors & `0` Warnings):**
