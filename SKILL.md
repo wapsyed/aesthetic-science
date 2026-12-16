@@ -448,13 +448,12 @@ When the user asks for a **poster** or **1-page full-article visual briefing / l
 ## Visual Reference Library (`references/`)
 
   - `references/References Nature/` (11 curated editorial plates): Real *Nature News & Views* and *Nature Graphics* reference figures demonstrating spotlight bars, warm-cream print mode, proportional stacks, nested streamgraphs, quadrant bubbles, log bubble timelines, developmental phase bands, and confidence-band trajectories.
-  - `references/Skill generated examples/` (6 real skill-generated deliverables):
-      - `1796771021329.jpg` — W1 3-panel organic Graphical Abstract (`a–c`).
-      - `Mouse2HumanAllFiguresNatureFinal600dpi.pdf` — W2 / W3 8-page regenerated manuscript figures at 600 DPI.
-      - `FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf` — W4 6-slide `4:5` warm-cream PT-BR scientific outreach carousel.
-      - `From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4` — W5 90-second `9:16` animated scientific explainer video with narration and dynamic captions.
-      - `FromMicetoHumansNatureEditorialDeck.pdf` — W6 15-slide minimalist *Nature* editorial slide deck (EN).
-      - `infographic_example_gabriel_2026_nature_style.pdf` — W7 1-page full-article visual literature briefing PDF (Gabriel et al., *Zoonotic Diseases* 2026).
+  - `references/Skill generated examples/` (Unified showcase generated from Prates-Syed et al., *Vaccines* 2021, 9(12), 1409; `doi:10.3390/vaccines9121409`):
+      - `vlp_covid19_graphical_abstract.png` — W1 Mode 1A 3-panel organic Integrative Graphical Abstract (`a–c`).
+      - `vlp_covid19_sec1_immunology_classification.png` — W1 Mode 1B Section 1 Conceptual Illustration (VLP adaptive immunity & structural taxonomy).
+      - `vlp_covid19_sec2_4_vocs_vlp_platforms.png` — W1 Mode 1B Sections 2–4 Conceptual Illustration (Spike conformational states, VOC mutations, S2P lock & eVLP/neVLP candidates).
+      - `vlp_covid19_review_suite.pdf` — W1 Mode 1B 3-page compiled Review Illustration Suite PDF pairing all 3 figures with publication-ready captions (`Figure 1`–`Figure 3`).
+      - `vlp_covid19_briefing_poster.pdf` — W7 1-page hybrid 4-band Visual Literature Briefing / Poster PDF on warm archival cream (`#F5F2EB`).
 
 ## Visual Verification Checklist
 

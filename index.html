@@ -343,7 +343,7 @@
   .tag-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: auto; }
   .tag { font-size: 10px; font-weight: 600; padding: 2px 6px; background: var(--nv-band); border-radius: 2px; }
 
-  .examples-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 38px; }
+  .examples-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 38px; }
   .ex-card {
     border: 1px solid var(--nv-rule); border-top: 2.5px solid var(--nv-ink);
     background: #FFFFFF; display: flex; flex-direction: column;
@@ -555,35 +555,27 @@
     <div class="block-head" id="workflows">
       <div>
         <h2>Real outputs</h2>
-        <p>Generated with this skill — click any preview to inspect.</p>
+        <p>Generated from <em>Prates-Syed et al., Vaccines 2021</em> (Open Access) — click any preview to inspect.</p>
       </div>
       <button type="button" class="btn btn-sm" onclick="switchTab('examples')">Open Examples →</button>
     </div>
 
     <div class="showcase-rail" role="region" aria-label="Skill-generated example previews">
-      <button type="button" class="mini-ex" onclick="openExampleByCode('W1')">
-        <div class="mini-ex-thumb"><img src="assets/examples/w1_graphical_abstract.jpg" alt="Graphical Abstract example" loading="lazy"/></div>
-        <div class="mini-ex-foot"><span class="code-badge focal">W1</span><span class="mini-ex-title">Graphical Abstract</span></div>
+      <button type="button" class="mini-ex" onclick="openExampleByCode('W1A')">
+        <div class="mini-ex-thumb"><img src="assets/examples/w1a_vlp_graphical_abstract.jpg" alt="VLP COVID-19 Integrative Graphical Abstract example" loading="lazy"/></div>
+        <div class="mini-ex-foot"><span class="code-badge focal">W1A</span><span class="mini-ex-title">Graphical Abstract</span></div>
       </button>
-      <button type="button" class="mini-ex" onclick="openExampleByCode('W2 / W3')">
-        <div class="mini-ex-thumb"><img src="assets/examples/w2_regenerated_figures.jpg" alt="Article Figures and Charts example" loading="lazy"/></div>
-        <div class="mini-ex-foot"><span class="code-badge navy">W2/W3</span><span class="mini-ex-title">Article Figures &amp; Charts</span></div>
+      <button type="button" class="mini-ex" onclick="openExampleByCode('W1B-Suite')">
+        <div class="mini-ex-thumb"><img src="assets/examples/w1b_vlp_sec1_immunology.jpg" alt="Review Multi-Section Illustration Suite example" loading="lazy"/></div>
+        <div class="mini-ex-foot"><span class="code-badge navy">W1B</span><span class="mini-ex-title">Review Suite (3 Figs. PDF)</span></div>
       </button>
-      <button type="button" class="mini-ex" onclick="openExampleByCode('W4')">
-        <div class="mini-ex-thumb"><img src="assets/examples/w4_outreach_carousel.jpg" alt="4:5 Outreach Carousel example" loading="lazy"/></div>
-        <div class="mini-ex-foot"><span class="code-badge cream">W4</span><span class="mini-ex-title">4:5 Outreach Carousel</span></div>
-      </button>
-      <button type="button" class="mini-ex" onclick="openExampleByCode('W5')">
-        <div class="mini-ex-thumb"><img src="assets/examples/w5_explainer_video.jpg" alt="Animated Explainer Video example" loading="lazy"/></div>
-        <div class="mini-ex-foot"><span class="code-badge video">W5</span><span class="mini-ex-title">Explainer Video</span></div>
-      </button>
-      <button type="button" class="mini-ex" onclick="openExampleByCode('W6')">
-        <div class="mini-ex-thumb"><img src="assets/examples/w6_editorial_deck.jpg" alt="Editorial Slide Deck example" loading="lazy"/></div>
-        <div class="mini-ex-foot"><span class="code-badge deck">W6</span><span class="mini-ex-title">Editorial Slide Deck</span></div>
+      <button type="button" class="mini-ex" onclick="openExampleByCode('W1B-Sec')">
+        <div class="mini-ex-thumb"><img src="assets/examples/w1b_vlp_sec2_4_platforms.jpg" alt="Conceptual Section Illustration: Spike VOCs and VLP Platforms" loading="lazy"/></div>
+        <div class="mini-ex-foot"><span class="code-badge cream">W1B</span><span class="mini-ex-title">Section Illustration</span></div>
       </button>
       <button type="button" class="mini-ex" onclick="openExampleByCode('W7')">
-        <div class="mini-ex-thumb"><img src="assets/examples/w7_literature_briefing.jpg" alt="1-Page Paper Briefing example" loading="lazy"/></div>
-        <div class="mini-ex-foot"><span class="code-badge briefing">W7</span><span class="mini-ex-title">1-Page Paper Briefing</span></div>
+        <div class="mini-ex-thumb"><img src="assets/examples/w7_vlp_briefing_poster.jpg" alt="1-Page Visual Literature Briefing Poster example" loading="lazy"/></div>
+        <div class="mini-ex-foot"><span class="code-badge briefing">W7</span><span class="mini-ex-title">1-Page Poster Briefing</span></div>
       </button>
     </div>
 
@@ -3584,146 +3576,101 @@ z
     <div class="block-head" id="skill-examples">
       <div>
         <div class="kicker">Real Outputs · references/Skill generated examples/</div>
-        <h2>6 Skill-Generated Examples (Workflows W1–W7)</h2>
-        <p>Actual scientific deliverables produced with this skill. Click any cover to inspect full size, or open the complete PDF / MP4 in a new tab.</p>
+        <h2>Skill-Generated Examples — Prates-Syed et al. (<em>Vaccines</em> 2021)</h2>
+        <p>Unified showcase generated from the open-access review <a href="https://doi.org/10.3390/vaccines9121409" target="_blank" rel="noopener"><em>VLP-Based COVID-19 Vaccines: An Adaptable Technology against the Threat of New Variants</em></a> (<code>doi:10.3390/vaccines9121409</code>). Click any preview to inspect full size, or open the high-res PNG / PDF in a new tab.</p>
       </div>
     </div>
 
     <div class="examples-grid">
-      <article class="ex-card focal" data-num="W1" data-category="Skill Example · W1" data-title="Organic Graphical Abstract (a–c)" data-idiom="W1 · L1 + L3 Multi-Panel Biological Art" data-file="1796771021329.jpg" data-src="assets/examples/w1_graphical_abstract.jpg" data-full-url="references/Skill%20generated%20examples/1796771021329.jpg" data-full-label="Open Full Image ↗">
+      <article class="ex-card focal" data-num="W1A" data-category="Skill Example · W1 Mode 1A" data-title="Integrative Graphical Abstract (a–c)" data-idiom="W1 Mode 1A · Multi-Panel Organic Biological Art" data-file="vlp_covid19_graphical_abstract.png" data-src="assets/examples/w1a_vlp_graphical_abstract.jpg" data-full-url="references/Skill%20generated%20examples/vlp_covid19_graphical_abstract.png" data-full-label="Open Full PNG ↗">
         <div class="ex-card-top">
-          <span class="code-badge focal">W1</span>
-          <span class="ex-spec">16:9 · JPG · White</span>
+          <span class="code-badge focal">W1A</span>
+          <span class="ex-spec">16:9 · PNG · White</span>
         </div>
         <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
-          <img src="assets/examples/w1_graphical_abstract.jpg" alt="Organic 3-panel Mouse-to-Human Graphical Abstract generated with W1" loading="lazy"/>
+          <img src="assets/examples/w1a_vlp_graphical_abstract.jpg" alt="Integrative 3-panel Graphical Abstract for VLP-based COVID-19 vaccines review" loading="lazy"/>
           <span class="zoom-hint">Inspect ↗</span>
         </div>
         <div class="ex-body">
-          <h3>Organic Graphical Abstract (a–c)</h3>
-          <p class="ex-desc">3-panel mouse-to-human transcriptional overview with matte airbrush art, delicate darker outlines, and 5-step multi-omic cycle.</p>
+          <h3>Integrative Graphical Abstract (a–c)</h3>
+          <p class="ex-desc">3-panel organic synthesis tracing convergent SARS-CoV-2 Spike RBD mutations (Crimson) through adaptable eVLP &amp; neVLP scaffolds (3-Step Blue) to broad humoral and cellular immunity.</p>
           <ul class="ref-callouts" style="display:none;">
-            <li>Pure white #FFFFFF canvas with subtle vertical rule separating panels a/b and c.</li>
-            <li>Soft matte airbrush shading + delicate darker outlines (zero 3D plastic or UI boxes).</li>
-            <li>Lowercase bold panel letters (a, b, c) + 5-step circular multi-omic workflow.</li>
+            <li>Pure white #FFFFFF canvas with faint hairline dividers separating panels a, b, and c.</li>
+            <li>Soft matte airbrush shading + delicate darker ink outlines (zero 3D plastic or UI card boxes).</li>
+            <li>Deep Crimson (#B81D24) focal VOC hotspots vs. Sky-to-Navy Blue (#4BA1D4 → #0F2B4C) VLP platforms.</li>
           </ul>
           <div class="ex-actions">
-            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/1796771021329.jpg" target="_blank" rel="noopener">Open Full Image ↗</a>
+            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/vlp_covid19_graphical_abstract.png" target="_blank" rel="noopener">Open Full PNG ↗</a>
           </div>
         </div>
       </article>
 
-      <article class="ex-card" data-num="W2 / W3" data-category="Skill Example · W2 / W3" data-title="Regenerated Article Figures (8 Pages)" data-idiom="W2 / W3 · 600 DPI Unified Crimson &amp; 3-Step Blue" data-file="Mouse2HumanAllFiguresNatureFinal600dpi.pdf" data-src="assets/examples/w2_regenerated_figures.jpg" data-full-url="references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf" data-full-label="Open Full PDF (8 pp.) ↗">
+      <article class="ex-card focal" data-num="W1B-Suite" data-category="Skill Example · W1 Mode 1B" data-title="Review Multi-Section Illustration Suite (3 Figs. PDF)" data-idiom="W1 Mode 1B · Book &amp; Review Conceptual Suite + Publication Captions" data-file="vlp_covid19_review_suite.pdf" data-src="assets/examples/w1b_vlp_sec1_immunology.jpg" data-full-url="references/Skill%20generated%20examples/vlp_covid19_review_suite.pdf" data-full-label="Open Suite PDF (3 pp.) ↗">
         <div class="ex-card-top">
-          <span class="code-badge navy">W2/W3</span>
-          <span class="ex-spec">8 Pages · 600 DPI PDF</span>
+          <span class="code-badge navy">W1B</span>
+          <span class="ex-spec">3 Pages · Suite PDF + PNGs</span>
         </div>
         <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
-          <img src="assets/examples/w2_regenerated_figures.jpg" alt="Regenerated Mouse-to-Human manuscript figures in Nature News and Views palette" loading="lazy"/>
+          <img src="assets/examples/w1b_vlp_sec1_immunology.jpg" alt="Section 1 illustration from VLP COVID-19 review suite: adaptive immunity and VLP taxonomy" loading="lazy"/>
           <span class="zoom-hint">Inspect ↗</span>
         </div>
         <div class="ex-body">
-          <h3>Regenerated Article Figures (Figs. 1–7)</h3>
-          <p class="ex-desc">Complete 8-page manuscript figure suite restyled into unified Deep Nature Crimson &amp; 3-Step Blue with italicized genera and clean timelines.</p>
+          <h3>Review Illustration Suite (Mode 1B · 3 Figs.)</h3>
+          <p class="ex-desc">Complete multi-section review suite pairing Section 1 (VLP immunology &amp; taxonomy), Sections 2–4 (VOCs &amp; VLP candidates), and the integrative graphical abstract with publication-ready captions.</p>
           <ul class="ref-callouts" style="display:none;">
-            <li>Includes Graphical Abstract plus regenerated Figures 1–7 from the Mouse-to-Human manuscript.</li>
-            <li>Consistent Deep Crimson (#B81D24) + Sky-to-Navy Blue (#4BA1D4 → #0F2B4C) hierarchy at 600 DPI.</li>
-            <li>Italicized genera (Homo, Mus) and species (Staphylococcus aureus, Escherichia coli) throughout.</li>
+            <li>Strict cross-figure visual continuity: identical palette, surface, typography, and biological iconography.</li>
+            <li>Each page pairs a full-bleed high-res illustration with a publication-ready Figure 1–3 caption.</li>
+            <li>Demonstrates Mode 1B for books, chapters, and review articles (from scratch or restyling paper figures).</li>
           </ul>
           <div class="ex-actions">
-            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf" target="_blank" rel="noopener">Open Full PDF (8 pp.) ↗</a>
+            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/vlp_covid19_review_suite.pdf" target="_blank" rel="noopener">Open Suite PDF (3 pp.) ↗</a>
+            <a class="btn btn-sm" href="references/Skill%20generated%20examples/vlp_covid19_sec1_immunology_classification.png" target="_blank" rel="noopener">Fig. 1 PNG ↗</a>
           </div>
         </div>
       </article>
 
-      <article class="ex-card" data-num="W4" data-category="Skill Example · W4" data-title="4:5 Scientific Outreach Carousel (6 Slides)" data-idiom="W4 · Warm Cream #F5F2EB Magazine Arc (PT-BR)" data-file="FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf" data-src="assets/examples/w4_outreach_carousel.jpg" data-full-url="references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf" data-full-label="Open Carousel PDF (6 slides) ↗">
+      <article class="ex-card" data-num="W1B-Sec" data-category="Skill Example · W1 Mode 1B" data-title="Conceptual Section Illustration: Spike VOCs &amp; VLP Platforms" data-idiom="W1 Mode 1B · Sections 2–4 Structural Vaccinology &amp; Candidate Catalog" data-file="vlp_covid19_sec2_4_vocs_vlp_platforms.png" data-src="assets/examples/w1b_vlp_sec2_4_platforms.jpg" data-full-url="references/Skill%20generated%20examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png" data-full-label="Open Full PNG ↗">
         <div class="ex-card-top">
-          <span class="code-badge cream">W4</span>
-          <span class="ex-spec">4:5 · 6 Slides · PT-BR</span>
+          <span class="code-badge cream">W1B</span>
+          <span class="ex-spec">16:9 · PNG · Sections 2–4</span>
         </div>
         <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
-          <img src="assets/examples/w4_outreach_carousel.jpg" alt="Cover slide of 6-slide 4:5 warm-cream Nature News and Views outreach carousel" loading="lazy"/>
+          <img src="assets/examples/w1b_vlp_sec2_4_platforms.jpg" alt="Conceptual section illustration of SARS-CoV-2 Spike states, VOC mutations, S2P lock, and VLP candidates" loading="lazy"/>
           <span class="zoom-hint">Inspect ↗</span>
         </div>
         <div class="ex-body">
-          <h3>4:5 Scientific Outreach Carousel</h3>
-          <p class="ex-desc">Cohesive 6-slide Instagram/LinkedIn carousel on warm cream (#F5F2EB) taking readers from hook cover to multi-omic findings and open-science CTA.</p>
+          <h3>Conceptual Illustration (Sections 2–4)</h3>
+          <p class="ex-desc">Two-panel structural vaccinology plate combining closed/open Spike trimers, convergent VOC mutation mapping, S2P prefusion lock, and enveloped vs. non-enveloped VLP candidates.</p>
           <ul class="ref-callouts" style="display:none;">
-            <li>6 vertical 4:5 slides on archival cream (#F5F2EB) with olive-beige (#DFDCCB) accents.</li>
-            <li>Editorial serif headlines paired with organic biological art and clean Portuguese accents.</li>
-            <li>Structured 1/6 hook → 2/6 design → 3/6–5/6 findings → 6/6 open-science repositories &amp; CTA.</li>
+            <li>Panel a: Closed → Open RBD-up Spike conformer binding ACE2 + linear S1/S2 domain &amp; VOC map.</li>
+            <li>Panel b: Unboxed catalog comparing eVLPs (NDVLP-S2P, CoVLP, VBI-2902a) vs. neVLPs &amp; Mosaic scaffolds.</li>
+            <li>Exact clinical metrics preserved from the review (NVAX-CoV2373 89.7%, GBP510 I53-50 120-mer).</li>
           </ul>
           <div class="ex-actions">
-            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf" target="_blank" rel="noopener">Open Carousel PDF ↗</a>
+            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png" target="_blank" rel="noopener">Open Full PNG ↗</a>
           </div>
         </div>
       </article>
 
-      <article class="ex-card" data-num="W5" data-category="Skill Example · W5" data-title="9:16 Animated Short Explainer Video (~90s)" data-idiom="W5 · Code-Driven Motion + Narration + Dynamic Captions" data-file="From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4" data-src="assets/examples/w5_explainer_video.jpg" data-full-url="references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4" data-full-label="Open Full Video (.mp4) ↗">
-        <div class="ex-card-top">
-          <span class="code-badge video">W5</span>
-          <span class="ex-spec">9:16 · ~90s · MP4 · Legacy layout</span>
-        </div>
-        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
-          <img src="assets/examples/w5_explainer_video.jpg" alt="Keyframe from 9:16 animated scientific explainer video with dynamic captions" loading="lazy"/>
-          <span class="zoom-hint">Inspect ↗</span>
-        </div>
-        <div class="ex-body">
-          <h3>9:16 Animated Short Explainer</h3>
-          <p class="ex-desc">Legacy layout of the vertical explainer on warm cream (#F5F2EB): top crimson progress bar, metric bars, narration and captions at the bottom. Current W5 places captions at the top and animates charts with GSAP inside HyperFrames.</p>
-          <ul class="ref-callouts" style="display:none;">
-            <li>1080×1920 vertical format with 6 timed scenes, top crimson progress bar, and animated metric gauges.</li>
-            <li>Silence-removed PT-BR narration mixed with a subtle harmonic ambient bed (-28 dB).</li>
-            <li>Legacy lower caption pill (current model: captions at the top, clear of platform UI; script approved before production; HyperFrames + GSAP engine).</li>
-          </ul>
-          <div class="ex-actions">
-            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4" target="_blank" rel="noopener">Open Full Video (.mp4) ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="ex-card" data-num="W6" data-category="Skill Example · W6" data-title="Minimalist Nature Editorial Slide Deck (15 Slides)" data-idiom="W6 · Navy Bookends + Warm Cream Hairline Spreads" data-file="FromMicetoHumansNatureEditorialDeck.pdf" data-src="assets/examples/w6_editorial_deck.jpg" data-full-url="references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf" data-full-label="Open Slide Deck PDF (15 pp.) ↗">
-        <div class="ex-card-top">
-          <span class="code-badge deck">W6</span>
-          <span class="ex-spec">16:9 · 15 Slides · EN</span>
-        </div>
-        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
-          <img src="assets/examples/w6_editorial_deck.jpg" alt="Dark archival navy cover slide of 15-slide Nature editorial presentation" loading="lazy"/>
-          <span class="zoom-hint">Inspect ↗</span>
-        </div>
-        <div class="ex-body">
-          <h3>Minimalist Editorial Slide Deck</h3>
-          <p class="ex-desc">15-slide conference presentation pairing dark archival navy (#0F2B4C) bookends with zero-box cream hairline spreads, booktabs tables &amp; 600 DPI charts.</p>
-          <ul class="ref-callouts" style="display:none;">
-            <li>Dark navy (#0F2B4C) full-bleed cover, section dividers, closing takeaways, and references bookend.</li>
-            <li>Warm cream (#F5F2EB) interior spreads structured strictly with #C8C2B4 hairline rules (zero beige boxes).</li>
-            <li>Combines palette-adapted figures, custom 600 DPI matplotlib charts, and seamless illustrations.</li>
-          </ul>
-          <div class="ex-actions">
-            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf" target="_blank" rel="noopener">Open Slide Deck PDF ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="ex-card focal" data-num="W7" data-category="Skill Example · W7" data-title="1-Page Full-Article Visual Literature Briefing" data-idiom="W7 · Strictly 1-Page Print-Ready PDF (Gabriel et al. 2026)" data-file="infographic_example_gabriel_2026_nature_style.pdf" data-src="assets/examples/w7_literature_briefing.jpg" data-full-url="references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf" data-full-label="Open Briefing PDF (1 p.) ↗">
+      <article class="ex-card focal" data-num="W7" data-category="Skill Example · W7" data-title="1-Page Full-Article Visual Literature Briefing / Poster" data-idiom="W7 · Hybrid 4-Band Sheet (HTML Header + 3:4 Organic Infographic + 2-Col Synthesis)" data-file="vlp_covid19_briefing_poster.pdf" data-src="assets/examples/w7_vlp_briefing_poster.jpg" data-full-url="references/Skill%20generated%20examples/vlp_covid19_briefing_poster.pdf" data-full-label="Open Briefing PDF (1 p.) ↗">
         <div class="ex-card-top">
           <span class="code-badge briefing">W7</span>
-          <span class="ex-spec">1 Page · A4 PDF · Legacy layout</span>
+          <span class="ex-spec">1 Page · A4 PDF · Cream</span>
         </div>
         <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
-          <img src="assets/examples/w7_literature_briefing.jpg" alt="1-page Nature News and Views visual literature briefing for Gabriel et al. 2026" loading="lazy"/>
+          <img src="assets/examples/w7_vlp_briefing_poster.jpg" alt="1-page hybrid visual literature briefing poster for Prates-Syed et al. Vaccines 2021" loading="lazy"/>
           <span class="zoom-hint">Inspect ↗</span>
         </div>
         <div class="ex-body">
-          <h3>1-Page Full-Article Literature Briefing</h3>
-          <p class="ex-desc">Legacy layout of the 1-page briefing: DOI masthead, 4 KPI stats, 3-panel graphical abstract, vector panels and verbatim abstract. The current W7 model is hybrid — HTML header, one integrated 3:4 infographic, synthesized summary.</p>
+          <h3>1-Page Literature Briefing / Poster</h3>
+          <p class="ex-desc">Current W7 hybrid 4-band A4 sheet on warm archival cream (#F5F2EB): live HTML masthead with clickable DOI, single 3:4 organic infographic fused seamlessly via multiply, original 2-column synthesis, and provenance footer.</p>
           <ul class="ref-callouts" style="display:none;">
-            <li>Strictly 1 print-ready non-editable A4 portrait PDF on warm archival cream (#F5F2EB).</li>
-            <li>Legacy 5-band layout (kept as a historical example): Masthead + DOI → 4 KPIs → Graphical Abstract a–c → Vector charts d–e + Critical Boundaries → 2-column Full Verbatim Abstract.</li>
-            <li>Current W7 (this card is the older model): live HTML header → single auto-cropped 3:4 infographic fused with mix-blend-mode multiply → original 2-column synthesis → provenance footer.</li>
+            <li>Strictly 1 print-ready A4 portrait page (~96% fill, zero dead space, zero rectangular frame around art).</li>
+            <li>Band 1: Live Georgia serif masthead + clickable DOI (no KPI strip) → Band 2: 3:4 organic centerpiece.</li>
+            <li>Band 3: Complete 2-column original synthesis covering every review metric → Band 4: Provenance footer.</li>
           </ul>
           <div class="ex-actions">
-            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf" target="_blank" rel="noopener">Open Briefing PDF (1 p.) ↗</a>
+            <a class="btn btn-sm btn-primary" href="references/Skill%20generated%20examples/vlp_covid19_briefing_poster.pdf" target="_blank" rel="noopener">Open Briefing PDF (1 p.) ↗</a>
           </div>
         </div>
       </article>
