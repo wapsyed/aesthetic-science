@@ -9,6 +9,12 @@
   "note": "Optional visual enrichment only. If a binary cannot be downloaded, skip it and continue with the embedded specification in the prompt — never report a failure or block the deliverable. Prefer the lightweight previews.",
   "previews": [
     {
+      "path": "assets/examples/w1_graphical_abstract.jpg",
+      "bytes": 85055,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1_graphical_abstract.jpg",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w1_graphical_abstract.jpg"
+    },
+    {
       "path": "assets/examples/w1a_vlp_graphical_abstract.jpg",
       "bytes": 152809,
       "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1a_vlp_graphical_abstract.jpg",
@@ -27,16 +33,58 @@
       "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w1b_vlp_sec2_4_platforms.jpg"
     },
     {
+      "path": "assets/examples/w2_regenerated_figures.jpg",
+      "bytes": 77376,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w2_regenerated_figures.jpg",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w2_regenerated_figures.jpg"
+    },
+    {
+      "path": "assets/examples/w4_outreach_carousel.jpg",
+      "bytes": 151841,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w4_outreach_carousel.jpg",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w4_outreach_carousel.jpg"
+    },
+    {
+      "path": "assets/examples/w5_explainer_video.jpg",
+      "bytes": 204581,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w5_explainer_video.jpg",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w5_explainer_video.jpg"
+    },
+    {
       "path": "assets/examples/w5_vlp_explainer_video.jpg",
       "bytes": 136948,
       "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w5_vlp_explainer_video.jpg",
       "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w5_vlp_explainer_video.jpg"
     },
     {
+      "path": "assets/examples/w6_editorial_deck.jpg",
+      "bytes": 139013,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w6_editorial_deck.jpg",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w6_editorial_deck.jpg"
+    },
+    {
+      "path": "assets/examples/w7_literature_briefing.jpg",
+      "bytes": 456639,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w7_literature_briefing.jpg",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w7_literature_briefing.jpg"
+    },
+    {
       "path": "assets/examples/w7_vlp_briefing_poster.jpg",
       "bytes": 429453,
       "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w7_vlp_briefing_poster.jpg",
       "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w7_vlp_briefing_poster.jpg"
+    },
+    {
+      "path": "assets/examples/w8_scrollytelling_s1.png",
+      "bytes": 506972,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w8_scrollytelling_s1.png",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w8_scrollytelling_s1.png"
+    },
+    {
+      "path": "assets/examples/w8_scrollytelling_s2.png",
+      "bytes": 591685,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w8_scrollytelling_s2.png",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w8_scrollytelling_s2.png"
     }
   ],
   "plates": [
@@ -108,6 +156,42 @@
     }
   ],
   "examples": [
+    {
+      "path": "references/Skill generated examples/1796771021329.jpg",
+      "bytes": 101078,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/1796771021329.jpg",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/1796771021329.jpg"
+    },
+    {
+      "path": "references/Skill generated examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf",
+      "bytes": 15988660,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf"
+    },
+    {
+      "path": "references/Skill generated examples/FromMicetoHumansNatureEditorialDeck.pdf",
+      "bytes": 3417123,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf"
+    },
+    {
+      "path": "references/Skill generated examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4",
+      "bytes": 18932966,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4"
+    },
+    {
+      "path": "references/Skill generated examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf",
+      "bytes": 2901010,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf"
+    },
+    {
+      "path": "references/Skill generated examples/infographic_example_gabriel_2026_nature_style.pdf",
+      "bytes": 486052,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf"
+    },
     {
       "path": "references/Skill generated examples/vacinas_vlp_scrollable.html",
       "bytes": 2471033,

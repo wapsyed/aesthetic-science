@@ -1,16 +1,18 @@
-# Aesthetic Science — Editorial AI Skills & Visual Design System
+# Aesthetic Science · Editorial AI Skills & Multi-Style Visual Design System
 
 [![Live Interactive Guide](https://img.shields.io/badge/Live_Guide-wapsyed.github.io-B81D24?style=flat-square)](https://wapsyed.github.io/aesthetic-science/)
 [![Interactive Chart Gallery](https://img.shields.io/badge/Chart_Gallery-18_Python_%26_R-0072B2?style=flat-square)](https://wapsyed.github.io/aesthetic-science/charts.html)
 [![Vector PDF](https://img.shields.io/badge/Booklet-4--Page_Pure--Vector_PDF-0F2B4C?style=flat-square)](https://wapsyed.github.io/aesthetic-science/assets/Nature_News_and_Views_Design_System.pdf)
 
-An editorial scientific design system and installable AI Agent Skill suite (**Style 01: Nature Editorial** — `SKILL.md` + 11 *Nature* reference plates + 6 real skill-generated examples + 18-chart interactive Python/R gallery).
+An editorial scientific design system and installable AI Agent Skill suite. It currently ships two editorial styles, **Nature Editorial** and **Science (AAAS)**, with more styles on the way. The repo holds `SKILL.md`, 11 reference plates, real generated examples in both styles and an 18-chart interactive Python/R gallery.
 
 **Live Guide, ColorBrewer & Chart Gallery:** [https://wapsyed.github.io/aesthetic-science/](https://wapsyed.github.io/aesthetic-science/) · [Chart Gallery](https://wapsyed.github.io/aesthetic-science/charts.html)
 
 ---
 
 ## 8 Built-In Workflows
+
+**Styles available:** Nature (S1) and Science (AAAS) (S2). More styles on the way.
 
 | Code | Workflow | Output & Key Guarantees |
 | :--- | :--- | :--- |
@@ -38,6 +40,12 @@ An editorial scientific design system and installable AI Agent Skill suite (**St
 | **`W8`** | S1 *Nature News & Views* Interactive Scrollytelling Page (HTML, EN/PT) | [`vacinas_vlp_scrollable.html`](references/Skill%20generated%20examples/vacinas_vlp_scrollable.html) |
 | **`W8`** | S2 *Science* (AAAS) Continuous Zoom Cinema Page (HTML, EN/PT) | [`vlp_vaccines_science_style.html`](references/Skill%20generated%20examples/vlp_vaccines_science_style.html) |
 | **`W8`** | 16:9 Desktop Scroll Simulator Video (MP4) | [`vacinas_vlp_scrollable_simulador_16x9.mp4`](references/Skill%20generated%20examples/vacinas_vlp_scrollable_simulador_16x9.mp4) |
+| **`W1`** (Nature classic) | Organic Graphical Abstract (JPG) | [`1796771021329.jpg`](references/Skill%20generated%20examples/1796771021329.jpg) |
+| **`W2 / W3`** (Nature classic) | Regenerated Manuscript Figures, 8 pages at 600 DPI (PDF) | [`Mouse2HumanAllFiguresNatureFinal600dpi.pdf`](references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf) |
+| **`W4`** (Nature classic) | 4:5 Outreach Carousel, 6 slides (PDF) | [`FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf`](references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf) |
+| **`W5`** (Nature classic) | 9:16 Animated Short Explainer, ~90 s (MP4) | [`From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4`](references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4) |
+| **`W6`** (Nature classic) | Editorial Slide Deck, 15 slides (PDF) | [`FromMicetoHumansNatureEditorialDeck.pdf`](references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf) |
+| **`W7`** (Nature classic) | 1-Page Visual Literature Briefing, Gabriel et al. 2026 (PDF) | [`infographic_example_gabriel_2026_nature_style.pdf`](references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf) |
 
 ---
 

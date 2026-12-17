@@ -9,12 +9,20 @@
 - Contents API (fallback listing): https://api.github.com/repos/wapsyed/aesthetic-science/contents/references
 - This manifest as JSON: https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/MANIFEST.json (mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/MANIFEST.json)
 
-## Lightweight previews (5 JPGs — prefer these)
+## Lightweight previews (13 JPGs — prefer these)
+- w1_graphical_abstract.jpg (83 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1_graphical_abstract.jpg
 - w1a_vlp_graphical_abstract.jpg (149 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1a_vlp_graphical_abstract.jpg
 - w1b_vlp_sec1_immunology.jpg (147 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1b_vlp_sec1_immunology.jpg
 - w1b_vlp_sec2_4_platforms.jpg (179 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1b_vlp_sec2_4_platforms.jpg
+- w2_regenerated_figures.jpg (76 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w2_regenerated_figures.jpg
+- w4_outreach_carousel.jpg (148 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w4_outreach_carousel.jpg
+- w5_explainer_video.jpg (200 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w5_explainer_video.jpg
 - w5_vlp_explainer_video.jpg (134 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w5_vlp_explainer_video.jpg
+- w6_editorial_deck.jpg (136 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w6_editorial_deck.jpg
+- w7_literature_briefing.jpg (446 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w7_literature_briefing.jpg
 - w7_vlp_briefing_poster.jpg (419 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w7_vlp_briefing_poster.jpg
+- w8_scrollytelling_s1.png (495 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w8_scrollytelling_s1.png
+- w8_scrollytelling_s2.png (578 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w8_scrollytelling_s2.png
 
 ## Nature editorial reference plates (11)
 - IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png (153 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png
@@ -29,7 +37,13 @@
 - IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png (84 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png
 - Screenshot_20261208_200623_Google.jpg (125 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/Screenshot_20261208_200623_Google.jpg · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/Screenshot_20261208_200623_Google.jpg
 
-## Skill-generated examples (9)
+## Skill-generated examples (15)
+- 1796771021329.jpg (99 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/1796771021329.jpg · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/1796771021329.jpg
+- FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf (15614 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf
+- FromMicetoHumansNatureEditorialDeck.pdf (3337 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf
+- From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4 (18489 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4 · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4
+- Mouse2HumanAllFiguresNatureFinal600dpi.pdf (2833 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf
+- infographic_example_gabriel_2026_nature_style.pdf (475 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf
 - vacinas_vlp_scrollable.html (2413 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vacinas_vlp_scrollable.html · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vacinas_vlp_scrollable.html
 - vacinas_vlp_scrollable_simulador_16x9.mp4 (18396 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vacinas_vlp_scrollable_simulador_16x9.mp4 · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vacinas_vlp_scrollable_simulador_16x9.mp4
 - vlp_covid19_briefing_poster.pdf (947 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_briefing_poster.pdf · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_briefing_poster.pdf
