@@ -4,7 +4,7 @@
 [![Interactive Chart Gallery](https://img.shields.io/badge/Chart_Gallery-18_Python_%26_R-0072B2?style=flat-square)](https://wapsyed.github.io/aesthetic-science/charts.html)
 [![Vector PDF](https://img.shields.io/badge/Booklet-4--Page_Pure--Vector_PDF-0F2B4C?style=flat-square)](https://wapsyed.github.io/aesthetic-science/assets/Nature_News_and_Views_Design_System.pdf)
 
-An editorial scientific design system and installable AI Agent Skill suite. It currently ships two editorial styles, **Nature Editorial** and **Science (AAAS)**, with more styles on the way. The repo holds `SKILL.md`, 11 reference plates, real generated examples in both styles and an 18-chart interactive Python/R gallery.
+An editorial scientific design system and installable AI Agent Skill suite. It currently ships two editorial styles, **Nature Editorial** and **Science (AAAS)**, with more styles on the way. The repo holds `SKILL.md`, 11 reference plates, real generated examples in both styles (including a full Science AAAS set in `references/Skill generated examples/science/`) and an 18-chart interactive Python/R gallery.
 
 **Live Guide, ColorBrewer & Chart Gallery:** [https://wapsyed.github.io/aesthetic-science/](https://wapsyed.github.io/aesthetic-science/) · [Chart Gallery](https://wapsyed.github.io/aesthetic-science/charts.html)
 
@@ -38,7 +38,7 @@ An editorial scientific design system and installable AI Agent Skill suite. It c
 | **`W5`** | Mode 5B 9:16 Dynamic UI-Kinetic Mechanistic Explainer Video (MP4) | [`vlp_covid19_explainer_9x16.mp4`](references/Skill%20generated%20examples/vlp_covid19_explainer_9x16.mp4) |
 | **`W7`** | 1-page Hybrid Visual Literature Briefing / Poster (PDF) | [`vlp_covid19_briefing_poster.pdf`](references/Skill%20generated%20examples/vlp_covid19_briefing_poster.pdf) |
 | **`W8`** | S1 *Nature News & Views* Interactive Scrollytelling Page (HTML, EN/PT) | [`vacinas_vlp_scrollable.html`](references/Skill%20generated%20examples/vacinas_vlp_scrollable.html) |
-| **`W8`** | S2 *Science* (AAAS) Continuous Zoom Cinema Page (HTML, EN/PT) | [`vlp_vaccines_science_style.html`](references/Skill%20generated%20examples/vlp_vaccines_science_style.html) |
+| **`W8`** | S2 *Science* (AAAS) Continuous Zoom Cinema Page (HTML, EN/PT) | [`07_Scrollytelling_VLP_Vaccines_Science_AAAS.html`](references/Skill%20generated%20examples/science/07_Scrollytelling_VLP_Vaccines_Science_AAAS.html) |
 | **`W8`** | 16:9 Desktop Scroll Simulator Video (MP4) | [`vacinas_vlp_scrollable_simulador_16x9.mp4`](references/Skill%20generated%20examples/vacinas_vlp_scrollable_simulador_16x9.mp4) |
 | **`W1`** (Nature classic) | Organic Graphical Abstract (JPG) | [`1796771021329.jpg`](references/Skill%20generated%20examples/1796771021329.jpg) |
 | **`W2 / W3`** (Nature classic) | Regenerated Manuscript Figures, 8 pages at 600 DPI (PDF) | [`Mouse2HumanAllFiguresNatureFinal600dpi.pdf`](references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf) |
@@ -46,6 +46,13 @@ An editorial scientific design system and installable AI Agent Skill suite. It c
 | **`W5`** (Nature classic) | 9:16 Animated Short Explainer, ~90 s (MP4) | [`From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4`](references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4) |
 | **`W6`** (Nature classic) | Editorial Slide Deck, 15 slides (PDF) | [`FromMicetoHumansNatureEditorialDeck.pdf`](references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf) |
 | **`W7`** (Nature classic) | 1-Page Visual Literature Briefing, Gabriel et al. 2026 (PDF) | [`infographic_example_gabriel_2026_nature_style.pdf`](references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf) |
+| **`W1A`** (Science AAAS) | Graphical Abstract (PDF + preview JPG) | [`01_W1_Graphical_Abstract_Science_AAAS.pdf`](references/Skill%20generated%20examples/science/01_W1_Graphical_Abstract_Science_AAAS.pdf) |
+| **`W1B`** (Science AAAS) | Section Illustration Plates: Immunology and VOCs / Platforms (JPG ×2) | [`W1B_Plate1_Immunology_Science_AAAS.jpg`](references/Skill%20generated%20examples/science/W1B_Plate1_Immunology_Science_AAAS.jpg) · [`W1B_Plate2_VOCs_Platforms_Science_AAAS.jpg`](references/Skill%20generated%20examples/science/W1B_Plate2_VOCs_Platforms_Science_AAAS.jpg) |
+| **`W2`** (Science AAAS) | Canva-Editable Layered PDF | [`02_W2_Canva_Editable_Layered_Science_AAAS.pdf`](references/Skill%20generated%20examples/science/02_W2_Canva_Editable_Layered_Science_AAAS.pdf) |
+| **`W3`** (Science AAAS) | Statistical Charts C1–C6, 600 DPI (PDF + PNG/SVG/Py/R ZIP) | [`03_W3_Statistical_Charts_Science_AAAS_600dpi.pdf`](references/Skill%20generated%20examples/science/03_W3_Statistical_Charts_Science_AAAS_600dpi.pdf) · [`W3_Charts_C1_C6_PNG_SVG_Py_R_Science_AAAS.zip`](references/Skill%20generated%20examples/science/W3_Charts_C1_C6_PNG_SVG_Py_R_Science_AAAS.zip) |
+| **`W4`** (Science AAAS) | 4:5 Outreach Carousel, 6 slides (PDF + PNG/PDF ZIP) | [`04_W4_Carousel_4x5_Science_AAAS.pdf`](references/Skill%20generated%20examples/science/04_W4_Carousel_4x5_Science_AAAS.pdf) · [`W4_Carousel_6Slides_PNG_PDF_Science_AAAS.zip`](references/Skill%20generated%20examples/science/W4_Carousel_6Slides_PNG_PDF_Science_AAAS.zip) |
+| **`W6`** (Science AAAS) | Editorial Slide Deck, 16:9, 7 slides (PDF + PPTX) | [`05_W6_Slide_Deck_16x9_Science_AAAS.pdf`](references/Skill%20generated%20examples/science/05_W6_Slide_Deck_16x9_Science_AAAS.pdf) · [`05b_W6_Slide_Deck_16x9_Science_AAAS.pptx`](references/Skill%20generated%20examples/science/05b_W6_Slide_Deck_16x9_Science_AAAS.pptx) |
+| **`W7`** (Science AAAS) | 1-Page Literature Briefing (PDF + centerpiece JPG) | [`06_W7_OnePage_Literature_Briefing_Science_AAAS.pdf`](references/Skill%20generated%20examples/science/06_W7_OnePage_Literature_Briefing_Science_AAAS.pdf) · [`06b_W7_Vertical_Infographic_Centerpiece_Science_AAAS.jpg`](references/Skill%20generated%20examples/science/06b_W7_Vertical_Infographic_Centerpiece_Science_AAAS.jpg) |
 
 ---
 
@@ -73,21 +80,21 @@ Evaluate all 8 palettes live across 4 real Python `matplotlib` pure-vector templ
   ```bash
   git clone https://github.com/wapsyed/aesthetic-science.git ~/.agents/skills/nature-news-and-views-style
   ```
-- **Lightweight Offline Skill Bundle (~2 MB):** Download [`nature-news-and-views-style-skill.zip`](https://wapsyed.github.io/aesthetic-science/assets/nature-news-and-views-style-skill.zip) (contains `SKILL.md`, `GEMINI_GEM_INSTRUCTIONS.md`, `README.md`, 11 *Nature* editorial plates, and lightweight preview plates of the generated examples; full multi-page PDFs and MP4 stay linked directly from GitHub).
+- **Offline Skill Bundle:** Download [`nature-news-and-views-style-skill.zip`](https://wapsyed.github.io/aesthetic-science/assets/nature-news-and-views-style-skill.zip) (contains `SKILL.md`, `GEMINI_GEM_INSTRUCTIONS.md`, `README.md`, 11 *Nature* editorial plates, the manifest and the Nature showcase examples; Science AAAS deliverables, MP4 videos and other heavy files stay linked from the manifest and GitHub).
 - **Using ChatGPT, Claude, Imagen, or Midjourney without installing a skill:** click **Copy prompt** on the [live site](https://wapsyed.github.io/aesthetic-science/) — the same self-contained prompt works in any AI and names the workflows, so it can produce figures, carousels, animated videos, slide decks, or 1-page briefings.
 
 ---
 
 ## Repository Contents
 
-- [`SKILL.md`](SKILL.md) — Complete agent skill specification (Workflows 1–7)
+- [`SKILL.md`](SKILL.md) — Complete agent skill specification (Workflows 1–8)
 - [`GEMINI_GEM_INSTRUCTIONS.md`](GEMINI_GEM_INSTRUCTIONS.md) — Ready-to-paste Gemini prompt with GitHub auto-load, Gemini Tasks/Antigravity requirement, clickable `grill-me` questions and PNG-first editable pipeline
 - [`references/References Nature/`](references/References%20Nature/) — 11 curated *Nature News & Views* / *Nature Graphics* editorial reference plates
-- [`references/Skill generated examples/`](references/Skill%20generated%20examples/) — 6 real skill-generated outputs (Graphical Abstract, Regenerated Figures, 4:5 Carousel, 9:16 Video, 16:9 Editorial Deck, 1-Page Literature Briefing)
-- [`index.html`](index.html) — Interactive 3-tab Visual Guide, Nature ColorBrewer & Skill Examples Showcase
+- [`references/Skill generated examples/`](references/Skill%20generated%20examples/) — Real skill-generated outputs in Nature and Science styles, including the `science/` folder with the full Science AAAS deliverable set (W1A graphical abstract, W1B plates, W2 Canva-friendly layered PDF, W3 charts, W4 carousel, W6 deck, W7 briefing, W8 scrollytelling HTML)
+- [`index.html`](index.html) — Interactive 4-tab Visual Guide: Start, ColorBrewer Palettes, Chart Gallery and a Nature × Science style board plus examples showcase
 - [`assets/Nature_News_and_Views_Design_System.pdf`](assets/Nature_News_and_Views_Design_System.pdf) — 4-page A4 Landscape **100% pure-vector PDF** (0 raster images — editable in Canva & Illustrator)
 - [`assets/svg/`](assets/svg/) & [`assets/nature-nv-vector-kit.zip`](assets/nature-nv-vector-kit.zip) — 9 standalone pure-vector chart SVGs (`C1–C9`)
-- [`charts.html`](charts.html) & [`assets/charts/science/`](assets/charts/science/) ? Interactive Chart Gallery: 18 charts in **Nature** and **Science (AAAS)** styles (live Style toggle, White / Cream / Ash / Obsidian surfaces, Python & R code) plus static Science SVGs in `assets/science-chart-svgs.zip`
+- [`charts.html`](charts.html) & [`assets/charts/science/`](assets/charts/science/) — Interactive Chart Gallery: 18 charts in **Nature** and **Science (AAAS)** styles (live Style toggle, White / Cream / Ash / Obsidian surfaces, Python & R code) plus static Science SVGs in `assets/science-chart-svgs.zip`
 - [`assets/colorbrewer/`](assets/colorbrewer/) — Python `matplotlib` generator script + 4 pure-vector ColorBrewer templates
 
 ---

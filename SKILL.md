@@ -531,7 +531,8 @@ When the user asks to create an **interactive scrollable scientific webpage / sc
       - `vlp_covid19_explainer_9x16.mp4` — W5 Mode 5B 9:16 Dynamic UI-Kinetic Mechanistic Explainer Video (`1080×1920 @ 30 fps`, 6 scenes, `1.0×` EN narration, micro-SFX, transparent RGBA sprites, ALL-CAPS bordered captions).
       - `vlp_covid19_briefing_poster.pdf` — W7 1-page hybrid 4-band Visual Literature Briefing / Poster PDF on warm archival cream (`#F5F2EB`).
       - `vacinas_vlp_scrollable.html` — W8 S1 *Nature News & Views* interactive scrollytelling page (continuous zoom cinema, EN | PT toggle).
-      - `vlp_vaccines_science_style.html` — W8 S2 *Science* (AAAS) continuous zoom cinema scrollytelling page (EN | PT toggle).
+      - `science/07_Scrollytelling_VLP_Vaccines_Science_AAAS.html` — W8 S2 *Science* (AAAS) continuous zoom cinema scrollytelling page (Atlas / glossary drawer, EN | PT toggle).
+      - `science/` — full Science (AAAS) deliverable set for the same VLP review: W1A graphical abstract (PDF + JPG), W1B section plates (JPG ×2), W2 Canva-editable layered PDF, W3 statistical charts C1–C6 (600 DPI PDF + PNG/SVG/Py/R ZIP), W4 4:5 carousel (6 slides, PDF + ZIP), W6 16:9 slide deck (PDF + PPTX), W7 one-page literature briefing (PDF + centerpiece JPG).
       - `vacinas_vlp_scrollable_simulador_16x9.mp4` — W8 16:9 desktop scroll simulator preview of the scrollytelling pacing.
 
 ## Visual Verification Checklist

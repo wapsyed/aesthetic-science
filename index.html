@@ -451,11 +451,14 @@
   .sb-cols { margin-left: auto; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--nv-muted); }
   .sb-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .sb-page { position: relative; display: block; border: 1px solid var(--nv-rule); background: var(--nv-band); overflow: hidden; }
+  .sb-open { position: relative; display: block; }
   .sb-page img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top center; }
-  .sb-tag { position: absolute; top: 8px; left: 8px; font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; background: var(--nv-crimson); color: #FFFFFF; padding: 3px 7px; }
+  .sb-tag { position: absolute; top: 8px; left: 8px; font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; background: var(--nv-crimson); color: #FFFFFF; padding: 3px 7px; z-index: 1; }
   .sb-tag-sci { background: var(--nv-navy); }
-  .sb-cta { display: block; padding: 8px 10px; font-size: 12px; font-weight: 700; color: var(--nv-ink); border-top: 1px solid var(--nv-rule); background: #FFFFFF; }
-  .sb-page:hover .sb-cta { color: var(--nv-crimson); }
+  .sb-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 8px 10px; font-size: 12px; font-weight: 700; border-top: 1px solid var(--nv-rule); background: #FFFFFF; }
+  .sb-cta a { color: var(--nv-ink); text-decoration: none; }
+  .sb-cta a:hover { color: var(--nv-crimson); }
+  .sb-cta a + a { color: var(--nv-muted); font-weight: 600; }
   .sb-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .sb-item { border: 1px solid var(--nv-rule); padding: 8px; background: var(--nv-band); }
   .sb-subject { font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--nv-muted); margin-bottom: 6px; }
@@ -3545,27 +3548,11 @@ z
       <div>
         <div class="kicker">Pick a style · Nature × Science</div>
         <h2>Same paper, two editorial systems</h2>
-        <p>Same paper and same data, rendered in two editorial styles. Click any panel to inspect it. More editorial styles are on the way.</p>
+        <p>Same paper and same data, rendered in two editorial styles. Each row pairs the Nature and Science (AAAS) deliverable for the same workflow. Click any panel to open the file. More editorial styles are on the way.</p>
       </div>
     </div>
 
     <div class="style-board">
-      <div class="sb-row">
-        <div class="sb-row-head"><span class="code-badge focal">W8</span><strong>Scrollytelling page</strong><span class="sb-cols">Nature (S1) · Science (S2)</span></div>
-        <div class="sb-pair">
-          <a class="sb-page" href="references/Skill%20generated%20examples/vacinas_vlp_scrollable.html" target="_blank" rel="noopener">
-            <span class="sb-tag">Nature · S1</span>
-            <img src="assets/examples/w8_scrollytelling_s1.png" alt="Nature News and Views S1 scrollytelling page screenshot" loading="lazy"/>
-            <span class="sb-cta">Open Nature page ↗</span>
-          </a>
-          <a class="sb-page" href="references/Skill%20generated%20examples/vlp_vaccines_science_style.html" target="_blank" rel="noopener">
-            <span class="sb-tag sb-tag-sci">Science · S2</span>
-            <img src="assets/examples/w8_scrollytelling_s2.png" alt="Science AAAS S2 scrollytelling page screenshot" loading="lazy"/>
-            <span class="sb-cta">Open Science page ↗</span>
-          </a>
-        </div>
-      </div>
-
       <div class="sb-row">
         <div class="sb-row-head"><span class="code-badge blue">W1</span><strong>Biological illustrations</strong><span class="sb-cols">6 subject pairs · Nature | Science</span></div>
         <div class="sb-grid">
@@ -3687,55 +3674,206 @@ z
       </div>
 
       <div class="sb-row">
-        <div class="sb-row-head"><span class="code-badge">Classic</span><strong>Nature classic deliverables</strong><span class="sb-cols">Science versions coming soon</span></div>
-        <div class="sb-legacy">
-          <div class="sb-legacy-grid">
-            <article class="sb-thumb" data-category="Nature classic · W1" data-num="W1" data-title="W1 · Organic Graphical Abstract (Nature classic)" data-idiom="Nature classic deliverable" data-file="1796771021329.jpg" data-src="assets/examples/w1_graphical_abstract.jpg" data-full-url="references/Skill%20generated%20examples/1796771021329.jpg" data-full-label="Open file ↗">
-              <div onclick="openLightbox(this.closest('.sb-thumb'))">
-                <img src="assets/examples/w1_graphical_abstract.jpg" alt="Organic graphical abstract, Nature style preview" loading="lazy"/>
-                <span class="sb-mini">W1 · Nature classic ↗</span>
-              </div>
-              <ul class="ref-callouts" style="display:none;"><li>Organic graphical abstract, generated with the Nature editorial style.</li></ul>
-            </article>
-            <article class="sb-thumb" data-category="Nature classic · W2/W3" data-num="W2/W3" data-title="W2/W3 · Regenerated Article Figures (Nature classic)" data-idiom="Nature classic deliverable" data-file="Mouse2HumanAllFiguresNatureFinal600dpi.pdf" data-src="assets/examples/w2_regenerated_figures.jpg" data-full-url="references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf" data-full-label="Open file ↗">
-              <div onclick="openLightbox(this.closest('.sb-thumb'))">
-                <img src="assets/examples/w2_regenerated_figures.jpg" alt="Regenerated article figures, Nature style preview" loading="lazy"/>
-                <span class="sb-mini">W2/W3 · Nature classic ↗</span>
-              </div>
-              <ul class="ref-callouts" style="display:none;"><li>Regenerated article figures, generated with the Nature editorial style.</li></ul>
-            </article>
-            <article class="sb-thumb" data-category="Nature classic · W4" data-num="W4" data-title="W4 · 4:5 Outreach Carousel (Nature classic)" data-idiom="Nature classic deliverable" data-file="FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf" data-src="assets/examples/w4_outreach_carousel.jpg" data-full-url="references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf" data-full-label="Open file ↗">
-              <div onclick="openLightbox(this.closest('.sb-thumb'))">
-                <img src="assets/examples/w4_outreach_carousel.jpg" alt="4:5 outreach carousel, Nature style preview" loading="lazy"/>
-                <span class="sb-mini">W4 · Nature classic ↗</span>
-              </div>
-              <ul class="ref-callouts" style="display:none;"><li>4:5 outreach carousel, generated with the Nature editorial style.</li></ul>
-            </article>
-            <article class="sb-thumb" data-category="Nature classic · W5" data-num="W5" data-title="W5 · 9:16 Explainer Video (Nature classic)" data-idiom="Nature classic deliverable" data-file="From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4" data-src="assets/examples/w5_explainer_video.jpg" data-full-url="references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4" data-full-label="Open file ↗">
-              <div onclick="openLightbox(this.closest('.sb-thumb'))">
-                <img src="assets/examples/w5_explainer_video.jpg" alt="9:16 explainer video, Nature style preview" loading="lazy"/>
-                <span class="sb-mini">W5 · Nature classic ↗</span>
-              </div>
-              <ul class="ref-callouts" style="display:none;"><li>9:16 explainer video, generated with the Nature editorial style.</li></ul>
-            </article>
-            <article class="sb-thumb" data-category="Nature classic · W6" data-num="W6" data-title="W6 · Editorial Slide Deck (Nature classic)" data-idiom="Nature classic deliverable" data-file="FromMicetoHumansNatureEditorialDeck.pdf" data-src="assets/examples/w6_editorial_deck.jpg" data-full-url="references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf" data-full-label="Open file ↗">
-              <div onclick="openLightbox(this.closest('.sb-thumb'))">
-                <img src="assets/examples/w6_editorial_deck.jpg" alt="Editorial slide deck, Nature style preview" loading="lazy"/>
-                <span class="sb-mini">W6 · Nature classic ↗</span>
-              </div>
-              <ul class="ref-callouts" style="display:none;"><li>Editorial slide deck, generated with the Nature editorial style.</li></ul>
-            </article>
-            <article class="sb-thumb" data-category="Nature classic · W7" data-num="W7" data-title="W7 · 1-Page Literature Briefing (Nature classic)" data-idiom="Nature classic deliverable" data-file="infographic_example_gabriel_2026_nature_style.pdf" data-src="assets/examples/w7_literature_briefing.jpg" data-full-url="references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf" data-full-label="Open file ↗">
-              <div onclick="openLightbox(this.closest('.sb-thumb'))">
-                <img src="assets/examples/w7_literature_briefing.jpg" alt="1-page literature briefing, Nature style preview" loading="lazy"/>
-                <span class="sb-mini">W7 · Nature classic ↗</span>
-              </div>
-              <ul class="ref-callouts" style="display:none;"><li>1-page literature briefing, generated with the Nature editorial style.</li></ul>
-            </article>
+        <div class="sb-row-head"><span class="code-badge focal">W1A</span><strong>Graphical abstract</strong><span class="sb-cols">Nature | Science</span></div>
+        <div class="sb-pair">
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/1796771021329.jpg" target="_blank" rel="noopener">
+              <span class="sb-tag">Nature · Classic</span>
+              <img src="assets/examples/w1_graphical_abstract.jpg" alt="Nature classic organic graphical abstract" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/1796771021329.jpg" target="_blank" rel="noopener">Open Nature JPG ↗</a>
+            </div>
+          </div>
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/science/01_W1_Graphical_Abstract_Science_AAAS.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag sb-tag-sci">Science · AAAS</span>
+              <img src="assets/examples/sci_w1a_graphical_abstract.jpg" alt="Science AAAS graphical abstract for VLP-based COVID-19 vaccines" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/science/01_W1_Graphical_Abstract_Science_AAAS.pdf" target="_blank" rel="noopener">Open Science PDF ↗</a>
+              <a href="references/Skill%20generated%20examples/science/01a_W1_Graphical_Abstract_Science_AAAS.jpg" target="_blank" rel="noopener">JPG ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-row">
+        <div class="sb-row-head"><span class="code-badge navy">W1B</span><strong>Section illustration plates</strong><span class="sb-cols">Nature | Science</span></div>
+        <div class="sb-pair">
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/vlp_covid19_review_suite.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag">Nature · Mode 1B</span>
+              <img src="assets/examples/w1b_vlp_sec1_immunology.jpg" alt="Nature style review illustration suite, section 1 immunology" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/vlp_covid19_review_suite.pdf" target="_blank" rel="noopener">Open Nature PDF ↗</a>
+            </div>
+          </div>
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/science/W1B_Plate1_Immunology_Science_AAAS.jpg" target="_blank" rel="noopener">
+              <span class="sb-tag sb-tag-sci">Science · Plates</span>
+              <img src="assets/examples/sci_w1b_plate1.jpg" alt="Science AAAS plate 1, VLP immunology and classification" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/science/W1B_Plate1_Immunology_Science_AAAS.jpg" target="_blank" rel="noopener">Open Plate 1 ↗</a>
+              <a href="references/Skill%20generated%20examples/science/W1B_Plate2_VOCs_Platforms_Science_AAAS.jpg" target="_blank" rel="noopener">Plate 2 ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-row">
+        <div class="sb-row-head"><span class="code-badge cream">W2</span><strong>Canva-editable layered PDF</strong><span class="sb-cols">Science sample</span></div>
+        <div class="sb-pair">
+          <div class="sb-placeholder">
+            <strong>No separate Nature W2 sample</strong>
+            <span>The Nature layered Canva output is covered by the regenerated manuscript figures in W3.</span>
+          </div>
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/science/02_W2_Canva_Editable_Layered_Science_AAAS.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag sb-tag-sci">Science · Editable</span>
+              <img src="assets/examples/sci_w2_canva_layered.jpg" alt="Science AAAS Canva-editable layered PDF preview" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/science/02_W2_Canva_Editable_Layered_Science_AAAS.pdf" target="_blank" rel="noopener">Open Science PDF ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-row">
+        <div class="sb-row-head"><span class="code-badge blue">W3</span><strong>Statistical charts</strong><span class="sb-cols">Nature | Science</span></div>
+        <div class="sb-pair">
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag">Nature · Classic</span>
+              <img src="assets/examples/w2_regenerated_figures.jpg" alt="Nature classic regenerated manuscript figures preview" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf" target="_blank" rel="noopener">Open Nature PDF ↗</a>
+            </div>
+          </div>
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/science/03_W3_Statistical_Charts_Science_AAAS_600dpi.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag sb-tag-sci">Science · 600 DPI</span>
+              <img src="assets/examples/sci_w3_statistical_charts.jpg" alt="Science AAAS statistical charts preview, efficacy of WHO-approved COVID-19 vaccines" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/science/03_W3_Statistical_Charts_Science_AAAS_600dpi.pdf" target="_blank" rel="noopener">Open Science PDF ↗</a>
+              <a href="references/Skill%20generated%20examples/science/W3_Charts_C1_C6_PNG_SVG_Py_R_Science_AAAS.zip" target="_blank" rel="noopener">PNG/SVG/Py/R ZIP ↗</a>
+              <a href="references/Skill%20generated%20examples/science/W3_Charts_C1_C6_Science_AAAS_600dpi.pdf" target="_blank" rel="noopener">C1–C6 PDF ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-row">
+        <div class="sb-row-head"><span class="code-badge">W4</span><strong>4:5 outreach carousel</strong><span class="sb-cols">Nature | Science</span></div>
+        <div class="sb-pair">
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag">Nature · Classic</span>
+              <img src="assets/examples/w4_outreach_carousel.jpg" alt="Nature classic 4:5 outreach carousel preview" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf" target="_blank" rel="noopener">Open Nature PDF ↗</a>
+            </div>
+          </div>
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/science/04_W4_Carousel_4x5_Science_AAAS.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag sb-tag-sci">Science · 6 slides</span>
+              <img src="assets/examples/sci_w4_carousel.jpg" alt="Science AAAS 4:5 carousel slide preview" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/science/04_W4_Carousel_4x5_Science_AAAS.pdf" target="_blank" rel="noopener">Open Science PDF ↗</a>
+              <a href="references/Skill%20generated%20examples/science/W4_Carousel_6Slides_PNG_PDF_Science_AAAS.zip" target="_blank" rel="noopener">PNG/PDF ZIP ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-row">
+        <div class="sb-row-head"><span class="code-badge video">W5</span><strong>Explainer video</strong><span class="sb-cols">Nature | Science video coming soon</span></div>
+        <div class="sb-pair">
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4" target="_blank" rel="noopener">
+              <span class="sb-tag">Nature · Classic</span>
+              <img src="assets/examples/w5_explainer_video.jpg" alt="Nature classic 9:16 explainer video preview" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4" target="_blank" rel="noopener">Watch Nature MP4 ↗</a>
+            </div>
           </div>
           <div class="sb-placeholder">
-            <strong>More Science examples coming soon</strong>
-            <span>Science (AAAS) versions of the carousel, explainer video, slide deck and 1-page briefing will land here in a future update.</span>
+            <strong>Science video coming soon</strong>
+            <span>A Science (AAAS) explainer video is not part of this drop yet. The Nature 9:16 short is on the left.</span>
+          </div>
+        </div>
+      </div>
+      <div class="sb-row">
+        <div class="sb-row-head"><span class="code-badge blue">W6</span><strong>16:9 slide deck</strong><span class="sb-cols">Nature | Science</span></div>
+        <div class="sb-pair">
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag">Nature · Classic</span>
+              <img src="assets/examples/w6_editorial_deck.jpg" alt="Nature classic editorial slide deck preview" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf" target="_blank" rel="noopener">Open Nature PDF ↗</a>
+            </div>
+          </div>
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/science/05_W6_Slide_Deck_16x9_Science_AAAS.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag sb-tag-sci">Science · 7 slides</span>
+              <img src="assets/examples/sci_w6_slide_deck.jpg" alt="Science AAAS 16:9 slide deck cover preview" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/science/05_W6_Slide_Deck_16x9_Science_AAAS.pdf" target="_blank" rel="noopener">Open Science PDF ↗</a>
+              <a href="references/Skill%20generated%20examples/science/05b_W6_Slide_Deck_16x9_Science_AAAS.pptx" target="_blank" rel="noopener">PPTX ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-row">
+        <div class="sb-row-head"><span class="code-badge briefing">W7</span><strong>1-page literature briefing</strong><span class="sb-cols">Nature | Science</span></div>
+        <div class="sb-pair">
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag">Nature · Classic</span>
+              <img src="assets/examples/w7_literature_briefing.jpg" alt="Nature classic 1-page literature briefing preview" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf" target="_blank" rel="noopener">Open Nature PDF ↗</a>
+            </div>
+          </div>
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/science/06_W7_OnePage_Literature_Briefing_Science_AAAS.pdf" target="_blank" rel="noopener">
+              <span class="sb-tag sb-tag-sci">Science · One page</span>
+              <img src="assets/examples/sci_w7_literature_briefing.jpg" alt="Science AAAS one-page literature briefing preview" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/science/06_W7_OnePage_Literature_Briefing_Science_AAAS.pdf" target="_blank" rel="noopener">Open Science PDF ↗</a>
+              <a href="references/Skill%20generated%20examples/science/06b_W7_Vertical_Infographic_Centerpiece_Science_AAAS.jpg" target="_blank" rel="noopener">Centerpiece JPG ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-row">
+        <div class="sb-row-head"><span class="code-badge focal">W8</span><strong>Scrollytelling page</strong><span class="sb-cols">Nature (S1) · Science (S2)</span></div>
+        <div class="sb-pair">
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/vacinas_vlp_scrollable.html" target="_blank" rel="noopener">
+              <span class="sb-tag">Nature · S1</span>
+              <img src="assets/examples/w8_scrollytelling_s1.png" alt="Nature News and Views S1 scrollytelling page screenshot" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/vacinas_vlp_scrollable.html" target="_blank" rel="noopener">Open Nature page ↗</a>
+            </div>
+          </div>
+          <div class="sb-page">
+            <a class="sb-open" href="references/Skill%20generated%20examples/science/07_Scrollytelling_VLP_Vaccines_Science_AAAS.html" target="_blank" rel="noopener">
+              <span class="sb-tag sb-tag-sci">Science · S2</span>
+              <img src="assets/examples/w8_scrollytelling_s2.png" alt="Science AAAS S2 scrollytelling page screenshot" loading="lazy"/>
+            </a>
+            <div class="sb-cta">
+              <a href="references/Skill%20generated%20examples/science/07_Scrollytelling_VLP_Vaccines_Science_AAAS.html" target="_blank" rel="noopener">Open Science page ↗</a>
+            </div>
           </div>
         </div>
       </div>
@@ -3866,6 +4004,168 @@ z
         </div>
       </article>
 
+    </div>
+
+    <div class="block-head" id="science-examples">
+      <div>
+        <div class="kicker">Science (AAAS) deliverables · references/Skill generated examples/science/</div>
+        <h2>Science (AAAS) Examples — Same VLP Paper, AAAS Editorial System</h2>
+        <p>Full Science (AAAS) deliverables for the same open-access review: Barlow Condensed headings, Inter body text, Roboto Mono readouts, thin-ink illustration and Ash, Obsidian, blue and burnt-orange surfaces. Click any preview to inspect full size, or open the high-res file in a new tab.</p>
+      </div>
+    </div>
+
+    <div class="examples-grid">
+      <article class="ex-card" data-num="W1A · Science" data-category="Science AAAS · W1A · Science" data-title="Graphical Abstract (Science AAAS)" data-idiom="Science (AAAS) editorial style" data-file="01_W1_Graphical_Abstract_Science_AAAS.pdf" data-src="assets/examples/sci_w1a_graphical_abstract.jpg" data-full-url="references/Skill generated examples/science/01_W1_Graphical_Abstract_Science_AAAS.pdf" data-full-label="Open PDF ↗">
+        <div class="ex-card-top">
+          <span class="code-badge focal">W1A · Science</span>
+          <span class="ex-spec">PDF · 2720 px · Science AAAS</span>
+        </div>
+        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
+          <img src="assets/examples/sci_w1a_graphical_abstract.jpg" alt="Science AAAS graphical abstract for VLP-based COVID-19 vaccines" loading="lazy"/>
+          <span class="zoom-hint">Inspect ↗</span>
+        </div>
+        <div class="ex-body">
+          <h3>Graphical Abstract (Science AAAS)</h3>
+          <p class="ex-desc">Science (AAAS) graphical abstract for the VLP review: Barlow Condensed headings, Inter body text, thin-ink biological art and the blue-orange Science palette on white.</p>
+          <div class="ex-actions">
+            <a class="btn btn-sm btn-primary" href="references/Skill generated examples/science/01_W1_Graphical_Abstract_Science_AAAS.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+            <a class="btn btn-sm" href="references/Skill generated examples/science/01a_W1_Graphical_Abstract_Science_AAAS.jpg" target="_blank" rel="noopener">Preview JPG ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ex-card" data-num="W1B · Science" data-category="Science AAAS · W1B · Science" data-title="Section Illustration Plates (Science AAAS)" data-idiom="Science (AAAS) editorial style" data-file="W1B_Plate1_Immunology_Science_AAAS.jpg" data-src="assets/examples/sci_w1b_plate1.jpg" data-full-url="references/Skill generated examples/science/W1B_Plate1_Immunology_Science_AAAS.jpg" data-full-label="Open Plate 1 ↗">
+        <div class="ex-card-top">
+          <span class="code-badge navy">W1B · Science</span>
+          <span class="ex-spec">2 Plates · JPG · Science AAAS</span>
+        </div>
+        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
+          <img src="assets/examples/sci_w1b_plate1.jpg" alt="Science AAAS section plate 1 on VLP immunology" loading="lazy"/>
+          <span class="zoom-hint">Inspect ↗</span>
+        </div>
+        <div class="ex-body">
+          <h3>Section Illustration Plates (Science AAAS)</h3>
+          <p class="ex-desc">Two Science (AAAS) section plates: Plate 1 maps VLP immunology and classification, Plate 2 covers variants of concern and VLP platforms with thin black outlines.</p>
+          <div class="ex-actions">
+            <a class="btn btn-sm btn-primary" href="references/Skill generated examples/science/W1B_Plate1_Immunology_Science_AAAS.jpg" target="_blank" rel="noopener">Open Plate 1 ↗</a>
+            <a class="btn btn-sm" href="references/Skill generated examples/science/W1B_Plate2_VOCs_Platforms_Science_AAAS.jpg" target="_blank" rel="noopener">Open Plate 2 ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ex-card" data-num="W2 · Science" data-category="Science AAAS · W2 · Science" data-title="Canva-Editable Layered PDF (Science AAAS)" data-idiom="Science (AAAS) editorial style" data-file="02_W2_Canva_Editable_Layered_Science_AAAS.pdf" data-src="assets/examples/sci_w2_canva_layered.jpg" data-full-url="references/Skill generated examples/science/02_W2_Canva_Editable_Layered_Science_AAAS.pdf" data-full-label="Open PDF ↗">
+        <div class="ex-card-top">
+          <span class="code-badge cream">W2 · Science</span>
+          <span class="ex-spec">PDF · Layered editable · Science AAAS</span>
+        </div>
+        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
+          <img src="assets/examples/sci_w2_canva_layered.jpg" alt="Science AAAS Canva-editable layered PDF preview" loading="lazy"/>
+          <span class="zoom-hint">Inspect ↗</span>
+        </div>
+        <div class="ex-body">
+          <h3>Canva-Editable Layered PDF (Science AAAS)</h3>
+          <p class="ex-desc">Layered Science (AAAS) PDF built for direct editing in Canva or Illustrator, with every plate, label and callout kept as a separate element.</p>
+          <div class="ex-actions">
+            <a class="btn btn-sm btn-primary" href="references/Skill generated examples/science/02_W2_Canva_Editable_Layered_Science_AAAS.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ex-card" data-num="W3 · Science" data-category="Science AAAS · W3 · Science" data-title="Statistical Charts C1–C6 (Science AAAS)" data-idiom="Science (AAAS) editorial style" data-file="03_W3_Statistical_Charts_Science_AAAS_600dpi.pdf" data-src="assets/examples/sci_w3_statistical_charts.jpg" data-full-url="references/Skill generated examples/science/03_W3_Statistical_Charts_Science_AAAS_600dpi.pdf" data-full-label="Open PDF ↗">
+        <div class="ex-card-top">
+          <span class="code-badge blue">W3 · Science</span>
+          <span class="ex-spec">6 Charts · 600 DPI · PDF + PNG/SVG + Py/R</span>
+        </div>
+        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
+          <img src="assets/examples/sci_w3_statistical_charts.jpg" alt="Science AAAS statistical chart comparing COVID-19 vaccine efficacy" loading="lazy"/>
+          <span class="zoom-hint">Inspect ↗</span>
+        </div>
+        <div class="ex-body">
+          <h3>Statistical Charts C1–C6 (Science AAAS)</h3>
+          <p class="ex-desc">Six Science (AAAS) statistical charts at 600 DPI: efficacy benchmarks, clinical pipeline, convergent VOC mutations, platform summary, structural engineering gains and expression hosts.</p>
+          <div class="ex-actions">
+            <a class="btn btn-sm btn-primary" href="references/Skill generated examples/science/03_W3_Statistical_Charts_Science_AAAS_600dpi.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+            <a class="btn btn-sm" href="references/Skill generated examples/science/W3_Charts_C1_C6_PNG_SVG_Py_R_Science_AAAS.zip" target="_blank" rel="noopener">PNG/SVG/Py/R ZIP ↗</a>
+            <a class="btn btn-sm" href="references/Skill generated examples/science/W3_Charts_C1_C6_Science_AAAS_600dpi.pdf" target="_blank" rel="noopener">C1–C6 PDF ↗</a>
+            <a class="btn btn-sm" href="references/Skill generated examples/science/03b_W3_VLP_Efficacy_Chart_Science_AAAS_600dpi.png" target="_blank" rel="noopener">C1 PNG ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ex-card" data-num="W4 · Science" data-category="Science AAAS · W4 · Science" data-title="4:5 Outreach Carousel (Science AAAS)" data-idiom="Science (AAAS) editorial style" data-file="04_W4_Carousel_4x5_Science_AAAS.pdf" data-src="assets/examples/sci_w4_carousel.jpg" data-full-url="references/Skill generated examples/science/04_W4_Carousel_4x5_Science_AAAS.pdf" data-full-label="Open PDF ↗">
+        <div class="ex-card-top">
+          <span class="code-badge blue">W4 · Science</span>
+          <span class="ex-spec">6 Slides · 4:5 · PDF + PNG</span>
+        </div>
+        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
+          <img src="assets/examples/sci_w4_carousel.jpg" alt="Science AAAS 4:5 outreach carousel slide preview" loading="lazy"/>
+          <span class="zoom-hint">Inspect ↗</span>
+        </div>
+        <div class="ex-body">
+          <h3>4:5 Outreach Carousel (Science AAAS)</h3>
+          <p class="ex-desc">Six-slide Science (AAAS) carousel in 4:5 format, using Ash and Obsidian surfaces with blue and burnt-orange accents, Barlow Condensed headlines and Roboto Mono readouts.</p>
+          <div class="ex-actions">
+            <a class="btn btn-sm btn-primary" href="references/Skill generated examples/science/04_W4_Carousel_4x5_Science_AAAS.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+            <a class="btn btn-sm" href="references/Skill generated examples/science/W4_Carousel_6Slides_PNG_PDF_Science_AAAS.zip" target="_blank" rel="noopener">PNG/PDF ZIP ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ex-card" data-num="W6 · Science" data-category="Science AAAS · W6 · Science" data-title="Editorial Slide Deck 16:9 (Science AAAS)" data-idiom="Science (AAAS) editorial style" data-file="05_W6_Slide_Deck_16x9_Science_AAAS.pdf" data-src="assets/examples/sci_w6_slide_deck.jpg" data-full-url="references/Skill generated examples/science/05_W6_Slide_Deck_16x9_Science_AAAS.pdf" data-full-label="Open PDF ↗">
+        <div class="ex-card-top">
+          <span class="code-badge blue">W6 · Science</span>
+          <span class="ex-spec">7 Slides · 16:9 · PDF + PPTX</span>
+        </div>
+        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
+          <img src="assets/examples/sci_w6_slide_deck.jpg" alt="Science AAAS 16:9 slide deck cover preview" loading="lazy"/>
+          <span class="zoom-hint">Inspect ↗</span>
+        </div>
+        <div class="ex-body">
+          <h3>Editorial Slide Deck 16:9 (Science AAAS)</h3>
+          <p class="ex-desc">Seven-slide Science (AAAS) deck on an Obsidian surface with a burnt-orange rule, Barlow Condensed titles and blue accents for data and callouts.</p>
+          <div class="ex-actions">
+            <a class="btn btn-sm btn-primary" href="references/Skill generated examples/science/05_W6_Slide_Deck_16x9_Science_AAAS.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+            <a class="btn btn-sm" href="references/Skill generated examples/science/05b_W6_Slide_Deck_16x9_Science_AAAS.pptx" target="_blank" rel="noopener">Open PPTX ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ex-card" data-num="W7 · Science" data-category="Science AAAS · W7 · Science" data-title="1-Page Literature Briefing (Science AAAS)" data-idiom="Science (AAAS) editorial style" data-file="06_W7_OnePage_Literature_Briefing_Science_AAAS.pdf" data-src="assets/examples/sci_w7_literature_briefing.jpg" data-full-url="references/Skill generated examples/science/06_W7_OnePage_Literature_Briefing_Science_AAAS.pdf" data-full-label="Open PDF ↗">
+        <div class="ex-card-top">
+          <span class="code-badge briefing">W7 · Science</span>
+          <span class="ex-spec">1 Page · A4 PDF + JPG centerpiece</span>
+        </div>
+        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
+          <img src="assets/examples/sci_w7_literature_briefing.jpg" alt="Science AAAS one-page literature briefing preview" loading="lazy"/>
+          <span class="zoom-hint">Inspect ↗</span>
+        </div>
+        <div class="ex-body">
+          <h3>1-Page Literature Briefing (Science AAAS)</h3>
+          <p class="ex-desc">One-page Science (AAAS) literature briefing with a vertical infographic centerpiece, DOI provenance and a two-column synthesis on a white or Ash surface.</p>
+          <div class="ex-actions">
+            <a class="btn btn-sm btn-primary" href="references/Skill generated examples/science/06_W7_OnePage_Literature_Briefing_Science_AAAS.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+            <a class="btn btn-sm" href="references/Skill generated examples/science/06b_W7_Vertical_Infographic_Centerpiece_Science_AAAS.jpg" target="_blank" rel="noopener">Centerpiece JPG ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ex-card" data-num="W8 · Science" data-category="Science AAAS · W8 · Science" data-title="Interactive Scrollytelling Page S2 (Science AAAS)" data-idiom="Science (AAAS) editorial style" data-file="07_Scrollytelling_VLP_Vaccines_Science_AAAS.html" data-src="assets/examples/w8_scrollytelling_s2.png" data-full-url="references/Skill generated examples/science/07_Scrollytelling_VLP_Vaccines_Science_AAAS.html" data-full-label="Open Science page ↗">
+        <div class="ex-card-top">
+          <span class="code-badge focal">W8 · Science</span>
+          <span class="ex-spec">HTML · EN/PT · Science AAAS</span>
+        </div>
+        <div class="ex-thumb-wrap" onclick="openLightbox(this.closest('.ex-card'))">
+          <img src="assets/examples/w8_scrollytelling_s2.png" alt="Science AAAS S2 scrollytelling page screenshot" loading="lazy"/>
+          <span class="zoom-hint">Inspect ↗</span>
+        </div>
+        <div class="ex-body">
+          <h3>Interactive Scrollytelling Page S2 (Science AAAS)</h3>
+          <p class="ex-desc">Self-contained Science (AAAS) scrollytelling page for Prates-Syed et al. (2021) with continuous zoom cinema, an Atlas and glossary drawer and a live EN | PT toggle.</p>
+          <div class="ex-actions">
+            <a class="btn btn-sm btn-primary" href="references/Skill generated examples/science/07_Scrollytelling_VLP_Vaccines_Science_AAAS.html" target="_blank" rel="noopener">Open Science page ↗</a>
+          </div>
+        </div>
+      </article>
     </div>
 
     <details class="fold" id="charts-fold">
