@@ -10,7 +10,7 @@ An editorial scientific design system and installable AI Agent Skill suite (**St
 
 ---
 
-## 7 Built-In Workflows
+## 8 Built-In Workflows
 
 | Code | Workflow | Output & Key Guarantees |
 | :--- | :--- | :--- |
@@ -21,6 +21,7 @@ An editorial scientific design system and installable AI Agent Skill suite (**St
 | **`W5`** | **Animated Scientific Explainer Videos (`9:16` ~90–120 s & `16:9`, HTML5/Canvas/SVG + headless Chrome or HyperFrames)** | **Mode 5C (default) — Nature × Kurzgesagt Continuous Biological Cinema:** zero static slides/lists; white graph-paper cover at `t=0` diving into a living world (parallax molecules, synaptic constellations, fluid waves, cosmic pull-back); bespoke transparent Nature PNGs + deterministic canvas 2D/SVG. **Mode 5D — Pure-Visual Editorial Collage × Mechanistic Hybrid (Vox):** zero text cards on stage, tinted archival backgrounds, halftone cutouts, torn cobalt sky, spotlights, trend curves, gears/switches. **Universal captions:** `44px` bold 3–5 word **verbatim** primary + `24px` second-language sub-caption in a top pill, synced to real speech pauses. **Audio:** brisk female narration (Kore/Aoede) with ~0.4 s breaths, 112 BPM synth score + punchy SFX. **Audit:** 3×3 pre-render contact sheet. Mode 5B UI-Kinetic and 5A Cream optional. |
 | **`W6`** | **Minimalist *Nature* Editorial Slide Decks (`.pptx` + PDF)** | Widescreen 16:9 archival cream (`#F5F2EB`) interiors + dark navy (`#0F2B4C`) bookends, zero rounded beige boxes & zero generic bullets, pure `#C8C2B4` hairline grids, booktabs tables, `Georgia` + `Arial`, custom 600 DPI `matplotlib` charts, seamlessly feathered illustrations, grounded speaker notes, and post-delivery Canva layered `.pdf` offer (`W2`). |
 | **`W7`** | **Posters & Full-Article 1-Page Visual Literature Briefings** | Strictly **1-page portrait A4/Letter sheet** (`E1` print-ready non-editable `.pdf`, or `E2` Nature-style PNG first + layered Canva `.pdf`) on warm cream (`#F5F2EB`) as a **hybrid sheet**: live HTML masthead (serif title, authors, affiliations, crimson kicker, DOI — no KPI strip) → **one integrated `3:4` organic infographic** with arrows, numbered highlights, icons, integrated charts and limits-as-icons (auto-cropped of empty margins and any baked-in title, fused with `mix-blend-mode: multiply`) → **original 2-column synthesis** of the full abstract (no verbatim copyrighted text) → provenance footer with citation, PMCID/DOI and data verification. Audited to **1 page at 93–97% fill, zero dead space**. |
+| **`W8`** | **Interactive Scientific Scrollytelling Web Pages (`S1` Nature News & Views OR `S2` Science AAAS Continuous Zoom Cinema)** | Self-contained, mobile-optimized interactive HTML5 scrollytelling page: fixed `100vw × 100dvh` cinema stage, continuous lerped macro↔micro zoom camera, one compact floating text card per beat, live SVG molecular callouts, slide-over interactive Atlas/data drawer, built-in **live bilingual `EN | PT` toggle**, dedicated mobile art direction, and optional `16:9` desktop scroll-simulator video. S1 uses organic Nature airbrush art; S2 uses crisp thin black outlines + Burnt Orange/Amber Science palette. |
 
 ---
 
@@ -28,12 +29,15 @@ An editorial scientific design system and installable AI Agent Skill suite (**St
 
 | Workflow | Deliverable | File |
 | :--- | :--- | :--- |
-| **`W1`** | 3-Panel Organic Graphical Abstract (`a–c`) | [`1796771021329.jpg`](references/Skill%20generated%20examples/1796771021329.jpg) |
-| **`W2 / W3`** | Regenerated Manuscript Figures (8 pp., 600 DPI) | [`Mouse2HumanAllFiguresNatureFinal600dpi.pdf`](references/Skill%20generated%20examples/Mouse2HumanAllFiguresNatureFinal600dpi.pdf) |
-| **`W4`** | 4:5 Outreach Carousel (6 slides, PT-BR, warm cream) | [`FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf`](references/Skill%20generated%20examples/FromMicetoHumansCarrosselNatureNewsAndViewsHQ.pdf) |
-| **`W5`** | 9:16 Animated Short Explainer (~90s, PT-BR, captions) | [`From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4`](references/Skill%20generated%20examples/From_Mice_to_Humans_Short_90s_Nature_NewsAndViews.mp4) |
-| **`W6`** | Minimalist *Nature* Editorial Slide Deck (15 slides, EN) | [`FromMicetoHumansNatureEditorialDeck.pdf`](references/Skill%20generated%20examples/FromMicetoHumansNatureEditorialDeck.pdf) |
-| **`W7`** | 1-Page Full-Article Visual Literature Briefing (Gabriel et al. 2026) | [`infographic_example_gabriel_2026_nature_style.pdf`](references/Skill%20generated%20examples/infographic_example_gabriel_2026_nature_style.pdf) |
+| **`W1`** | Mode 1A Integrative Graphical Abstract (`a–c`, PNG) | [`vlp_covid19_graphical_abstract.png`](references/Skill%20generated%20examples/vlp_covid19_graphical_abstract.png) |
+| **`W1`** | Mode 1B Review Illustration Suite (3 figures + captions, PDF) | [`vlp_covid19_review_suite.pdf`](references/Skill%20generated%20examples/vlp_covid19_review_suite.pdf) |
+| **`W1`** | Mode 1B Section 1 Conceptual Illustration (PNG) | [`vlp_covid19_sec1_immunology_classification.png`](references/Skill%20generated%20examples/vlp_covid19_sec1_immunology_classification.png) |
+| **`W1`** | Mode 1B Sections 2–4 Conceptual Illustration (PNG) | [`vlp_covid19_sec2_4_vocs_vlp_platforms.png`](references/Skill%20generated%20examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png) |
+| **`W5`** | Mode 5B 9:16 Dynamic UI-Kinetic Mechanistic Explainer Video (MP4) | [`vlp_covid19_explainer_9x16.mp4`](references/Skill%20generated%20examples/vlp_covid19_explainer_9x16.mp4) |
+| **`W7`** | 1-page Hybrid Visual Literature Briefing / Poster (PDF) | [`vlp_covid19_briefing_poster.pdf`](references/Skill%20generated%20examples/vlp_covid19_briefing_poster.pdf) |
+| **`W8`** | S1 *Nature News & Views* Interactive Scrollytelling Page (HTML, EN/PT) | [`vacinas_vlp_scrollable.html`](references/Skill%20generated%20examples/vacinas_vlp_scrollable.html) |
+| **`W8`** | S2 *Science* (AAAS) Continuous Zoom Cinema Page (HTML, EN/PT) | [`vlp_vaccines_science_style.html`](references/Skill%20generated%20examples/vlp_vaccines_science_style.html) |
+| **`W8`** | 16:9 Desktop Scroll Simulator Video (MP4) | [`vacinas_vlp_scrollable_simulador_16x9.mp4`](references/Skill%20generated%20examples/vacinas_vlp_scrollable_simulador_16x9.mp4) |
 
 ---
 

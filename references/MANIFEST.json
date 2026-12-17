@@ -109,6 +109,18 @@
   ],
   "examples": [
     {
+      "path": "references/Skill generated examples/vacinas_vlp_scrollable.html",
+      "bytes": 2471033,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vacinas_vlp_scrollable.html",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vacinas_vlp_scrollable.html"
+    },
+    {
+      "path": "references/Skill generated examples/vacinas_vlp_scrollable_simulador_16x9.mp4",
+      "bytes": 18837494,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vacinas_vlp_scrollable_simulador_16x9.mp4",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vacinas_vlp_scrollable_simulador_16x9.mp4"
+    },
+    {
       "path": "references/Skill generated examples/vlp_covid19_briefing_poster.pdf",
       "bytes": 970146,
       "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_briefing_poster.pdf",
@@ -143,6 +155,12 @@
       "bytes": 848580,
       "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png",
       "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png"
+    },
+    {
+      "path": "references/Skill generated examples/vlp_vaccines_science_style.html",
+      "bytes": 2718764,
+      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_vaccines_science_style.html",
+      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_vaccines_science_style.html"
     }
   ]
 }
