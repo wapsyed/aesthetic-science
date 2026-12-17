@@ -1,0 +1,38 @@
+# Reference Manifest — direct raw links (plates, examples, previews)
+
+**Optional visual enrichment only.** If a file cannot be downloaded in your environment (binary blocked, sandbox, mobile), skip it and continue with the embedded specification — never report a failure or block the deliverable. **Prefer the lightweight previews below** (small JPGs) over the heavy PDF/MP4/PNG examples.
+
+## Core files
+- SKILL.md (raw): https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/SKILL.md
+- SKILL.md (mirror): https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/SKILL.md
+- Live visual guide: https://wapsyed.github.io/aesthetic-science/
+- Contents API (fallback listing): https://api.github.com/repos/wapsyed/aesthetic-science/contents/references
+- This manifest as JSON: https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/MANIFEST.json (mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/MANIFEST.json)
+
+## Lightweight previews (5 JPGs — prefer these)
+- w1a_vlp_graphical_abstract.jpg (149 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1a_vlp_graphical_abstract.jpg
+- w1b_vlp_sec1_immunology.jpg (147 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1b_vlp_sec1_immunology.jpg
+- w1b_vlp_sec2_4_platforms.jpg (179 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1b_vlp_sec2_4_platforms.jpg
+- w5_vlp_explainer_video.jpg (134 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w5_vlp_explainer_video.jpg
+- w7_vlp_briefing_poster.jpg (419 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w7_vlp_briefing_poster.jpg
+
+## Nature editorial reference plates (11)
+- IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png (153 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png
+- IMG_587e3b20-a689-4a0e-83e9-5aac320c8c1b.jpg (71 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_587e3b20-a689-4a0e-83e9-5aac320c8c1b.jpg · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_587e3b20-a689-4a0e-83e9-5aac320c8c1b.jpg
+- IMG_64179c08-deb8-44e6-8543-696cb6c2620a.jpg (48 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_64179c08-deb8-44e6-8543-696cb6c2620a.jpg · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_64179c08-deb8-44e6-8543-696cb6c2620a.jpg
+- IMG_91593fc3-d6b4-41fc-ac03-514b024cdaaf.png (51 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_91593fc3-d6b4-41fc-ac03-514b024cdaaf.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_91593fc3-d6b4-41fc-ac03-514b024cdaaf.png
+- IMG_95fe7203-13bb-49f0-a27a-126da90f91a9.png (67 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_95fe7203-13bb-49f0-a27a-126da90f91a9.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_95fe7203-13bb-49f0-a27a-126da90f91a9.png
+- IMG_962501a6-4681-47b8-b581-b0b76e804acd.png (64 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_962501a6-4681-47b8-b581-b0b76e804acd.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_962501a6-4681-47b8-b581-b0b76e804acd.png
+- IMG_c2440b35-3e7a-41af-a039-f2186fb59475.jpg (63 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_c2440b35-3e7a-41af-a039-f2186fb59475.jpg · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_c2440b35-3e7a-41af-a039-f2186fb59475.jpg
+- IMG_db0e2105-d66f-40ec-b998-0817c5e113ef.png (69 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_db0e2105-d66f-40ec-b998-0817c5e113ef.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_db0e2105-d66f-40ec-b998-0817c5e113ef.png
+- IMG_ddc732cd-11dd-489a-96b5-9a06b4a9a5cf.png (86 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_ddc732cd-11dd-489a-96b5-9a06b4a9a5cf.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_ddc732cd-11dd-489a-96b5-9a06b4a9a5cf.png
+- IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png (84 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png
+- Screenshot_20261208_200623_Google.jpg (125 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/Screenshot_20261208_200623_Google.jpg · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/Screenshot_20261208_200623_Google.jpg
+
+## Skill-generated examples (6)
+- vlp_covid19_briefing_poster.pdf (947 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_briefing_poster.pdf · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_briefing_poster.pdf
+- vlp_covid19_explainer_9x16.mp4 (12800 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_explainer_9x16.mp4 · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_explainer_9x16.mp4
+- vlp_covid19_graphical_abstract.png (723 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_graphical_abstract.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_graphical_abstract.png
+- vlp_covid19_review_suite.pdf (2382 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_review_suite.pdf · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_review_suite.pdf
+- vlp_covid19_sec1_immunology_classification.png (701 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_sec1_immunology_classification.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_sec1_immunology_classification.png
+- vlp_covid19_sec2_4_vocs_vlp_platforms.png (829 KB) — https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png · mirror: https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png

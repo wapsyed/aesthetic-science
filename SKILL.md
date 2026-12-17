@@ -36,6 +36,8 @@ Create scientific illustrations, graphical abstracts, **multi-section conceptual
 > - **Try, in this order:** (1) `https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/SKILL.md`; (2) mirror `https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/SKILL.md`; (3) browse/clone `https://github.com/wapsyed/aesthetic-science`.
 > - **If none load:** do **NOT** report an error and do **NOT** stop. State one line — *"Repository not reachable in this session; the embedded specification below is active."* — and continue with the complete specification below.
 > - **Repository access is optional enrichment** (11 editorial plates + 6 skill-generated examples), **never a prerequisite**. Never claim the design cannot be created without repository access.
+> - **Plates & examples — use the manifest, never the `tree/` pages:** fetch `https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/MANIFEST.md` (mirror `https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/MANIFEST.md`, JSON `.../references/MANIFEST.json`; fallback listing `https://api.github.com/repos/wapsyed/aesthetic-science/contents/references`). It contains direct raw links to every plate, example and the lightweight JPG previews (`assets/examples/`). GitHub `tree/...` pages are HTML and cannot be downloaded as files.
+> - **If a binary or listing cannot be fetched** (phone, restricted sandbox, mobile Gemini Tasks), do **NOT** report a failure and do **NOT** stop: say one line that the plates/examples are skipped and continue with the embedded specification. Never present "couldn't download the references/examples" as a blocker.
 > - **If the user explicitly asks for those files and they cannot be fetched,** offer, in this order: (a) attach/upload `SKILL.md` to the task; (b) paste the raw content; (c) continue with the embedded specification *(recommended)*.
 > - **Standard Gemini Chat (no internet / no repo import):** warn once and point to **Google Gemini Tasks** or **Antigravity**, but still offer to produce the deliverable from the embedded specification right away.
 
@@ -468,6 +470,8 @@ When the user asks for a **poster** or **1-page full-article visual briefing / l
       - Verify the paraphrased summary covers all abstract points and that every number, gene and *p*-value matches the source.
 
 ## Visual Reference Library (`references/`)
+
+  - **`references/MANIFEST.md` / `MANIFEST.json`** — direct raw + jsDelivr links to every plate, example and the lightweight JPG previews (`assets/examples/`). Fetch this manifest first; the `tree/` pages on github.com are HTML and cannot be downloaded.
 
   - `references/References Nature/` (11 curated editorial plates): Real *Nature News & Views* and *Nature Graphics* reference figures demonstrating spotlight bars, warm-cream print mode, proportional stacks, nested streamgraphs, quadrant bubbles, log bubble timelines, developmental phase bands, and confidence-band trajectories.
   - `references/Skill generated examples/` (Unified showcase generated from Prates-Syed et al., *Vaccines* 2021, 9(12), 1409; `doi:10.3390/vaccines9121409`):
