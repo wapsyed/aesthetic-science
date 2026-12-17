@@ -87,6 +87,7 @@ Evaluate all 8 palettes live across 4 real Python `matplotlib` pure-vector templ
 - [`index.html`](index.html) — Interactive 3-tab Visual Guide, Nature ColorBrewer & Skill Examples Showcase
 - [`assets/Nature_News_and_Views_Design_System.pdf`](assets/Nature_News_and_Views_Design_System.pdf) — 4-page A4 Landscape **100% pure-vector PDF** (0 raster images — editable in Canva & Illustrator)
 - [`assets/svg/`](assets/svg/) & [`assets/nature-nv-vector-kit.zip`](assets/nature-nv-vector-kit.zip) — 9 standalone pure-vector chart SVGs (`C1–C9`)
+- [`charts.html`](charts.html) & [`assets/charts/science/`](assets/charts/science/) ? Interactive Chart Gallery: 18 charts in **Nature** and **Science (AAAS)** styles (live Style toggle, White / Cream / Ash / Obsidian surfaces, Python & R code) plus static Science SVGs in `assets/science-chart-svgs.zip`
 - [`assets/colorbrewer/`](assets/colorbrewer/) — Python `matplotlib` generator script + 4 pure-vector ColorBrewer templates
 
 ---
