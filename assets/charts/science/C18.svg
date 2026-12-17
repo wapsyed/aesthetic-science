@@ -65,6 +65,6 @@
 <text x='285.95' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='14.31px' lengthAdjust='spacingAndGlyphs'>0.5</text>
 <text x='397.49' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='14.31px' lengthAdjust='spacingAndGlyphs'>1.0</text>
 <text x='248.42' y='263.66' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='113.30px' lengthAdjust='spacingAndGlyphs'>Hazard Ratio (log scale)</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='225.66px' lengthAdjust='spacingAndGlyphs'>Subgroup Hazard Ratios (95% CI)</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Subgroup Hazard Ratios (95% CI)</text>
 </g>
 </svg>

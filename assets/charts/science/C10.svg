@@ -63,6 +63,6 @@
 <text x='247.45' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='11.45px' lengthAdjust='spacingAndGlyphs'>50</text>
 <text x='338.98' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='11.45px' lengthAdjust='spacingAndGlyphs'>75</text>
 <text x='232.81' y='263.66' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='148.31px' lengthAdjust='spacingAndGlyphs'>Mean decrease in Gini impurity</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='174.12px' lengthAdjust='spacingAndGlyphs'>Top predictive transcripts</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Top predictive transcripts</text>
 </g>
 </svg>

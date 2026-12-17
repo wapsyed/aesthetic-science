@@ -57,6 +57,6 @@
 <text x='414.75' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='31.48px' lengthAdjust='spacingAndGlyphs'>2025.0</text>
 <text x='237.73' y='263.66' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='76.31px' lengthAdjust='spacingAndGlyphs'>Publication year</text>
 <text transform='translate(16.89,132.76) rotate(-90)' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='92.94px' lengthAdjust='spacingAndGlyphs'>Samples (log scale)</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='224.13px' lengthAdjust='spacingAndGlyphs'>Transcriptomic cohorts over time</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Transcriptomic cohorts over time</text>
 </g>
 </svg>

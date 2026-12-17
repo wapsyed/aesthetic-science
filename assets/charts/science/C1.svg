@@ -40,7 +40,7 @@
 <rect x='238.95' y='110.37' width='41.23' height='142.35' style='stroke-width: 0.75; stroke: #1A1A1A; stroke-linecap: butt; stroke-linejoin: miter; fill: #F28E2B;' />
 <rect x='305.44' y='96.59' width='41.23' height='156.12' style='stroke-width: 0.75; stroke: #1A1A1A; stroke-linecap: butt; stroke-linejoin: miter; fill: #E67822;' />
 <rect x='371.94' y='71.80' width='41.23' height='180.92' style='stroke-width: 0.75; stroke: #1A1A1A; stroke-linecap: butt; stroke-linejoin: miter; fill: #C84B11;' />
-<text x='392.55' y='68.38' text-anchor='middle' style='font-size: 9.39px; font-weight: bold;fill: #C84B11; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='23.13px' lengthAdjust='spacingAndGlyphs'>3.94</text>
+<text x='392.55' y='68.38' text-anchor='middle' style='font-size: 9.39px; font-weight: bold;fill: #C84B11; font-family: 'Roboto Mono', 'Liberation Mono', monospace;'>3.94</text>
 </g>
 <g clip-path='url(#C1_cpMC4wMHw0NDYuNDB8MC4wMHwyNzMuNjA=)'>
 <text x='15.69' y='256.00' text-anchor='end' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='5.72px' lengthAdjust='spacingAndGlyphs'>0</text>
@@ -62,6 +62,6 @@
 <text x='326.06' y='263.76' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='18.41px' lengthAdjust='spacingAndGlyphs'>BNT</text>
 <text x='392.55' y='263.76' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='36.68px' lengthAdjust='spacingAndGlyphs'>mRNA-X</text>
 <text x='9.96' y='30.76' style='font-size: 9.00px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='194.78px' lengthAdjust='spacingAndGlyphs'>Day 28 GMT (log10) · focal arm highlighted</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='199.97px' lengthAdjust='spacingAndGlyphs'>Neutralizing titer by platform</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Neutralizing titer by platform</text>
 </g>
 </svg>

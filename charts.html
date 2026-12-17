@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FFFFFF'/%3E%3Crect x='4' y='4' width='8' height='24' fill='%23B81D24'/%3E%3Crect x='15' y='4' width='13' height='24' fill='%230F2B4C'/%3E%3C/svg%3E"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root {
     --nv-white: #FFFFFF;
@@ -25,7 +25,7 @@
     --nv-muted: #5A5750;
     --nv-rule: #E5E7EB;
     --font-sans: 'Inter', 'Liberation Sans', Helvetica, Arial, sans-serif;
-    --font-display: 'Barlow Condensed', 'Liberation Sans', Helvetica, Arial, sans-serif;
+    --font-display: 'Montserrat', 'Liberation Sans', Helvetica, Arial, sans-serif;
     --font-mono: 'JetBrains Mono', 'Liberation Mono', ui-monospace, monospace;
 
     /* Live palette variables (default P2: 3-Step Blue vs. Crimson) */
@@ -593,11 +593,15 @@ function pyHeader(p, s) {
   const ink = isSci ? '#12161E' : '#1A1A1A';
   const muted = isSci ? '#4B5563' : '#5A5750';
   const [c0, c1, c2, c3, c4, c5] = p.colors;
+  const titleHelper = isSci ? '\n\ndef sci_title(ax, text, **kw):\n    kw.setdefault("fontfamily", "Barlow Condensed")\n    return ax.set_title(text, **kw)' : '';
+  const tipLine = isSci
+    ? '# Tip: install Inter (body) + Barlow Condensed (titles) for a 1:1 Science-style match'
+    : '# Tip: install the Inter font (fonts.google.com/specimen/Inter) for 1:1 gallery match';
   return `import numpy as np
-import matplotlib.pyplot as plt
+import matplotlib.pyplot as plt${titleHelper}
 
 # Aesthetic Science (${styleName}) — ${p.name} (${surfaceName})
-# Tip: install the Inter font (fonts.google.com/specimen/Inter) for 1:1 gallery match
+${tipLine}
 BG = "${bgHex}"
 INK = "${ink}"
 MUTED = "${muted}"
@@ -636,7 +640,7 @@ invisible(lapply(pkgs, function(pkg) {
   }
 }))
 
-sysfonts::font_add_google("Inter", "Inter")
+sysfonts::font_add_google("Inter", "Inter")${isSci ? '\nsysfonts::font_add_google("Barlow Condensed", "BarlowCondensed")' : ''}
 showtext_auto()
 showtext_opts(dpi = 96)  # Keeps font size crisp in RStudio Plots pane & Quarto (.qmd)
 nv_font <- "Inter"
@@ -659,7 +663,7 @@ theme_nature_nv <- function(base_size = 10, base_family = nv_font) {
       axis.title         = element_text(size = base_size - 0.5, color = "#5A5750"),
       axis.text          = element_text(size = base_size - 1, color = "#1A1A1A"),
       plot.title.position = "plot",
-      plot.title         = element_text(face = "bold", size = base_size + 2, hjust = 0, color = "#1A1A1A", margin = margin(b = 3)),
+      plot.title         = element_text(${isSci ? 'family = "BarlowCondensed", ' : ''}face = "bold", size = base_size + 2, hjust = 0, color = "#1A1A1A", margin = margin(b = 3)),
       plot.subtitle      = element_text(size = base_size - 1, hjust = 0, color = "#5A5750", margin = margin(b = 10)),
       plot.margin        = margin(12, 16, 10, 12),
       legend.position    = "top",
@@ -2158,7 +2162,11 @@ function resetFilters() {
 
 function getCodeFor(chart, lang) {
   const p = currentPalette();
-  return lang === 'r' ? chart.r(p, state.surface) : chart.py(p, state.surface);
+  let code = lang === 'r' ? chart.r(p, state.surface) : chart.py(p, state.surface);
+  if (state.style === 'science' && lang === 'python') {
+    code = code.replace(/\bax\.set_title\(/g, 'sci_title(ax, ');
+  }
+  return code;
 }
 
 function setModalPane(pane) {

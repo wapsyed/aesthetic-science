@@ -67,6 +67,6 @@
 <text x='281.23' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='14.31px' lengthAdjust='spacingAndGlyphs'>0.5</text>
 <text x='372.49' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='14.31px' lengthAdjust='spacingAndGlyphs'>1.0</text>
 <text x='254.76' y='263.66' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='146.08px' lengthAdjust='spacingAndGlyphs'>Standardized effect β (95% CI)</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='302.95px' lengthAdjust='spacingAndGlyphs'>Predictors of neutralizing antibody response</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Predictors of neutralizing antibody response</text>
 </g>
 </svg>

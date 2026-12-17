@@ -70,6 +70,6 @@
 <text x='125.19' y='40.74' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='24.26px' lengthAdjust='spacingAndGlyphs'>CD4 T</text>
 <text x='176.70' y='40.74' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='44.65px' lengthAdjust='spacingAndGlyphs'>ISG+ Mono</text>
 <text x='248.59' y='40.74' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='52.50px' lengthAdjust='spacingAndGlyphs'>Plasmablasts</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='270.81px' lengthAdjust='spacingAndGlyphs'>Cell-state composition after vaccination</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Cell-state composition after vaccination</text>
 </g>
 </svg>

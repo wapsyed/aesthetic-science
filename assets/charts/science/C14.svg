@@ -56,6 +56,6 @@
 <polyline points='276.02,269.61 276.02,267.12 ' style='stroke-width: 0.96; stroke: #1A1A1A; stroke-linecap: butt;' />
 <text x='56.38' y='278.16' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='25.78px' lengthAdjust='spacingAndGlyphs'>Prime</text>
 <text x='276.02' y='278.16' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='25.41px' lengthAdjust='spacingAndGlyphs'>Boost</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='264.96px' lengthAdjust='spacingAndGlyphs'>Immune cell frequency: Prime -&gt; Boost</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Immune cell frequency: Prime -&gt; Boost</text>
 </g>
 </svg>

@@ -72,6 +72,6 @@
 <text x='400.21' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='17.17px' lengthAdjust='spacingAndGlyphs'>200</text>
 <text x='232.01' y='263.66' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='104.94px' lengthAdjust='spacingAndGlyphs'>Days post-vaccination</text>
 <text transform='translate(16.89,132.76) rotate(-90)' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='111.29px' lengthAdjust='spacingAndGlyphs'>log10 Neutralizing GMT</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='217.01px' lengthAdjust='spacingAndGlyphs'>Antibody kinetics over 180 days</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Antibody kinetics over 180 days</text>
 </g>
 </svg>

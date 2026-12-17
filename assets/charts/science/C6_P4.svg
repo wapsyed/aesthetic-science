@@ -88,6 +88,6 @@
 <text x='284.88' y='43.61' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='10.18px' lengthAdjust='spacingAndGlyphs'>25</text>
 <text x='323.83' y='43.61' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='10.18px' lengthAdjust='spacingAndGlyphs'>50</text>
 <text x='367.01' y='43.61' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='10.18px' lengthAdjust='spacingAndGlyphs'>75</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='216.61px' lengthAdjust='spacingAndGlyphs'>Marker gene expression dotplot</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Marker gene expression dotplot</text>
 </g>
 </svg>

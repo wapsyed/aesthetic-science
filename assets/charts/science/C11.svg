@@ -307,6 +307,6 @@
 <text x='279.73' y='263.76' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='42.80px' lengthAdjust='spacingAndGlyphs'>Moderate</text>
 <text x='375.18' y='263.76' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='31.15px' lengthAdjust='spacingAndGlyphs'>Severe</text>
 <text transform='translate(16.89,138.46) rotate(-90)' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='87.19px' lengthAdjust='spacingAndGlyphs'>log10 IL-6 (pg/mL)</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='241.56px' lengthAdjust='spacingAndGlyphs'>Plasma IL-6 distribution by severity</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Plasma IL-6 distribution by severity</text>
 </g>
 </svg>

@@ -98,6 +98,6 @@
 <text x='344.46' y='266.77' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='5.72px' lengthAdjust='spacingAndGlyphs'>4</text>
 <text x='217.61' y='278.06' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='73.11px' lengthAdjust='spacingAndGlyphs'>Predicted score</text>
 <text transform='translate(16.89,139.96) rotate(-90)' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='110.37px' lengthAdjust='spacingAndGlyphs'>Observed human score</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='272.09px' lengthAdjust='spacingAndGlyphs'>Predicted vs. observed human response</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Predicted vs. observed human response</text>
 </g>
 </svg>

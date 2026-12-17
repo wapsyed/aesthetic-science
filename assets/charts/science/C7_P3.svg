@@ -93,6 +93,6 @@
 <line x1='160.88' y1='32.64' x2='160.88' y2='29.18' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
 <line x1='182.41' y1='32.64' x2='182.41' y2='29.18' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
 <line x1='203.94' y1='32.64' x2='203.94' y2='29.18' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
-<text x='44.77' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='249.78px' lengthAdjust='spacingAndGlyphs'>Triangular module correlation matrix</text>
+<text x='44.77' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Triangular module correlation matrix</text>
 </g>
 </svg>

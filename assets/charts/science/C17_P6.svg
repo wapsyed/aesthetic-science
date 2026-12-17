@@ -92,6 +92,6 @@
 <line x1='137.89' y1='32.64' x2='137.89' y2='29.18' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
 <line x1='159.42' y1='32.64' x2='159.42' y2='29.18' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
 <line x1='180.95' y1='32.64' x2='180.95' y2='29.18' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='155.62px' lengthAdjust='spacingAndGlyphs'>IFN signature heatmap</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>IFN signature heatmap</text>
 </g>
 </svg>

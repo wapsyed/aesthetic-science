@@ -55,6 +55,6 @@
 <text x='283.04' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='5.72px' lengthAdjust='spacingAndGlyphs'>2</text>
 <text x='362.77' y='252.37' text-anchor='middle' style='font-size: 9.00px;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='5.72px' lengthAdjust='spacingAndGlyphs'>4</text>
 <text x='236.63' y='263.66' text-anchor='middle' style='font-size: 9.50px;fill: #5A5750; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='92.28px' lengthAdjust='spacingAndGlyphs'>IFN module Z-score</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='247.20px' lengthAdjust='spacingAndGlyphs'>Interferon score density across days</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Interferon score density across days</text>
 </g>
 </svg>

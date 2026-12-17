@@ -68,6 +68,6 @@
 <circle cx='151.41' cy='37.82' r='4.20' style='stroke-width: 0.71; stroke: #C84B11; fill: #C84B11;' />
 <text x='114.36' y='40.74' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='23.42px' lengthAdjust='spacingAndGlyphs'>Day 0</text>
 <text x='165.03' y='40.74' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='28.51px' lengthAdjust='spacingAndGlyphs'>Day 14</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='226.79px' lengthAdjust='spacingAndGlyphs'>Baseline vs. Day 14 module score</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Baseline vs. Day 14 module score</text>
 </g>
 </svg>

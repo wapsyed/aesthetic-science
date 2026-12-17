@@ -88,6 +88,6 @@
 <line x1='333.99' y1='32.64' x2='333.99' y2='29.18' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
 <line x1='353.56' y1='32.64' x2='353.56' y2='29.18' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
 <line x1='373.14' y1='32.64' x2='373.14' y2='29.18' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='216.61px' lengthAdjust='spacingAndGlyphs'>Marker gene expression dotplot</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Marker gene expression dotplot</text>
 </g>
 </svg>

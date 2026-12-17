@@ -64,6 +64,6 @@
 <line x1='116.05' y1='37.82' x2='129.87' y2='37.82' style='stroke-width: 2.24; stroke: #C84B11; stroke-linecap: butt;' />
 <text x='78.09' y='40.74' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='31.25px' lengthAdjust='spacingAndGlyphs'>Placebo</text>
 <text x='136.58' y='40.74' style='font-size: 8.00px; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='43.89px' lengthAdjust='spacingAndGlyphs'>Vaccinated</text>
-<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;' textLength='233.76px' lengthAdjust='spacingAndGlyphs'>Event-free survival (Kaplan-Meier)</text>
+<text x='9.96' y='18.71' style='font-size: 12.00px; font-weight: bold;fill: #1A1A1A; font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;'>Event-free survival (Kaplan-Meier)</text>
 </g>
 </svg>
