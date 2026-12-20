@@ -1,232 +1,447 @@
 {
   "repo": "https://github.com/wapsyed/aesthetic-science",
-  "skill_md": {
+  "guide": "https://wapsyed.github.io/aesthetic-science/",
+  "contents_api": "https://api.github.com/repos/wapsyed/aesthetic-science/contents/references",
+  "style_policy": "Two independent styles, Nature News and Views and Science (AAAS). Ask the user to choose one style before any workflow decision; load only the chosen style skill, plates, and examples; never mix styles.",
+  "note": "Optional visual enrichment only. If a binary cannot be downloaded, skip it and continue with the embedded specification in the chosen style skill; never report a failure or block the deliverable. Prefer the lightweight previews.",
+  "root_skill": {
     "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/SKILL.md",
     "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/SKILL.md"
   },
-  "guide": "https://wapsyed.github.io/aesthetic-science/",
-  "contents_api": "https://api.github.com/repos/wapsyed/aesthetic-science/contents/references",
-  "note": "Optional visual enrichment only. If a binary cannot be downloaded, skip it and continue with the embedded specification in the prompt — never report a failure or block the deliverable. Prefer the lightweight previews.",
-  "previews": [
-    {
-      "path": "assets/examples/w1a_vlp_graphical_abstract.jpg",
-      "bytes": 124044,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1a_vlp_graphical_abstract.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w1a_vlp_graphical_abstract.jpg"
+  "prompt": {
+    "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/GEMINI_GEM_INSTRUCTIONS.md",
+    "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/GEMINI_GEM_INSTRUCTIONS.md"
+  },
+  "styles": {
+    "nature": {
+      "skill": {
+        "path": "styles/nature/SKILL.md",
+        "bytes": 32253,
+        "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/styles/nature/SKILL.md",
+        "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/styles/nature/SKILL.md"
+      },
+      "plates": [
+        {
+          "path": "references/References Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png",
+          "bytes": 156776,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png"
+        },
+        {
+          "path": "references/References Nature/IMG_587e3b20-a689-4a0e-83e9-5aac320c8c1b.jpg",
+          "bytes": 72655,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_587e3b20-a689-4a0e-83e9-5aac320c8c1b.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_587e3b20-a689-4a0e-83e9-5aac320c8c1b.jpg"
+        },
+        {
+          "path": "references/References Nature/IMG_64179c08-deb8-44e6-8543-696cb6c2620a.jpg",
+          "bytes": 49476,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_64179c08-deb8-44e6-8543-696cb6c2620a.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_64179c08-deb8-44e6-8543-696cb6c2620a.jpg"
+        },
+        {
+          "path": "references/References Nature/IMG_91593fc3-d6b4-41fc-ac03-514b024cdaaf.png",
+          "bytes": 51733,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_91593fc3-d6b4-41fc-ac03-514b024cdaaf.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_91593fc3-d6b4-41fc-ac03-514b024cdaaf.png"
+        },
+        {
+          "path": "references/References Nature/IMG_95fe7203-13bb-49f0-a27a-126da90f91a9.png",
+          "bytes": 68730,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_95fe7203-13bb-49f0-a27a-126da90f91a9.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_95fe7203-13bb-49f0-a27a-126da90f91a9.png"
+        },
+        {
+          "path": "references/References Nature/IMG_962501a6-4681-47b8-b581-b0b76e804acd.png",
+          "bytes": 65581,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_962501a6-4681-47b8-b581-b0b76e804acd.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_962501a6-4681-47b8-b581-b0b76e804acd.png"
+        },
+        {
+          "path": "references/References Nature/IMG_c2440b35-3e7a-41af-a039-f2186fb59475.jpg",
+          "bytes": 64781,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_c2440b35-3e7a-41af-a039-f2186fb59475.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_c2440b35-3e7a-41af-a039-f2186fb59475.jpg"
+        },
+        {
+          "path": "references/References Nature/IMG_db0e2105-d66f-40ec-b998-0817c5e113ef.png",
+          "bytes": 70816,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_db0e2105-d66f-40ec-b998-0817c5e113ef.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_db0e2105-d66f-40ec-b998-0817c5e113ef.png"
+        },
+        {
+          "path": "references/References Nature/IMG_ddc732cd-11dd-489a-96b5-9a06b4a9a5cf.png",
+          "bytes": 87874,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_ddc732cd-11dd-489a-96b5-9a06b4a9a5cf.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_ddc732cd-11dd-489a-96b5-9a06b4a9a5cf.png"
+        },
+        {
+          "path": "references/References Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png",
+          "bytes": 85556,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png"
+        },
+        {
+          "path": "references/References Nature/Screenshot_20261208_200623_Google.jpg",
+          "bytes": 128463,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/Screenshot_20261208_200623_Google.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/Screenshot_20261208_200623_Google.jpg"
+        }
+      ],
+      "examples": [
+        {
+          "path": "references/Skill generated examples/Nature/W1_VLP_GraphicalAbstract_L1_S1_P2.png",
+          "bytes": 2438176,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W1_VLP_GraphicalAbstract_L1_S1_P2.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W1_VLP_GraphicalAbstract_L1_S1_P2.png"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W1_VLP_GraphicalAbstract_L1_S1_P2_Citation.pdf",
+          "bytes": 2488704,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W1_VLP_GraphicalAbstract_L1_S1_P2_Citation.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W1_VLP_GraphicalAbstract_L1_S1_P2_Citation.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W3_Chart_Candidate_Sheet_300DPI.png",
+          "bytes": 509000,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W3_Chart_Candidate_Sheet_300DPI.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W3_Chart_Candidate_Sheet_300DPI.png"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W3_Efficacy_Forest_S1_600DPI.png",
+          "bytes": 921161,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W3_Efficacy_Forest_S1_600DPI.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W3_Efficacy_Forest_S1_600DPI.png"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W3_VLP_Efficacy_Chart_Nature_S1.pdf",
+          "bytes": 45183,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W3_VLP_Efficacy_Chart_Nature_S1.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W3_VLP_Efficacy_Chart_Nature_S1.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W4_VLP_Carousel_Mode4A_Bilingual_6Slides.pdf",
+          "bytes": 2195570,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W4_VLP_Carousel_Mode4A_Bilingual_6Slides.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W4_VLP_Carousel_Mode4A_Bilingual_6Slides.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W5_VLP_COVID19_Mode5C_EN_SubPTBR_9x16.mp4",
+          "bytes": 5185683,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W5_VLP_COVID19_Mode5C_EN_SubPTBR_9x16.mp4",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W5_VLP_COVID19_Mode5C_EN_SubPTBR_9x16.mp4"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W6_VLP_Slides_Nature_S1.pdf",
+          "bytes": 2842563,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W6_VLP_Slides_Nature_S1.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W6_VLP_Slides_Nature_S1.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W6_VLP_Slides_Nature_S1_v2.pptx",
+          "bytes": 2748367,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W6_VLP_Slides_Nature_S1_v2.pptx",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W6_VLP_Slides_Nature_S1_v2.pptx"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W7_VLP_Poster_Nature_S1_v2_A4.pdf",
+          "bytes": 2974543,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W7_VLP_Poster_Nature_S1_v2_A4.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W7_VLP_Poster_Nature_S1_v2_A4.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/W8_VLP_Scrollytelling_Nature_S1_v4.html",
+          "bytes": 3978655,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/W8_VLP_Scrollytelling_Nature_S1_v4.html",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/W8_VLP_Scrollytelling_Nature_S1_v4.html"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/vlp_covid19_review_suite.pdf",
+          "bytes": 2439008,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/vlp_covid19_review_suite.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/vlp_covid19_review_suite.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/vlp_covid19_sec1_immunology_classification.png",
+          "bytes": 718117,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/vlp_covid19_sec1_immunology_classification.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/vlp_covid19_sec1_immunology_classification.png"
+        },
+        {
+          "path": "references/Skill generated examples/Nature/vlp_covid19_sec2_4_vocs_vlp_platforms.png",
+          "bytes": 848580,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Nature/vlp_covid19_sec2_4_vocs_vlp_platforms.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Nature/vlp_covid19_sec2_4_vocs_vlp_platforms.png"
+        }
+      ],
+      "previews": [
+        {
+          "path": "assets/examples/nature/w1a_vlp_graphical_abstract.jpg",
+          "bytes": 124044,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w1a_vlp_graphical_abstract.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w1a_vlp_graphical_abstract.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w1b_vlp_sec1_immunology.jpg",
+          "bytes": 150116,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w1b_vlp_sec1_immunology.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w1b_vlp_sec1_immunology.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w1b_vlp_sec2_4_platforms.jpg",
+          "bytes": 183620,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w1b_vlp_sec2_4_platforms.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w1b_vlp_sec2_4_platforms.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w3_vlp_candidate_sheet.jpg",
+          "bytes": 94597,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w3_vlp_candidate_sheet.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w3_vlp_candidate_sheet.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w3_vlp_efficacy_forest.jpg",
+          "bytes": 123034,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w3_vlp_efficacy_forest.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w3_vlp_efficacy_forest.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w4_vlp_carousel.jpg",
+          "bytes": 184027,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w4_vlp_carousel.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w4_vlp_carousel.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w5_vlp_explainer_video.jpg",
+          "bytes": 121467,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w5_vlp_explainer_video.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w5_vlp_explainer_video.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w6_vlp_slide_deck.jpg",
+          "bytes": 115109,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w6_vlp_slide_deck.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w6_vlp_slide_deck.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w7_vlp_briefing_poster.jpg",
+          "bytes": 326921,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w7_vlp_briefing_poster.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w7_vlp_briefing_poster.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w8_scrollytelling_vlp.jpg",
+          "bytes": 113818,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w8_scrollytelling_vlp.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w8_scrollytelling_vlp.jpg"
+        },
+        {
+          "path": "assets/examples/nature/w8_scrollytelling_vlp_mobile.jpg",
+          "bytes": 49006,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/nature/w8_scrollytelling_vlp_mobile.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/nature/w8_scrollytelling_vlp_mobile.jpg"
+        }
+      ]
     },
-    {
-      "path": "assets/examples/w1b_vlp_sec1_immunology.jpg",
-      "bytes": 150116,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1b_vlp_sec1_immunology.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w1b_vlp_sec1_immunology.jpg"
-    },
-    {
-      "path": "assets/examples/w1b_vlp_sec2_4_platforms.jpg",
-      "bytes": 183620,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w1b_vlp_sec2_4_platforms.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w1b_vlp_sec2_4_platforms.jpg"
-    },
-    {
-      "path": "assets/examples/w3_vlp_candidate_sheet.jpg",
-      "bytes": 94597,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w3_vlp_candidate_sheet.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w3_vlp_candidate_sheet.jpg"
-    },
-    {
-      "path": "assets/examples/w3_vlp_efficacy_forest.jpg",
-      "bytes": 123034,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w3_vlp_efficacy_forest.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w3_vlp_efficacy_forest.jpg"
-    },
-    {
-      "path": "assets/examples/w4_vlp_carousel.jpg",
-      "bytes": 184027,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w4_vlp_carousel.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w4_vlp_carousel.jpg"
-    },
-    {
-      "path": "assets/examples/w5_vlp_explainer_video.jpg",
-      "bytes": 121467,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w5_vlp_explainer_video.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w5_vlp_explainer_video.jpg"
-    },
-    {
-      "path": "assets/examples/w6_vlp_slide_deck.jpg",
-      "bytes": 115109,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w6_vlp_slide_deck.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w6_vlp_slide_deck.jpg"
-    },
-    {
-      "path": "assets/examples/w7_vlp_briefing_poster.jpg",
-      "bytes": 326921,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w7_vlp_briefing_poster.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w7_vlp_briefing_poster.jpg"
-    },
-    {
-      "path": "assets/examples/w8_scrollytelling_vlp.jpg",
-      "bytes": 113818,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w8_scrollytelling_vlp.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w8_scrollytelling_vlp.jpg"
-    },
-    {
-      "path": "assets/examples/w8_scrollytelling_vlp_mobile.jpg",
-      "bytes": 49006,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/w8_scrollytelling_vlp_mobile.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/w8_scrollytelling_vlp_mobile.jpg"
+    "science": {
+      "skill": {
+        "path": "styles/science/SKILL.md",
+        "bytes": 23073,
+        "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/styles/science/SKILL.md",
+        "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/styles/science/SKILL.md"
+      },
+      "plates": [
+        {
+          "path": "references/References Science/_1007p_lutkenhaus_bob_graphics2022_720.jpg",
+          "bytes": 173176,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_1007p_lutkenhaus_bob_graphics2022_720.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_1007p_lutkenhaus_bob_graphics2022_720.jpg"
+        },
+        {
+          "path": "references/References Science/_1111ps_qiao_bob_graphics2022_720.jpg",
+          "bytes": 67774,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_1111ps_qiao_bob_graphics2022_720.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_1111ps_qiao_bob_graphics2022_720.jpg"
+        },
+        {
+          "path": "references/References Science/_1118newsfeature_bob_graphics2022_720.jpg",
+          "bytes": 352375,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_1118newsfeature_bob_graphics2022_720.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_1118newsfeature_bob_graphics2022_720.jpg"
+        },
+        {
+          "path": "references/References Science/_240202_gblog2023_adg2776.jpeg",
+          "bytes": 257974,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_240202_gblog2023_adg2776.jpeg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_240202_gblog2023_adg2776.jpeg"
+        },
+        {
+          "path": "references/References Science/_240202_gblog2023_atlanticsensing.jpeg",
+          "bytes": 452494,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_240202_gblog2023_atlanticsensing.jpeg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_240202_gblog2023_atlanticsensing.jpeg"
+        },
+        {
+          "path": "references/References Science/_240202_gblog2023_avianflu.jpeg",
+          "bytes": 459982,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_240202_gblog2023_avianflu.jpeg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_240202_gblog2023_avianflu.jpeg"
+        },
+        {
+          "path": "references/References Science/_240202_gblog2023_carlsonfeature.jpeg",
+          "bytes": 282268,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_240202_gblog2023_carlsonfeature.jpeg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_240202_gblog2023_carlsonfeature.jpeg"
+        },
+        {
+          "path": "references/References Science/_240202_gblog2023_kempermann.jpeg",
+          "bytes": 185358,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_240202_gblog2023_kempermann.jpeg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_240202_gblog2023_kempermann.jpeg"
+        },
+        {
+          "path": "references/References Science/_240202_gblog2023_nextgentextiles.jpeg",
+          "bytes": 285780,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_240202_gblog2023_nextgentextiles.jpeg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_240202_gblog2023_nextgentextiles.jpeg"
+        },
+        {
+          "path": "references/References Science/_240202_gblog2023_piggeries.jpeg",
+          "bytes": 862050,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_240202_gblog2023_piggeries.jpeg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_240202_gblog2023_piggeries.jpeg"
+        },
+        {
+          "path": "references/References Science/_240202_gblog2023_sekitani.jpeg",
+          "bytes": 316441,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_240202_gblog2023_sekitani.jpeg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_240202_gblog2023_sekitani.jpeg"
+        },
+        {
+          "path": "references/References Science/_240202_gblog2023_shortcorn.jpeg",
+          "bytes": 290937,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Science/_240202_gblog2023_shortcorn.jpeg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Science/_240202_gblog2023_shortcorn.jpeg"
+        }
+      ],
+      "examples": [
+        {
+          "path": "references/Skill generated examples/Science/W1_sciencemag_VLP_graphical_abstract.jpg",
+          "bytes": 562964,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W1_sciencemag_VLP_graphical_abstract.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W1_sciencemag_VLP_graphical_abstract.jpg"
+        },
+        {
+          "path": "references/Skill generated examples/Science/W2_sciencemag_VLP_canva_editable.pdf",
+          "bytes": 2189909,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W2_sciencemag_VLP_canva_editable.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W2_sciencemag_VLP_canva_editable.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Science/W3_sciencemag_VLP_efficacy_chart.png",
+          "bytes": 748236,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W3_sciencemag_VLP_efficacy_chart.png",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W3_sciencemag_VLP_efficacy_chart.png"
+        },
+        {
+          "path": "references/Skill generated examples/Science/W4_sciencemag_VLP_carousel_EN.pdf",
+          "bytes": 4089223,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W4_sciencemag_VLP_carousel_EN.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W4_sciencemag_VLP_carousel_EN.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Science/W4_sciencemag_VLP_carousel_EN_HD_PNGs.zip",
+          "bytes": 5216389,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W4_sciencemag_VLP_carousel_EN_HD_PNGs.zip",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W4_sciencemag_VLP_carousel_EN_HD_PNGs.zip"
+        },
+        {
+          "path": "references/Skill generated examples/Science/W5_sciencemag_VLP_explainer_EN_PT_bespoke_9x16.mp4",
+          "bytes": 4831123,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W5_sciencemag_VLP_explainer_EN_PT_bespoke_9x16.mp4",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W5_sciencemag_VLP_explainer_EN_PT_bespoke_9x16.mp4"
+        },
+        {
+          "path": "references/Skill generated examples/Science/W6_sciencemag_VLP_slides.pdf",
+          "bytes": 1771847,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W6_sciencemag_VLP_slides.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W6_sciencemag_VLP_slides.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Science/W6_sciencemag_VLP_slides.pptx",
+          "bytes": 4818925,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W6_sciencemag_VLP_slides.pptx",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W6_sciencemag_VLP_slides.pptx"
+        },
+        {
+          "path": "references/Skill generated examples/Science/W7_sciencemag_VLP_briefing_A4.pdf",
+          "bytes": 674645,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W7_sciencemag_VLP_briefing_A4.pdf",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W7_sciencemag_VLP_briefing_A4.pdf"
+        },
+        {
+          "path": "references/Skill generated examples/Science/W8_sciencemag_VLP_scrollytelling_HD.html",
+          "bytes": 3312953,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/Science/W8_sciencemag_VLP_scrollytelling_HD.html",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/Science/W8_sciencemag_VLP_scrollytelling_HD.html"
+        }
+      ],
+      "previews": [
+        {
+          "path": "assets/examples/science/w1_sciencemag_graphical_abstract.jpg",
+          "bytes": 150180,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/science/w1_sciencemag_graphical_abstract.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/science/w1_sciencemag_graphical_abstract.jpg"
+        },
+        {
+          "path": "assets/examples/science/w2_sciencemag_canva_editable.jpg",
+          "bytes": 139265,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/science/w2_sciencemag_canva_editable.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/science/w2_sciencemag_canva_editable.jpg"
+        },
+        {
+          "path": "assets/examples/science/w3_sciencemag_efficacy_chart.jpg",
+          "bytes": 114958,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/science/w3_sciencemag_efficacy_chart.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/science/w3_sciencemag_efficacy_chart.jpg"
+        },
+        {
+          "path": "assets/examples/science/w4_sciencemag_carousel.jpg",
+          "bytes": 160915,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/science/w4_sciencemag_carousel.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/science/w4_sciencemag_carousel.jpg"
+        },
+        {
+          "path": "assets/examples/science/w5_sciencemag_explainer.jpg",
+          "bytes": 132141,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/science/w5_sciencemag_explainer.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/science/w5_sciencemag_explainer.jpg"
+        },
+        {
+          "path": "assets/examples/science/w6_sciencemag_slides.jpg",
+          "bytes": 104222,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/science/w6_sciencemag_slides.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/science/w6_sciencemag_slides.jpg"
+        },
+        {
+          "path": "assets/examples/science/w7_sciencemag_briefing.jpg",
+          "bytes": 349125,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/science/w7_sciencemag_briefing.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/science/w7_sciencemag_briefing.jpg"
+        },
+        {
+          "path": "assets/examples/science/w8_sciencemag_scrollytelling.jpg",
+          "bytes": 84205,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/science/w8_sciencemag_scrollytelling.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/science/w8_sciencemag_scrollytelling.jpg"
+        },
+        {
+          "path": "assets/examples/science/w8_sciencemag_scrollytelling_mobile.jpg",
+          "bytes": 50475,
+          "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/assets/examples/science/w8_sciencemag_scrollytelling_mobile.jpg",
+          "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/assets/examples/science/w8_sciencemag_scrollytelling_mobile.jpg"
+        }
+      ]
     }
-  ],
-  "plates": [
-    {
-      "path": "references/References Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png",
-      "bytes": 156776,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_4796a8ef-a0ab-4f80-b3db-bfc71ee36590.png"
-    },
-    {
-      "path": "references/References Nature/IMG_587e3b20-a689-4a0e-83e9-5aac320c8c1b.jpg",
-      "bytes": 72655,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_587e3b20-a689-4a0e-83e9-5aac320c8c1b.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_587e3b20-a689-4a0e-83e9-5aac320c8c1b.jpg"
-    },
-    {
-      "path": "references/References Nature/IMG_64179c08-deb8-44e6-8543-696cb6c2620a.jpg",
-      "bytes": 49476,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_64179c08-deb8-44e6-8543-696cb6c2620a.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_64179c08-deb8-44e6-8543-696cb6c2620a.jpg"
-    },
-    {
-      "path": "references/References Nature/IMG_91593fc3-d6b4-41fc-ac03-514b024cdaaf.png",
-      "bytes": 51733,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_91593fc3-d6b4-41fc-ac03-514b024cdaaf.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_91593fc3-d6b4-41fc-ac03-514b024cdaaf.png"
-    },
-    {
-      "path": "references/References Nature/IMG_95fe7203-13bb-49f0-a27a-126da90f91a9.png",
-      "bytes": 68730,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_95fe7203-13bb-49f0-a27a-126da90f91a9.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_95fe7203-13bb-49f0-a27a-126da90f91a9.png"
-    },
-    {
-      "path": "references/References Nature/IMG_962501a6-4681-47b8-b581-b0b76e804acd.png",
-      "bytes": 65581,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_962501a6-4681-47b8-b581-b0b76e804acd.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_962501a6-4681-47b8-b581-b0b76e804acd.png"
-    },
-    {
-      "path": "references/References Nature/IMG_c2440b35-3e7a-41af-a039-f2186fb59475.jpg",
-      "bytes": 64781,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_c2440b35-3e7a-41af-a039-f2186fb59475.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_c2440b35-3e7a-41af-a039-f2186fb59475.jpg"
-    },
-    {
-      "path": "references/References Nature/IMG_db0e2105-d66f-40ec-b998-0817c5e113ef.png",
-      "bytes": 70816,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_db0e2105-d66f-40ec-b998-0817c5e113ef.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_db0e2105-d66f-40ec-b998-0817c5e113ef.png"
-    },
-    {
-      "path": "references/References Nature/IMG_ddc732cd-11dd-489a-96b5-9a06b4a9a5cf.png",
-      "bytes": 87874,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_ddc732cd-11dd-489a-96b5-9a06b4a9a5cf.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_ddc732cd-11dd-489a-96b5-9a06b4a9a5cf.png"
-    },
-    {
-      "path": "references/References Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png",
-      "bytes": 85556,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/IMG_f40477ef-8f83-45f2-a78c-f8a3d66e4806.png"
-    },
-    {
-      "path": "references/References Nature/Screenshot_20261208_200623_Google.jpg",
-      "bytes": 128463,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/References%20Nature/Screenshot_20261208_200623_Google.jpg",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/References%20Nature/Screenshot_20261208_200623_Google.jpg"
-    }
-  ],
-  "examples": [
-    {
-      "path": "references/Skill generated examples/W1_VLP_GraphicalAbstract_L1_S1_P2.png",
-      "bytes": 2438176,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W1_VLP_GraphicalAbstract_L1_S1_P2.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W1_VLP_GraphicalAbstract_L1_S1_P2.png"
-    },
-    {
-      "path": "references/Skill generated examples/W1_VLP_GraphicalAbstract_L1_S1_P2_Citation.pdf",
-      "bytes": 2488704,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W1_VLP_GraphicalAbstract_L1_S1_P2_Citation.pdf",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W1_VLP_GraphicalAbstract_L1_S1_P2_Citation.pdf"
-    },
-    {
-      "path": "references/Skill generated examples/W3_Chart_Candidate_Sheet_300DPI.png",
-      "bytes": 509000,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W3_Chart_Candidate_Sheet_300DPI.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W3_Chart_Candidate_Sheet_300DPI.png"
-    },
-    {
-      "path": "references/Skill generated examples/W3_Efficacy_Forest_S1_600DPI.png",
-      "bytes": 921161,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W3_Efficacy_Forest_S1_600DPI.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W3_Efficacy_Forest_S1_600DPI.png"
-    },
-    {
-      "path": "references/Skill generated examples/W3_VLP_Efficacy_Chart_Nature_S1.pdf",
-      "bytes": 45183,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W3_VLP_Efficacy_Chart_Nature_S1.pdf",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W3_VLP_Efficacy_Chart_Nature_S1.pdf"
-    },
-    {
-      "path": "references/Skill generated examples/W4_VLP_Carousel_Mode4A_Bilingual_6Slides.pdf",
-      "bytes": 2195570,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W4_VLP_Carousel_Mode4A_Bilingual_6Slides.pdf",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W4_VLP_Carousel_Mode4A_Bilingual_6Slides.pdf"
-    },
-    {
-      "path": "references/Skill generated examples/W5_VLP_COVID19_Mode5C_EN_SubPTBR_9x16.mp4",
-      "bytes": 5185683,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W5_VLP_COVID19_Mode5C_EN_SubPTBR_9x16.mp4",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W5_VLP_COVID19_Mode5C_EN_SubPTBR_9x16.mp4"
-    },
-    {
-      "path": "references/Skill generated examples/W6_VLP_Slides_Nature_S1.pdf",
-      "bytes": 2842563,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W6_VLP_Slides_Nature_S1.pdf",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W6_VLP_Slides_Nature_S1.pdf"
-    },
-    {
-      "path": "references/Skill generated examples/W6_VLP_Slides_Nature_S1_v2.pptx",
-      "bytes": 2748367,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W6_VLP_Slides_Nature_S1_v2.pptx",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W6_VLP_Slides_Nature_S1_v2.pptx"
-    },
-    {
-      "path": "references/Skill generated examples/W7_VLP_Poster_Nature_S1_v2_A4.pdf",
-      "bytes": 2974543,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W7_VLP_Poster_Nature_S1_v2_A4.pdf",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W7_VLP_Poster_Nature_S1_v2_A4.pdf"
-    },
-    {
-      "path": "references/Skill generated examples/W8_VLP_Scrollytelling_Nature_S1_v4.html",
-      "bytes": 3978655,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/W8_VLP_Scrollytelling_Nature_S1_v4.html",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/W8_VLP_Scrollytelling_Nature_S1_v4.html"
-    },
-    {
-      "path": "references/Skill generated examples/vlp_covid19_review_suite.pdf",
-      "bytes": 2439008,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_review_suite.pdf",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_review_suite.pdf"
-    },
-    {
-      "path": "references/Skill generated examples/vlp_covid19_sec1_immunology_classification.png",
-      "bytes": 718117,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_sec1_immunology_classification.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_sec1_immunology_classification.png"
-    },
-    {
-      "path": "references/Skill generated examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png",
-      "bytes": 848580,
-      "raw": "https://raw.githubusercontent.com/wapsyed/aesthetic-science/main/references/Skill%20generated%20examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png",
-      "mirror": "https://cdn.jsdelivr.net/gh/wapsyed/aesthetic-science@main/references/Skill%20generated%20examples/vlp_covid19_sec2_4_vocs_vlp_platforms.png"
-    }
-  ]
+  }
 }

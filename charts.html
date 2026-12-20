@@ -120,6 +120,15 @@
     background: #FFFFFF; border: 1px solid var(--nv-rule); border-top: 2.5px solid var(--nv-ink);
     padding: 15px 18px; margin-bottom: 28px; display: flex; flex-direction: column; gap: 13px;
   }
+  .gal-style-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .style-toggle { display: inline-flex; gap: 2px; padding: 2px; border: 1px solid #CBD5E1; background: #FFFFFF; }
+  .style-btn {
+    border: 0; background: transparent; color: var(--nv-muted); font-family: var(--font-mono);
+    font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+    padding: 4px 11px; cursor: pointer;
+  }
+  .style-btn.active { background: var(--nv-ink); color: #FFFFFF; }
+  body.sci-preview .r-svg-slot svg text { font-family: "Barlow Condensed", "Roboto Condensed", "Arial Narrow", sans-serif; }
   .group-pills {
     display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
   }
@@ -425,17 +434,24 @@
   <div class="gal-hero">
     <div>
       <h1>Interactive Chart Gallery</h1>
-      <p>18 <em>Nature</em>-style chart templates across 6 analytical groups. Every preview is rendered from the <strong>R (<code>ggplot2</code>)</strong> code below. Switch palettes and surfaces live, then copy 600 DPI Python or R code.</p>
+      <p id="galHeroDesc">18 <em>Nature</em>-style chart templates across 6 analytical groups. Every preview is rendered from the <strong>R (<code>ggplot2</code>)</strong> code below. Switch palettes and surfaces live, then copy 600 DPI Python or R code.</p>
     </div>
   </div>
 
   <!-- Interactive Dashboard Controls -->
   <section class="controls-box" aria-label="Chart gallery filters and live style controls">
+    <div class="gal-style-row">
+      <span class="ctrl-label" style="margin:0;">Chart Style</span>
+      <div class="style-toggle" role="group" aria-label="Chart style">
+        <button type="button" class="style-btn active" data-gstyle="nature" onclick="setGalleryStyle('nature')">Nature</button>
+        <button type="button" class="style-btn" data-gstyle="science" onclick="setGalleryStyle('science')">Science</button>
+      </div>
+    </div>
     <div class="group-pills" id="groupPills" role="group" aria-label="Filter by chart group"></div>
 
     <div class="toolbar-row">
       <div class="ctrl-group span-2">
-        <label class="ctrl-label" for="paletteSelect">Live Nature Palette</label>
+        <label class="ctrl-label" for="paletteSelect" id="paletteLabel">Live Nature Palette</label>
         <div class="pal-select-wrap">
           <select id="paletteSelect" class="ctrl-select" aria-label="Select Nature palette"></select>
           <div class="pal-swatches" id="palSwatches" aria-hidden="true"></div>
@@ -544,6 +560,7 @@
 <div class="toast" id="toast">Copied to clipboard</div>
 
 <script src="assets/charts/r-previews.js"></script>
+<script src="assets/charts/r-previews-science.js"></script>
 <script>
 const PALETTES = [
   { id: 'P1', name: 'P1 · Crimson Spotlight', colors: ['#DCE2E8', '#C8D1DB', '#B0BCC9', '#94A3B2', '#768798', '#B81D24'] },
@@ -552,6 +569,16 @@ const PALETTES = [
   { id: 'P4', name: 'P4 · Diverging Navy-Crimson', colors: ['#0F2B4C', '#0072B2', '#B8D9EE', '#F2C6C8', '#D14950', '#B81D24'] },
   { id: 'P5', name: 'P5 · Sequential Sky-to-Navy', colors: ['#EBF3F9', '#B8D9EE', '#73B8DF', '#4BA1D4', '#0072B2', '#0F2B4C'] },
   { id: 'P6', name: 'P6 · Sequential Rose-to-Crimson', colors: ['#FCEEEE', '#F2C5C7', '#E18D91', '#CC555B', '#B81D24', '#7D1116'] }
+];
+
+const SCIENCE_PALETTES = [
+  { id: 'P1', name: 'P1 · Burnt Orange Spotlight (Default)', colors: ['#DCE2E8', '#C8D1DB', '#B0BCC9', '#94A3B2', '#768798', '#C84B11'] },
+  { id: 'P2', name: 'P2 · Burnt Orange vs. Steel Blue', colors: ['#2B5C8F', '#4E89AE', '#2E9BC7', '#F28E2B', '#E67822', '#C84B11'] },
+  { id: 'P3', name: 'P3 · Multi-Series Science Editorial', colors: ['#DCE2E8', '#1F2937', '#2B5C8F', '#2E9BC7', '#F28E2B', '#C84B11'] },
+  { id: 'P4', name: 'P4 · Diverging Steel Blue-White-Burnt Orange', colors: ['#2B5C8F', '#4E89AE', '#B8D9EE', '#F7E3C6', '#E67822', '#C84B11'] },
+  { id: 'P5', name: 'P5 · Sequential Ice-to-Steel Blue', colors: ['#EBF3F9', '#DCEBF4', '#9CC3DC', '#4E89AE', '#2B5C8F', '#1E4268'] },
+  { id: 'P6', name: 'P6 · Sequential Pale Ochre-to-Burnt Orange', colors: ['#FCEBD2', '#F7E3C6', '#F2C08A', '#E67822', '#C84B11', '#8F330B'] },
+  { id: 'P7', name: 'P7 · High-Contrast Ink & Accent', colors: ['#DCE2E8', '#9CA3AF', '#2E9BC7', '#1F2937', '#111111', '#C84B11'] }
 ];
 
 const GROUPS = [
@@ -563,8 +590,36 @@ const GROUPS = [
   { id: 'omics', name: 'Omics, Bio & Clinical', desc: 'Core bioinformatics and clinical plots: dotplots, volcano plots, heatmaps, and forest plots.' }
 ];
 
-// Helper: shared Aesthetic Science (Nature style) matplotlib header
+// Helper: shared Aesthetic Science matplotlib header (style-aware)
 function pyHeader(p, s) {
+  const sci = typeof state !== 'undefined' && state.style === 'science';
+  if (sci) {
+    const [c0, c1, c2, c3, c4, c5] = p.colors;
+    return `import numpy as np
+import matplotlib.pyplot as plt
+
+# Aesthetic Science (Science / AAAS style) — ${p.name} (Pure White)
+# Tip: install the Barlow Condensed font (fonts.google.com/specimen/Barlow+Condensed) for 1:1 gallery match
+BG = "#FFFFFF"
+INK = "#111111"
+MUTED = "#4B5563"
+PAL = ["${c0}", "${c1}", "${c2}", "${c3}", "${c4}", "${c5}"]  # c0..c4 peers, c5 focal
+
+plt.rcParams.update({
+    "font.family": "sans-serif",
+    "font.sans-serif": ["Barlow Condensed", "Roboto Condensed", "Arial Narrow", "DejaVu Sans"],
+    "figure.facecolor": BG, "axes.facecolor": BG, "savefig.facecolor": BG,
+    "axes.edgecolor": INK, "axes.linewidth": 0.9,
+    "axes.spines.top": False, "axes.spines.right": False,
+    "axes.titlelocation": "left", "axes.titleweight": "bold", "axes.titlesize": 12, "axes.titlepad": 12,
+    "axes.labelsize": 9.5, "axes.labelcolor": MUTED,
+    "xtick.direction": "out", "ytick.direction": "out",
+    "xtick.labelsize": 8.8, "ytick.labelsize": 8.8,
+    "xtick.color": INK, "ytick.color": INK,
+    "grid.color": "#9CA3AF", "grid.linestyle": ":", "grid.linewidth": 0.6, "grid.alpha": 0.55,
+    "pdf.fonttype": 42, "svg.fonttype": "none", "savefig.dpi": 600, "savefig.bbox": "tight",
+})`;
+  }
   const bgHex = s === 'cream' ? '#F5F2EB' : '#FFFFFF';
   const [c0, c1, c2, c3, c4, c5] = p.colors;
   return `import numpy as np
@@ -593,11 +648,61 @@ plt.rcParams.update({
 })`;
 }
 
-// Helper: shared Aesthetic Science (Nature style) ggplot2 header with Inter font
+// Helper: shared Aesthetic Science ggplot2 header with Inter font (style-aware)
 function rHeader(p, s, extraPkgs = []) {
-  const bgHex = s === 'cream' ? '#F5F2EB' : '#FFFFFF';
+  const sci = typeof state !== 'undefined' && state.style === 'science';
   const [c0, c1, c2, c3, c4, c5] = p.colors;
   const pkgs = ['ggplot2', 'showtext', 'sysfonts', ...extraPkgs].map(x => `"${x}"`).join(', ');
+  if (sci) {
+    return `# Aesthetic Science (Science / AAAS style) — ${p.name} (Pure White)
+pkgs <- c(${pkgs})
+invisible(lapply(pkgs, function(pkg) {
+  if (!require(pkg, character.only = TRUE, quietly = TRUE)) {
+    install.packages(pkg)
+    library(pkg, character.only = TRUE)
+  }
+}))
+
+sysfonts::font_add_google("Barlow Condensed", "Barlow Condensed")
+showtext_auto()
+showtext_opts(dpi = 96)
+sci_font <- "Barlow Condensed"
+
+sci_bg <- "#FFFFFF"
+sci_pal <- c("${c0}", "${c1}", "${c2}", "${c3}", "${c4}", "${c5}")
+
+theme_science <- function(base_size = 10, base_family = sci_font) {
+  theme_minimal(base_size = base_size, base_family = base_family) +
+    theme(
+      plot.background    = element_rect(fill = sci_bg, color = NA),
+      panel.background   = element_rect(fill = sci_bg, color = NA),
+      panel.grid.major.y = element_line(color = "#9CA3AF", linewidth = 0.28, linetype = "dotted"),
+      panel.grid.major.x = element_blank(),
+      panel.grid.minor   = element_blank(),
+      axis.line.x        = element_line(color = "#111111", linewidth = 0.7),
+      axis.line.y        = element_blank(),
+      axis.ticks.x       = element_line(color = "#111111", linewidth = 0.45),
+      axis.ticks.y       = element_blank(),
+      axis.title         = element_text(size = base_size - 0.5, color = "#4B5563"),
+      axis.text          = element_text(size = base_size - 1, color = "#111111"),
+      plot.title.position = "plot",
+      plot.title         = element_text(face = "bold", size = base_size + 2, hjust = 0, color = "#111111", margin = margin(b = 3)),
+      plot.subtitle      = element_text(size = base_size - 1, hjust = 0, color = "#4B5563", margin = margin(b = 10)),
+      plot.margin        = margin(12, 16, 10, 12),
+      legend.position    = "top",
+      legend.justification = "left",
+      legend.background  = element_blank(),
+      legend.key         = element_blank()
+    )
+}
+
+ggsave_science <- function(filename, plot = last_plot(), width = 6.2, height = 3.8, dpi = 600, bg = sci_bg) {
+  showtext_opts(dpi = dpi)
+  on.exit(showtext_opts(dpi = 96), add = TRUE)
+  ggsave(filename, plot = plot, width = width, height = height, dpi = dpi, bg = bg)
+}`;
+  }
+  const bgHex = s === 'cream' ? '#F5F2EB' : '#FFFFFF';
   return `# Aesthetic Science (Nature style) — ${p.name} (${s === 'cream' ? 'Warm Cream' : 'Pure White'})
 pkgs <- c(${pkgs})
 invisible(lapply(pkgs, function(pkg) {
@@ -1926,6 +2031,7 @@ ggsave_nature("C18_forest_plot.png", p, width = 6.2, height = 3.8, dpi = 600, bg
 // State
 const state = {
   group: 'all',
+  style: 'nature',
   paletteId: 'P2',
   surface: 'white',
   lang: 'python',
@@ -1933,13 +2039,38 @@ const state = {
   activeChartCode: null
 };
 
+function currentPalettes() {
+  return state.style === 'science' ? SCIENCE_PALETTES : PALETTES;
+}
+
+function currentSurface() {
+  return state.style === 'science' ? 'white' : state.surface;
+}
+
 function currentPalette() {
-  return PALETTES.find(p => p.id === state.paletteId) || PALETTES[1];
+  const list = currentPalettes();
+  return list.find(p => p.id === state.paletteId) || list[state.style === 'science' ? 0 : 1];
+}
+
+function styleChartText(t) {
+  if (state.style !== 'science' || !t) return t;
+  return t
+    .replace(/Deep Nature Crimson/g, 'Burnt Orange')
+    .replace(/Deep Crimson/g, 'Burnt Orange')
+    .replace(/crimson/g, 'burnt orange')
+    .replace(/Navy\b/g, 'Steel Blue')
+    .replace(/navy\b/g, 'steel blue');
 }
 
 const CONTINUOUS_CODES = new Set(['C6', 'C7', 'C17']);
 
 function getPreviewSvg(code) {
+  if (state.style === 'science') {
+    const smap = window.R_PREVIEWS_SCIENCE || {};
+    if (smap[code]) return smap[code];
+    const sciChart = CHARTS.find(c => c.code === code);
+    return sciChart ? sciChart.svg : '';
+  }
   const map = window.R_PREVIEWS || {};
   if (CONTINUOUS_CODES.has(code) && map[code + '_' + state.paletteId]) {
     return map[code + '_' + state.paletteId];
@@ -1952,7 +2083,7 @@ function getPreviewSvg(code) {
 function applyThemeVars() {
   const p = currentPalette();
   const root = document.documentElement;
-  root.style.setProperty('--cb-bg', state.surface === 'cream' ? '#F5F2EB' : '#FFFFFF');
+  root.style.setProperty('--cb-bg', currentSurface() === 'cream' ? '#F5F2EB' : '#FFFFFF');
   p.colors.forEach((hex, idx) => root.style.setProperty('--cb-c' + idx, hex));
 
   // Swatch bar
@@ -1995,7 +2126,7 @@ function setLanguage(lang) {
 }
 
 function renderPaletteOptions() {
-  const opts = PALETTES.map(p => `<option value="${p.id}">${p.name}</option>`).join('');
+  const opts = currentPalettes().map(p => `<option value="${p.id}">${p.name}</option>`).join('');
   document.getElementById('paletteSelect').innerHTML = opts;
   document.getElementById('modalPaletteSelect').innerHTML = opts;
 }
@@ -2042,7 +2173,7 @@ function renderGallery() {
               </div>
               <div class="chart-body">
                 <h3>${c.title}</h3>
-                <p>${c.desc}</p>
+                <p>${styleChartText(c.desc)}</p>
                 <div class="chart-actions">
                   <button type="button" class="btn-mini solid" onclick="openModal('${c.code}', 'code')">View <span class="card-lang-lbl">${state.lang === 'python' ? 'Python' : 'R'}</span> Code</button>
                   <button type="button" class="btn-mini" onclick="quickCopy('${c.code}')">Copy</button>
@@ -2086,7 +2217,39 @@ function resetFilters() {
 
 function getCodeFor(chart, lang) {
   const p = currentPalette();
-  return lang === 'r' ? chart.r(p, state.surface) : chart.py(p, state.surface);
+  const surf = currentSurface();
+  if (lang === 'r') {
+    let code = chart.r(p, surf);
+    if (state.style === 'science') {
+      code = code
+        .replace(/theme_nature_nv/g, 'theme_science')
+        .replace(/ggsave_nature/g, 'ggsave_science')
+        .replace(/nv_pal/g, 'sci_pal')
+        .replace(/nv_bg/g, 'sci_bg');
+    }
+    return code;
+  }
+  return chart.py(p, surf);
+}
+
+function setGalleryStyle(style) {
+  state.style = style;
+  state.paletteId = style === 'science' ? 'P1' : 'P2';
+  state.surface = 'white';
+  const isSci = style === 'science';
+  document.querySelectorAll('[data-gstyle]').forEach(b => b.classList.toggle('active', b.dataset.gstyle === style));
+  document.querySelectorAll('[data-surf="cream"], [data-msurf="cream"]').forEach(b => { b.style.display = isSci ? 'none' : ''; });
+  document.body.classList.toggle('sci-preview', isSci);
+  document.getElementById('paletteLabel').textContent = isSci ? 'Live Science Palette' : 'Live Nature Palette';
+  document.getElementById('paletteSelect').setAttribute('aria-label', isSci ? 'Select Science palette' : 'Select Nature palette');
+  document.getElementById('galHeroDesc').innerHTML = isSci
+    ? '18 <em>Science (AAAS)</em>-style chart templates across 6 analytical groups. Switch Science palettes live, then copy 600 DPI Python or R code in the Science visual style.'
+    : '18 <em>Nature</em>-style chart templates across 6 analytical groups. Every preview is rendered from the <strong>R (<code>ggplot2</code>)</strong> code below. Switch palettes and surfaces live, then copy 600 DPI Python or R code.';
+  if (state.activeChartCode) closeModal();
+  renderPaletteOptions();
+  renderGallery();
+  applyThemeVars();
+  applyFilters();
 }
 
 function setModalPane(pane) {
@@ -2110,8 +2273,8 @@ function openModal(code, initialPane = 'preview') {
   document.getElementById('modalGroup').textContent = grp ? grp.name : chart.group;
   document.getElementById('modalTitle').textContent = chart.title;
   document.getElementById('modalPreview').innerHTML = getPreviewSvg(code);
-  document.getElementById('modalWhen').textContent = chart.when;
-  document.getElementById('modalRules').innerHTML = chart.rules.map(r => `<li>${r}</li>`).join('');
+  document.getElementById('modalWhen').textContent = styleChartText(chart.when);
+  document.getElementById('modalRules').innerHTML = chart.rules.map(r => `<li>${styleChartText(r)}</li>`).join('');
   renderModalCode();
   setModalPane(initialPane);
 
