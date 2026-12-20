@@ -6,7 +6,7 @@
 
 An editorial scientific design system and installable AI Agent Skill suite with two strictly separated styles: **Nature News and Views (S1)** and **Science (AAAS) (S2)**. Each style has its own skill file, reference plates, generated examples, palettes, typography, and workflow rules. Never mix the two styles in one deliverable.
 
-**Live Guide, ColorBrewer and Chart Gallery:** [https://wapsyed.github.io/aesthetic-science/](https://wapsyed.github.io/aesthetic-science/) · [Chart Gallery](https://wapsyed.github.io/aesthetic-science/charts.html)
+**Live Guide and Chart Gallery:** [https://wapsyed.github.io/aesthetic-science/](https://wapsyed.github.io/aesthetic-science/) · [Chart Gallery](https://wapsyed.github.io/aesthetic-science/charts.html)
 
 ---
 
@@ -87,7 +87,6 @@ The site keeps its layout and brand in both modes. Style-dependent sections have
 
 - **Home Real outputs**: switches the preview rail and style labels.
 - **Examples**: switches the example gallery, reference plates, and download card.
-- **ColorBrewer**: switches palettes and palette copy (Science is pure white only).
 - **Chart Gallery**: switches palettes, preview typography, surface rules, and Python/R code between Nature and Science. The Science mode uses palettes P1-P7 and pure white only.
 
 ---
@@ -118,12 +117,12 @@ The site keeps its layout and brand in both modes. Style-dependent sections have
 - [`references/Skill generated examples/Nature/`](references/Skill%20generated%20examples/Nature/): Nature showcase outputs
 - [`references/Skill generated examples/Science/`](references/Skill%20generated%20examples/Science/): Science showcase outputs
 - [`references/MANIFEST.md`](references/MANIFEST.md) and [`references/MANIFEST.json`](references/MANIFEST.json): direct raw and mirror links separated by style
-- [`index.html`](index.html): interactive guide with home, ColorBrewer, style-aware examples, and local style selectors
+- [`index.html`](index.html): interactive guide with home, style-aware examples, and local style selectors
 - [`charts.html`](charts.html): 18-chart gallery with local Nature and Science modes
 - [`assets/charts/r-previews-science.js`](assets/charts/r-previews-science.js): Science typography previews for the chart gallery
 - [`assets/Nature_News_and_Views_Design_System.pdf`](assets/Nature_News_and_Views_Design_System.pdf): 4-page pure-vector Nature manual
 - [`assets/svg/`](assets/svg/) and [`assets/nature-nv-vector-kit.zip`](assets/nature-nv-vector-kit.zip): 9 standalone Nature chart SVGs (C1-C9)
-- [`assets/colorbrewer/`](assets/colorbrewer/): Python matplotlib ColorBrewer generator and Nature SVG templates
+- [`assets/colorbrewer/`](assets/colorbrewer/): archived ColorBrewer generator script and Nature SVG templates (saved in assets, no longer linked from the site)
 
 ---
 
