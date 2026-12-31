@@ -428,6 +428,83 @@
     .pill { padding: 7px 11px; }
     .cb-pal-btn { padding: 9px 10px; }
   }
+
+  /* AI vs Python Code & Journal Policies (2026) */
+  .policy-section { margin-top: 38px; padding-top: 28px; border-top: 1.5px solid var(--nv-ink); }
+  .policy-lead {
+    margin: 0 0 16px; padding: 12px 15px; background: var(--nv-cream);
+    border-left: 3px solid var(--nv-crimson); font-size: 13.5px; line-height: 1.52; color: var(--nv-ink);
+  }
+  .policy-table-wrap { overflow-x: auto; border: 1px solid var(--nv-rule); margin-bottom: 14px; background: #FFFFFF; }
+  .policy-table { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 12.8px; line-height: 1.45; }
+  .policy-table thead th {
+    text-align: left; font-family: var(--font-mono); font-size: 10.8px; font-weight: 700;
+    letter-spacing: 0.04em; text-transform: uppercase; color: var(--nv-ink);
+    background: var(--nv-band); border-bottom: 1.5px solid var(--nv-ink); padding: 10px 12px;
+  }
+  .policy-table tbody td { padding: 10px 12px; border-bottom: 1px solid var(--nv-rule); vertical-align: top; color: #262626; }
+  .policy-table tbody tr:last-child td { border-bottom: none; }
+  .policy-table tbody td:first-child { font-weight: 700; color: var(--nv-ink); white-space: nowrap; }
+  .policy-badge {
+    display: inline-block; font-family: var(--font-mono); font-size: 10px; font-weight: 700;
+    letter-spacing: 0.03em; text-transform: uppercase; padding: 2px 6px; margin-bottom: 3px; border-radius: 2px;
+  }
+  .policy-badge.no { background: rgba(184,29,36,0.12); color: var(--nv-crimson-dk); }
+  .policy-badge.warn { background: rgba(200,130,20,0.14); color: #7C4D00; }
+  .policy-badge.ok { background: rgba(0,114,178,0.12); color: var(--nv-navy); }
+  .policy-alert {
+    margin: 0 0 20px; padding: 10px 14px; border: 1px solid rgba(184,29,36,0.35);
+    background: #FFFFFF; font-size: 12.5px; line-height: 1.48; color: #2A2A2A;
+  }
+  .policy-alert strong { color: var(--nv-crimson-dk); }
+  .policy-compare-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 14px; }
+  .policy-card {
+    border: 1px solid var(--nv-rule); border-top: 2.5px solid var(--nv-ink);
+    background: #FFFFFF; padding: 15px 16px; display: flex; flex-direction: column; gap: 8px;
+  }
+  .policy-card.code { border-top-color: var(--nv-blue); }
+  .policy-card.ai { border-top-color: var(--nv-crimson); }
+  .policy-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .policy-card h3 { margin: 0; font-size: 14.5px; font-weight: 700; line-height: 1.25; }
+  .policy-card p { margin: 0; font-size: 12.8px; color: var(--nv-muted); line-height: 1.48; }
+  .policy-adv-list { margin: 4px 0 0; padding-left: 16px; font-size: 12.6px; line-height: 1.48; color: #262626; }
+  .policy-adv-list li { margin-bottom: 5px; }
+  .policy-adv-list li:last-child { margin-bottom: 0; }
+  .policy-guidance {
+    border: 1px solid var(--nv-rule); background: var(--nv-band); padding: 12px 15px;
+    font-size: 12.6px; line-height: 1.5; color: #262626;
+  }
+  .policy-guidance strong { color: var(--nv-ink); }
+  .policy-examples-head { margin: 20px 0 10px; }
+  .policy-examples-head h3 { margin: 0 0 2px; font-size: 14px; font-weight: 700; color: var(--nv-ink); }
+  .policy-examples-head p { margin: 0; font-size: 12.5px; color: var(--nv-muted); }
+  .policy-examples-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .policy-ex-card {
+    border: 1px solid var(--nv-rule); border-top: 2.5px solid var(--nv-ink);
+    background: #FFFFFF; display: flex; flex-direction: column; overflow: hidden;
+  }
+  .policy-ex-card.nature { border-top-color: var(--nv-crimson); }
+  .policy-ex-card.science { border-top-color: var(--nv-blue); }
+  .policy-ex-thumb {
+    display: block; background: #F7F5F0; border-bottom: 1px solid var(--nv-rule);
+    padding: 10px; text-align: center;
+  }
+  .policy-ex-thumb img {
+    width: 100%; height: auto; max-height: 460px; object-fit: contain; display: block; margin: 0 auto;
+    box-shadow: 0 2px 10px rgba(15,43,76,0.08);
+  }
+  .policy-ex-body { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .policy-ex-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .policy-ex-body h4 { margin: 0; font-size: 13.5px; font-weight: 700; color: var(--nv-ink); }
+  .policy-ex-body p { margin: 0; font-size: 12.3px; color: var(--nv-muted); line-height: 1.44; flex: 1; }
+  .policy-ex-actions {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding-top: 8px; border-top: 1px solid #EFEFEF; margin-top: 4px;
+  }
+  @media (max-width: 720px) {
+    .policy-compare-grid, .policy-examples-grid { grid-template-columns: 1fr; }
+    .policy-table tbody td:first-child { white-space: normal; }
+  }
 </style>
 </head>
 <body>
@@ -517,9 +594,9 @@
         <p>Copy the prompt once into Gemini Tasks, Antigravity, or OpenCode.</p>
       </div>
       <div class="how-step">
-        <div class="how-num">Step 2 · Format</div>
-        <strong>Static or Canva-editable</strong>
-        <p>Pick a flat PNG/PDF (<code>E1</code>) or a layered <code>.pdf</code> for Canva (<code>E2</code>).</p>
+        <div class="how-num">Step 2 · Engine &amp; Format</div>
+        <strong>AI image or Python code</strong>
+        <p>Choose <code>G1</code> AI (NanoBanana), <code>G2</code> Python code (publication-ready), or <code>G3</code> mixed, plus <code>E1</code>/<code>E2</code> export.</p>
       </div>
       <div class="how-step">
         <div class="how-num">Step 3 · Generate</div>
@@ -649,6 +726,140 @@
         <p id="exploreExamplesDesc">Open the full PDFs, carousel, explainer video, scrollytelling essay, 11 curated Nature reference plates, and base Python and R themes.</p>
         <span class="explore-cta">Open Examples →</span>
       </button>
+    </div>
+
+    <div class="policy-section" id="ai-policy">
+      <div class="block-head" style="margin-bottom:14px;">
+        <div>
+          <h2>NanoBanana (AI) vs. Python Code: Journal AI Policies (2026)</h2>
+          <p>How scientific publishers evaluate <code>G1</code> generative AI images versus <code>G2</code> figures rendered from AI-written deterministic Python code.</p>
+        </div>
+        <div class="head-actions">
+          <span class="code-badge navy">G1 vs G2</span>
+        </div>
+      </div>
+
+      <p class="policy-lead">
+        <strong>Core rule:</strong> Even if you export a NanoBanana illustration as PNG, isolate its elements, or edit labels later in Canva or Illustrator, the illustration's pixels are still generated by AI. For scientific journals, the deciding criterion is <strong>not the file format or post-processing</strong>, it is the <strong>visual origin of the elements</strong>.
+      </p>
+
+      <div class="policy-table-wrap" role="region" aria-label="2026 scientific publisher AI policies for conceptual figures">
+        <table class="policy-table">
+          <thead>
+            <tr>
+              <th>Publisher / Journal</th>
+              <th>Conceptual AI illustrations (e.g., NanoBanana)</th>
+              <th>Graphical Abstract with general-purpose AI</th>
+              <th>Core requirement</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Science (AAAS)</td>
+              <td><span class="policy-badge no">Prohibited by default</span><br/>Not allowed without prior editor permission.</td>
+              <td><span class="policy-badge no">Prohibited</span><br/>Requires prior permission.</td>
+              <td>Explicit editorial approval, case by case.</td>
+            </tr>
+            <tr>
+              <td>Nature Portfolio (Springer Nature)</td>
+              <td><span class="policy-badge warn">Restricted</span><br/>Opaque visuals without verifiable sources/data are not allowed.</td>
+              <td><span class="policy-badge warn">Restricted</span><br/>Same verifiability rule applies.</td>
+              <td>Only accepts visual content linked to inspectable, attributable inputs.</td>
+            </tr>
+            <tr>
+              <td>Elsevier &amp; Cell Press</td>
+              <td><span class="policy-badge ok">Permitted</span><br/>Allowed for explanatory schematics.</td>
+              <td><span class="policy-badge no">Not permitted</span><br/>No general-purpose generative AI.</td>
+              <td>Mandatory disclosure in caption (tool + version) and AI statement section.</td>
+            </tr>
+            <tr>
+              <td>Wiley, PLOS &amp; Taylor &amp; Francis</td>
+              <td><span class="policy-badge ok">Permitted</span><br/>Allowed for conceptual diagrams and schematics.</td>
+              <td><span class="policy-badge ok">Permitted with disclosure</span><br/>Check journal-specific policy.</td>
+              <td>Author verification + disclosure in caption or designated section.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="policy-alert">
+        <strong>Strict ban across all publishers:</strong> creating or altering <strong>primary data images</strong> (microscopy, Western blots, gels, clinical scans, or experimental photos) with generative AI is prohibited everywhere. Omitting AI disclosure when a journal requires it can be treated as a research integrity breach and lead to rejection.
+      </p>
+
+      <div class="policy-compare-grid">
+        <article class="policy-card code">
+          <div class="policy-card-head">
+            <h3><code>G2</code> · Python Code (Matplotlib + NumPy 3D)</h3>
+            <span class="policy-badge ok">Publication-ready</span>
+          </div>
+          <p>When rendered 100% by code, there are <strong>zero diffusion-generated pixels</strong> in the final graphic. Every shape, coordinate, color, and label comes from a deterministic, reproducible script controlled by the author.</p>
+          <ul class="policy-adv-list">
+            <li><strong>Avoids AI-image bans:</strong> does not trigger the image blocks at <em>Science</em>, <em>Nature Portfolio</em>, or Elsevier/Cell Press graphical abstract restrictions. <em>(If an LLM helped write the Python script, disclose AI code assistance if required and archive the script.)</em></li>
+            <li><strong>Fast peer-review edits:</strong> update labels, structures, or palettes in a few lines of code or edit live vector text (<code>pdf.fonttype=42</code>) in Illustrator, Inkscape, or Canva without regenerating the entire figure.</li>
+            <li><strong>Zero structural hallucination:</strong> no organelle, membrane, or arrow is invented outside your control.</li>
+          </ul>
+        </article>
+
+        <article class="policy-card ai">
+          <div class="policy-card-head">
+            <h3><code>G1</code> · Generative AI (e.g., NanoBanana)</h3>
+            <span class="policy-badge warn">Outreach &amp; internal</span>
+          </div>
+          <p>Produces rich painterly organic anatomy and editorial artwork quickly, but the pixels remain AI-generated regardless of PNG export, element isolation, or post-editing in Canva/Illustrator.</p>
+          <ul class="policy-adv-list">
+            <li><strong>Best used for:</strong> visual brainstorming, internal lab meetings, lectures, congress slides, science outreach, and social media posts where fast visual impact matters.</li>
+            <li><strong>Manuscript caveat:</strong> verify your target journal's 2026 policy first and always disclose tool + version where allowed.</li>
+            <li><strong>Mixed option (<code>G3</code>):</strong> use Python code for schematics, pathways, and molecular zooms, and reserve generative AI for non-data organic context scenes.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="policy-guidance">
+        <strong>Practical workflow rule:</strong> use <strong>NanoBanana (<code>G1</code>)</strong> for brainstorming, teaching, congress slides, and social media; use <strong>Python Code (<code>G2</code>) + vector/Canva finish</strong> for figures going into your <strong>manuscript or graphical abstract</strong> so the file is born auditable, reproducible, and compatible with journal policies.
+      </div>
+
+      <div class="policy-examples-head">
+        <h3>Side-by-side benchmark examples (<em>Escherichia coli</em> cutaway)</h3>
+        <p>Same scientific brief rendered in both engines — NanoBanana 3 (<code>1024×1024 px</code> raster, ~10–20 s cloud GPU) vs. Python Hybrid (<code>2400×2400 px</code>, 300 DPI + PDF with editable vector text, <code>PASS · 0 overlaps</code>).</p>
+      </div>
+
+      <div class="policy-examples-grid">
+        <article class="policy-ex-card nature">
+          <a class="policy-ex-thumb" href="references/Skill%20generated%20examples/Nature/G1_vs_G2_bacteria_comparison_nature_en.pdf" target="_blank" rel="noopener" title="Open Nature G1 vs G2 comparison PDF">
+            <img src="assets/examples/nature/g1_vs_g2_bacteria_comparison_nature.jpg" alt="Nature style side-by-side benchmark comparing NanoBanana 3 generative AI versus Python Hybrid Matplotlib and NumPy 3D for an E. coli cutaway" loading="lazy"/>
+          </a>
+          <div class="policy-ex-body">
+            <div class="policy-ex-top">
+              <span class="code-badge focal">Nature S1 · G1 vs G2</span>
+              <span class="ex-spec">4.89 s CPU · A4 PDF</span>
+            </div>
+            <h4>Nature News &amp; Views Comparison Sheet</h4>
+            <p>Longitudinal cutaway of <em>Escherichia coli</em> and curved cell envelope detail with NumPy 3D SDF airbrush shading, Matplotlib vector labels, and a full technical comparison table.</p>
+            <div class="policy-ex-actions">
+              <span class="ex-spec">PASS (0 overlaps)</span>
+              <a class="btn-mini" href="references/Skill%20generated%20examples/Nature/G1_vs_G2_bacteria_comparison_nature_en.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="policy-ex-card science">
+          <a class="policy-ex-thumb" href="references/Skill%20generated%20examples/Science/G1_vs_G2_bacteria_comparison_science_en.pdf" target="_blank" rel="noopener" title="Open Science G1 vs G2 comparison PDF">
+            <img src="assets/examples/science/g1_vs_g2_bacteria_comparison_science.jpg" alt="Science style side-by-side benchmark comparing NanoBanana 3 generative AI versus Python Hybrid Matplotlib and NumPy 3D for an E. coli cutaway" loading="lazy"/>
+          </a>
+          <div class="policy-ex-body">
+            <div class="policy-ex-top">
+              <span class="code-badge blue">Science S2 · G1 vs G2</span>
+              <span class="ex-spec">3.96 s CPU · A4 PDF</span>
+            </div>
+            <h4>Science (AAAS) Comparison Sheet</h4>
+            <p>Same <em>E. coli</em> brief on a pure-white open canvas with burnt orange and steel blue accents, NumPy 3D SDF matte shader, editable TrueType vector text, and journal-readiness benchmark table.</p>
+            <div class="policy-ex-actions">
+              <span class="ex-spec">PASS (0 overlaps)</span>
+              <a class="btn-mini" href="references/Skill%20generated%20examples/Science/G1_vs_G2_bacteria_comparison_science_en.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 

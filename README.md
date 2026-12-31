@@ -45,7 +45,52 @@ Each style skill defines its own visual rules for these workflows:
 | **`W7`** | 1-page A4 visual literature briefings and posters |
 | **`W8`** | Interactive scientific scrollytelling web pages (self-contained `.html`) |
 
-Both style skills also include mandatory cross-workflow passes: humanized prose, visual polish audit, and adaptive pre-generation interviews.
+Both style skills also include mandatory cross-workflow passes: humanized prose, visual polish audit, deterministic layout collision auditing (for `G2` and `W3`), and adaptive pre-generation interviews.
+
+---
+
+## Generation Engines (`G1` vs. `G2`) & Scientific Publisher AI Policies (2026)
+
+Every figure-bearing workflow (`W1`, `W4`, `W5`, `W6`, `W7`, `W8`) lets you choose the generation engine up front:
+
+- **`G1` — Generative AI (e.g., NanoBanana):** fast, painterly organic anatomy and editorial scenes.
+- **`G2` — Code-Only Python Hybrid (`Matplotlib` + `NumPy` 3D SDF/AO):** deterministic, reproducible, zero-overlap audited figures exporting 300 DPI PNG + hybrid PDF with editable TrueType vector text (`pdf.fonttype=42`).
+- **`G3` — Mixed Hybrid:** Python code for schematics, pathways, and molecular zooms + Generative AI for complex organic scenes.
+
+**The key publication rule:** even if you export a NanoBanana image as PNG, isolate individual elements, or edit labels later in Canva or Illustrator, the illustration's pixels were still created by generative AI. For scientific journals, the deciding factor is **not the file format or post-processing** — it is the **visual origin of the elements**.
+
+### Publisher Policies for Conceptual Figures (2026)
+
+| Publisher / Journal | Conceptual AI illustrations (e.g., NanoBanana) | Graphical Abstract with general-purpose AI | Core requirement |
+| :--- | :--- | :--- | :--- |
+| **Science (AAAS)** | Prohibited by default without prior editor permission | Prohibited without permission | Explicit editorial approval, case by case |
+| **Nature Portfolio (Springer Nature)** | Restricted: opaque visuals without verifiable sources/data are not allowed | Restricted under the same verifiability rule | Only accepts visual content tied to inspectable, attributable inputs |
+| **Elsevier & Cell Press** | Permitted for explanatory schematics | Not permitted with general-purpose generative AI | Mandatory disclosure in the caption (tool + version) and in the AI statement section |
+| **Wiley, PLOS & Taylor & Francis** | Permitted for conceptual diagrams and schematics | Permitted with disclosure (verify specific journal) | Author verification + disclosure in caption or designated section |
+
+> **Absolute rule across all publishers:** using generative AI to create or alter **primary data images** (microscopy, Western blots, gels, clinical scans, or experimental photos) is strictly prohibited. Omitting AI disclosure when a journal requires it can be treated as a research integrity breach and lead to rejection.
+
+### Why the Python Code Version (`G2`) Can Go Into the Paper
+
+When a figure is rendered 100% by code (Python with `Matplotlib` + `NumPy`), there are **zero diffusion-generated pixels** in the final file. Every shape, coordinate, color, and label comes from a deterministic, reproducible script controlled by the author. In practice, that gives you three direct advantages for publication:
+
+1. **Avoids "AI-generated image" blocks:** with no AI-generated pixels in the exported graphic, it does not trigger the image bans at *Science*, *Nature Portfolio*, or the Elsevier/Cell Press ban on general-purpose AI graphical abstracts. *(If an LLM helped write the Python script, follow the journal's disclosure rule for AI-assisted writing/code and keep the script archived for reproducibility.)*
+2. **Fast peer-review revisions:** when reviewers ask to rename a label, remove a structure, or adjust the palette, you tweak a few lines of code or edit the live vector text in Illustrator, Inkscape, or Canva instead of regenerating the entire figure.
+3. **Zero structural hallucination:** no organelle, membrane, or arrow appears "invented" by a diffusion model outside your control.
+
+### Practical Guidance for Researchers
+
+- **Use NanoBanana (`G1`, generative AI)** for visual brainstorming, internal lab meetings, lectures, congress slides, science outreach, and social media posts — anywhere rapid visual impact matters and journal editorial restrictions do not apply.
+- **Use Python Code (`G2`, deterministic hybrid) + vector/Canva finishing** for figures destined for the **manuscript or graphical abstract**: the deliverable is born compliant with journal policies, auditable, reproducible, and easy to revise during peer review.
+
+### Side-by-Side Benchmark Examples (*Escherichia coli* Cutaway, `G1` vs. `G2`)
+
+Both comparison sheets render the exact same brief — longitudinal cutaway of *Escherichia coli* and curved cell envelope detail — side by side with NanoBanana 3 (`1024 × 1024 px` raster, ~10–20 s cloud GPU) vs. Python Hybrid (`2400 × 2400 px`, 300 DPI + PDF with editable vector text, `PASS (0 overlaps)`):
+
+| Style | Preview | Spec | Download |
+| :--- | :---: | :--- | :--- |
+| **Nature News & Views (S1)** | ![Nature G1 vs G2 comparison](assets/examples/nature/g1_vs_g2_bacteria_comparison_nature.jpg) | `4.89 s` local CPU · 300 DPI PNG + vector-text PDF | [`G1_vs_G2_bacteria_comparison_nature_en.pdf`](references/Skill%20generated%20examples/Nature/G1_vs_G2_bacteria_comparison_nature_en.pdf) |
+| **Science (AAAS) (S2)** | ![Science G1 vs G2 comparison](assets/examples/science/g1_vs_g2_bacteria_comparison_science.jpg) | `3.96 s` local CPU · 300 DPI PNG + vector-text PDF | [`G1_vs_G2_bacteria_comparison_science_en.pdf`](references/Skill%20generated%20examples/Science/G1_vs_G2_bacteria_comparison_science_en.pdf) |
 
 ---
 
